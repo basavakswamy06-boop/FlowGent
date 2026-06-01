@@ -1,0 +1,46 @@
+version: '3.8'
+
+services:
+  postgres:
+    image: pgvector/pgvector:pg16
+    container_name: flowgent_postgres
+    environment:
+      POSTGRES_USER: flowgent
+      POSTGRES_PASSWORD: flowgent_password
+      POSTGRES_DB: flowgent_db
+    ports:
+      - "5432:5432"
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+    restart: unless-stopped
+
+  redis:
+    image: redis:7-alpine
+    container_name: flowgent_redis
+    ports:
+      - "6379:6379"
+    volumes:
+      - redisdata:/data
+    restart: unless-stopped
+
+  app:
+    build: .
+    container_name: flowgent_app
+    ports:
+      - "8080:8080"
+    volumes:
+      - .:/app
+      - ./firebase-service-account.json:/app/firebase-service-account.json
+    environment:
+      - DATABASE_URL=postgresql://flowgent:flowgent_password@postgres:5432/flowgent_db
+      - REDIS_URL=redis://redis:6379/0
+      - GOOGLE_APPLICATION_CREDENTIALS=/app/firebase-service-account.json
+      - FIREBASE_PROJECT_ID=flowgent
+    depends_on:
+      - postgres
+      - redis
+    restart: unless-stopped
+
+volumes:
+  pgdata:
+  redisdata:

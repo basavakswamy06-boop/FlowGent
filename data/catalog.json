@@ -1,0 +1,8009 @@
+[
+  {
+    "id": "prod_0c4134783d46",
+    "name": "OnePlus X15 Lite",
+    "brand": "OnePlus",
+    "category": "smartphones",
+    "price": 49237,
+    "rating": 4.5,
+    "features": {
+      "ram": "16GB",
+      "storage": "1024GB"
+    },
+    "tags": [
+      "premium",
+      "fast charging",
+      "battery"
+    ],
+    "description": "High quality smartphones from OnePlus.",
+    "popularity_score": 0.39
+  },
+  {
+    "id": "prod_e6c607f6af6c",
+    "name": "Oppo Galaxy S20",
+    "brand": "Oppo",
+    "category": "smartphones",
+    "price": 24501,
+    "rating": 4.4,
+    "features": {
+      "ram": "6GB",
+      "storage": "128GB"
+    },
+    "tags": [
+      "compact",
+      "fast charging",
+      "premium"
+    ],
+    "description": "High quality smartphones from Oppo.",
+    "popularity_score": 0.77
+  },
+  {
+    "id": "prod_acf36069b7da",
+    "name": "Motorola iPhone 15 SE",
+    "brand": "Motorola",
+    "category": "smartphones",
+    "price": 61692,
+    "rating": 3.5,
+    "features": {
+      "ram": "12GB",
+      "storage": "256GB"
+    },
+    "tags": [
+      "fast charging",
+      "camera",
+      "premium",
+      "5G"
+    ],
+    "description": "High quality smartphones from Motorola.",
+    "popularity_score": 0.35
+  },
+  {
+    "id": "prod_66b560b1af5a",
+    "name": "Vivo Redmi Note 21 Plus",
+    "brand": "Vivo",
+    "category": "smartphones",
+    "price": 65022,
+    "rating": 4.4,
+    "features": {
+      "ram": "8GB",
+      "storage": "256GB"
+    },
+    "tags": [
+      "compact",
+      "gaming"
+    ],
+    "description": "High quality smartphones from Vivo.",
+    "popularity_score": 0.28
+  },
+  {
+    "id": "prod_5ee0dc1ab686",
+    "name": "Google Nord 23",
+    "brand": "Google",
+    "category": "smartphones",
+    "price": 89990,
+    "rating": 4.0,
+    "features": {
+      "ram": "12GB",
+      "storage": "128GB"
+    },
+    "tags": [
+      "budget",
+      "5G"
+    ],
+    "description": "High quality smartphones from Google.",
+    "popularity_score": 0.65
+  },
+  {
+    "id": "prod_b0ff50704791",
+    "name": "Apple Pixel 24",
+    "brand": "Apple",
+    "category": "smartphones",
+    "price": 29702,
+    "rating": 4.3,
+    "features": {
+      "ram": "12GB",
+      "storage": "128GB"
+    },
+    "tags": [
+      "premium",
+      "display",
+      "camera",
+      "budget",
+      "gaming"
+    ],
+    "description": "High quality smartphones from Apple.",
+    "popularity_score": 0.69
+  },
+  {
+    "id": "prod_3735e725edd0",
+    "name": "Vivo Nord 13",
+    "brand": "Vivo",
+    "category": "smartphones",
+    "price": 105392,
+    "rating": 4.3,
+    "features": {
+      "ram": "6GB",
+      "storage": "1024GB"
+    },
+    "tags": [
+      "fast charging",
+      "5G"
+    ],
+    "description": "High quality smartphones from Vivo.",
+    "popularity_score": 0.78
+  },
+  {
+    "id": "prod_836bf3759f7d",
+    "name": "OnePlus Redmi Note 17 Ultra",
+    "brand": "OnePlus",
+    "category": "smartphones",
+    "price": 73011,
+    "rating": 4.5,
+    "features": {
+      "ram": "6GB",
+      "storage": "256GB"
+    },
+    "tags": [
+      "fast charging",
+      "camera",
+      "gaming",
+      "compact"
+    ],
+    "description": "High quality smartphones from OnePlus.",
+    "popularity_score": 0.45
+  },
+  {
+    "id": "prod_5a6b0352d695",
+    "name": "Vivo X21 Max",
+    "brand": "Vivo",
+    "category": "smartphones",
+    "price": 115828,
+    "rating": 3.6,
+    "features": {
+      "ram": "6GB",
+      "storage": "512GB"
+    },
+    "tags": [
+      "compact",
+      "budget"
+    ],
+    "description": "High quality smartphones from Vivo.",
+    "popularity_score": 0.58
+  },
+  {
+    "id": "prod_3dcba1c771e4",
+    "name": "Google Nord 16",
+    "brand": "Google",
+    "category": "smartphones",
+    "price": 125733,
+    "rating": 4.5,
+    "features": {
+      "ram": "8GB",
+      "storage": "512GB"
+    },
+    "tags": [
+      "battery",
+      "premium",
+      "compact"
+    ],
+    "description": "High quality smartphones from Google.",
+    "popularity_score": 0.58
+  },
+  {
+    "id": "prod_621a7eb569c7",
+    "name": "Apple iPhone 25",
+    "brand": "Apple",
+    "category": "smartphones",
+    "price": 28862,
+    "rating": 3.9,
+    "features": {
+      "ram": "16GB",
+      "storage": "1024GB"
+    },
+    "tags": [
+      "premium",
+      "compact",
+      "gaming"
+    ],
+    "description": "High quality smartphones from Apple.",
+    "popularity_score": 0.78
+  },
+  {
+    "id": "prod_8b04fc7fff04",
+    "name": "Oppo Galaxy S16",
+    "brand": "Oppo",
+    "category": "smartphones",
+    "price": 60696,
+    "rating": 3.7,
+    "features": {
+      "ram": "12GB",
+      "storage": "256GB"
+    },
+    "tags": [
+      "compact",
+      "gaming"
+    ],
+    "description": "High quality smartphones from Oppo.",
+    "popularity_score": 0.37
+  },
+  {
+    "id": "prod_e311c34a043e",
+    "name": "Xiaomi Edge 13",
+    "brand": "Xiaomi",
+    "category": "smartphones",
+    "price": 24166,
+    "rating": 4.0,
+    "features": {
+      "ram": "12GB",
+      "storage": "512GB"
+    },
+    "tags": [
+      "display",
+      "fast charging",
+      "gaming",
+      "battery"
+    ],
+    "description": "High quality smartphones from Xiaomi.",
+    "popularity_score": 0.97
+  },
+  {
+    "id": "prod_c939f617eaaa",
+    "name": "Vivo Nord 11",
+    "brand": "Vivo",
+    "category": "smartphones",
+    "price": 57881,
+    "rating": 4.7,
+    "features": {
+      "ram": "16GB",
+      "storage": "128GB"
+    },
+    "tags": [
+      "fast charging",
+      "budget",
+      "compact",
+      "display",
+      "gaming"
+    ],
+    "description": "High quality smartphones from Vivo.",
+    "popularity_score": 0.8
+  },
+  {
+    "id": "prod_dc4cca67e897",
+    "name": "Google Find 18",
+    "brand": "Google",
+    "category": "smartphones",
+    "price": 90590,
+    "rating": 3.7,
+    "features": {
+      "ram": "12GB",
+      "storage": "512GB"
+    },
+    "tags": [
+      "gaming",
+      "battery",
+      "camera"
+    ],
+    "description": "High quality smartphones from Google.",
+    "popularity_score": 0.99
+  },
+  {
+    "id": "prod_ad31ce2fcfdf",
+    "name": "Motorola Find 20",
+    "brand": "Motorola",
+    "category": "smartphones",
+    "price": 73625,
+    "rating": 4.5,
+    "features": {
+      "ram": "16GB",
+      "storage": "128GB"
+    },
+    "tags": [
+      "fast charging",
+      "compact"
+    ],
+    "description": "High quality smartphones from Motorola.",
+    "popularity_score": 0.69
+  },
+  {
+    "id": "prod_1abcf6352112",
+    "name": "Samsung Pixel 18 Ultra",
+    "brand": "Samsung",
+    "category": "smartphones",
+    "price": 110763,
+    "rating": 4.7,
+    "features": {
+      "ram": "12GB",
+      "storage": "1024GB"
+    },
+    "tags": [
+      "camera",
+      "compact",
+      "premium",
+      "budget"
+    ],
+    "description": "High quality smartphones from Samsung.",
+    "popularity_score": 0.76
+  },
+  {
+    "id": "prod_3cbd538a9285",
+    "name": "Samsung Phone 15 Ultra",
+    "brand": "Samsung",
+    "category": "smartphones",
+    "price": 106431,
+    "rating": 4.5,
+    "features": {
+      "ram": "8GB",
+      "storage": "1024GB"
+    },
+    "tags": [
+      "compact",
+      "gaming",
+      "premium",
+      "budget"
+    ],
+    "description": "High quality smartphones from Samsung.",
+    "popularity_score": 0.79
+  },
+  {
+    "id": "prod_3d0e6bba5492",
+    "name": "OnePlus Edge 13 Plus",
+    "brand": "OnePlus",
+    "category": "smartphones",
+    "price": 140738,
+    "rating": 4.5,
+    "features": {
+      "ram": "12GB",
+      "storage": "256GB"
+    },
+    "tags": [
+      "display",
+      "gaming",
+      "5G"
+    ],
+    "description": "High quality smartphones from OnePlus.",
+    "popularity_score": 0.53
+  },
+  {
+    "id": "prod_da79e43caec9",
+    "name": "Nothing Find 11 Lite",
+    "brand": "Nothing",
+    "category": "smartphones",
+    "price": 105900,
+    "rating": 3.7,
+    "features": {
+      "ram": "6GB",
+      "storage": "128GB"
+    },
+    "tags": [
+      "compact",
+      "fast charging",
+      "gaming",
+      "battery",
+      "premium"
+    ],
+    "description": "High quality smartphones from Nothing.",
+    "popularity_score": 0.58
+  },
+  {
+    "id": "prod_9cf6a3e96629",
+    "name": "Apple Edge 23 Max",
+    "brand": "Apple",
+    "category": "smartphones",
+    "price": 78964,
+    "rating": 4.6,
+    "features": {
+      "ram": "12GB",
+      "storage": "256GB"
+    },
+    "tags": [
+      "battery",
+      "budget"
+    ],
+    "description": "High quality smartphones from Apple.",
+    "popularity_score": 0.47
+  },
+  {
+    "id": "prod_8b3d2847c401",
+    "name": "Nothing iPhone 16",
+    "brand": "Nothing",
+    "category": "smartphones",
+    "price": 137091,
+    "rating": 4.8,
+    "features": {
+      "ram": "16GB",
+      "storage": "1024GB"
+    },
+    "tags": [
+      "display",
+      "compact",
+      "gaming",
+      "5G"
+    ],
+    "description": "High quality smartphones from Nothing.",
+    "popularity_score": 0.33
+  },
+  {
+    "id": "prod_712d8a24bb59",
+    "name": "Google Pixel 11",
+    "brand": "Google",
+    "category": "smartphones",
+    "price": 80607,
+    "rating": 3.9,
+    "features": {
+      "ram": "16GB",
+      "storage": "1024GB"
+    },
+    "tags": [
+      "compact",
+      "budget",
+      "battery",
+      "camera"
+    ],
+    "description": "High quality smartphones from Google.",
+    "popularity_score": 0.96
+  },
+  {
+    "id": "prod_f378d2d7a7fe",
+    "name": "Vivo Nord 14 Ultra",
+    "brand": "Vivo",
+    "category": "smartphones",
+    "price": 82473,
+    "rating": 3.8,
+    "features": {
+      "ram": "12GB",
+      "storage": "128GB"
+    },
+    "tags": [
+      "5G",
+      "gaming",
+      "compact"
+    ],
+    "description": "High quality smartphones from Vivo.",
+    "popularity_score": 0.86
+  },
+  {
+    "id": "prod_bd7598a6db2a",
+    "name": "Google Pixel 13",
+    "brand": "Google",
+    "category": "smartphones",
+    "price": 135903,
+    "rating": 3.6,
+    "features": {
+      "ram": "16GB",
+      "storage": "1024GB"
+    },
+    "tags": [
+      "5G",
+      "gaming",
+      "budget",
+      "camera",
+      "compact"
+    ],
+    "description": "High quality smartphones from Google.",
+    "popularity_score": 0.22
+  },
+  {
+    "id": "prod_aba8d9fab99f",
+    "name": "Xiaomi X18",
+    "brand": "Xiaomi",
+    "category": "smartphones",
+    "price": 91673,
+    "rating": 3.9,
+    "features": {
+      "ram": "8GB",
+      "storage": "128GB"
+    },
+    "tags": [
+      "5G",
+      "display"
+    ],
+    "description": "High quality smartphones from Xiaomi.",
+    "popularity_score": 0.23
+  },
+  {
+    "id": "prod_74420c2e69db",
+    "name": "OnePlus X21 Max",
+    "brand": "OnePlus",
+    "category": "smartphones",
+    "price": 89666,
+    "rating": 4.3,
+    "features": {
+      "ram": "12GB",
+      "storage": "256GB"
+    },
+    "tags": [
+      "premium",
+      "5G",
+      "camera",
+      "battery"
+    ],
+    "description": "High quality smartphones from OnePlus.",
+    "popularity_score": 0.94
+  },
+  {
+    "id": "prod_76346bc8434d",
+    "name": "Realme Phone 10",
+    "brand": "Realme",
+    "category": "smartphones",
+    "price": 110300,
+    "rating": 3.7,
+    "features": {
+      "ram": "16GB",
+      "storage": "256GB"
+    },
+    "tags": [
+      "display",
+      "compact"
+    ],
+    "description": "High quality smartphones from Realme.",
+    "popularity_score": 0.9
+  },
+  {
+    "id": "prod_c1961b43cce9",
+    "name": "Apple iPhone 20",
+    "brand": "Apple",
+    "category": "smartphones",
+    "price": 142113,
+    "rating": 4.4,
+    "features": {
+      "ram": "16GB",
+      "storage": "128GB"
+    },
+    "tags": [
+      "camera",
+      "5G"
+    ],
+    "description": "High quality smartphones from Apple.",
+    "popularity_score": 0.94
+  },
+  {
+    "id": "prod_38fa4245317f",
+    "name": "Apple iPhone 12 Lite",
+    "brand": "Apple",
+    "category": "smartphones",
+    "price": 37837,
+    "rating": 4.3,
+    "features": {
+      "ram": "12GB",
+      "storage": "1024GB"
+    },
+    "tags": [
+      "premium",
+      "battery",
+      "display"
+    ],
+    "description": "High quality smartphones from Apple.",
+    "popularity_score": 0.59
+  },
+  {
+    "id": "prod_75749149a5da",
+    "name": "Xiaomi Pixel 18",
+    "brand": "Xiaomi",
+    "category": "smartphones",
+    "price": 143565,
+    "rating": 4.6,
+    "features": {
+      "ram": "12GB",
+      "storage": "128GB"
+    },
+    "tags": [
+      "battery",
+      "camera",
+      "5G",
+      "budget"
+    ],
+    "description": "High quality smartphones from Xiaomi.",
+    "popularity_score": 0.77
+  },
+  {
+    "id": "prod_7185de7f1ced",
+    "name": "Apple Pixel 10",
+    "brand": "Apple",
+    "category": "smartphones",
+    "price": 132343,
+    "rating": 4.4,
+    "features": {
+      "ram": "12GB",
+      "storage": "128GB"
+    },
+    "tags": [
+      "5G",
+      "premium",
+      "display",
+      "battery",
+      "camera"
+    ],
+    "description": "High quality smartphones from Apple.",
+    "popularity_score": 0.21
+  },
+  {
+    "id": "prod_945e1b1721f7",
+    "name": "Xiaomi Find 18 SE",
+    "brand": "Xiaomi",
+    "category": "smartphones",
+    "price": 47929,
+    "rating": 4.8,
+    "features": {
+      "ram": "16GB",
+      "storage": "256GB"
+    },
+    "tags": [
+      "compact",
+      "budget",
+      "fast charging"
+    ],
+    "description": "High quality smartphones from Xiaomi.",
+    "popularity_score": 0.65
+  },
+  {
+    "id": "prod_2f2e535e72c3",
+    "name": "Nothing iPhone 14",
+    "brand": "Nothing",
+    "category": "smartphones",
+    "price": 34742,
+    "rating": 4.3,
+    "features": {
+      "ram": "8GB",
+      "storage": "256GB"
+    },
+    "tags": [
+      "gaming",
+      "5G"
+    ],
+    "description": "High quality smartphones from Nothing.",
+    "popularity_score": 0.82
+  },
+  {
+    "id": "prod_6e7cc5e60dc3",
+    "name": "Nothing Edge 22 Lite",
+    "brand": "Nothing",
+    "category": "smartphones",
+    "price": 16582,
+    "rating": 4.4,
+    "features": {
+      "ram": "8GB",
+      "storage": "1024GB"
+    },
+    "tags": [
+      "camera",
+      "budget"
+    ],
+    "description": "High quality smartphones from Nothing.",
+    "popularity_score": 0.91
+  },
+  {
+    "id": "prod_6f5189cf2f5c",
+    "name": "OnePlus Find 15 Lite",
+    "brand": "OnePlus",
+    "category": "smartphones",
+    "price": 131947,
+    "rating": 4.4,
+    "features": {
+      "ram": "6GB",
+      "storage": "1024GB"
+    },
+    "tags": [
+      "budget",
+      "premium"
+    ],
+    "description": "High quality smartphones from OnePlus.",
+    "popularity_score": 0.55
+  },
+  {
+    "id": "prod_d03bf7fb5057",
+    "name": "Realme Galaxy S16 Ultra",
+    "brand": "Realme",
+    "category": "smartphones",
+    "price": 47878,
+    "rating": 4.6,
+    "features": {
+      "ram": "8GB",
+      "storage": "128GB"
+    },
+    "tags": [
+      "display",
+      "5G",
+      "premium",
+      "fast charging",
+      "camera"
+    ],
+    "description": "High quality smartphones from Realme.",
+    "popularity_score": 0.88
+  },
+  {
+    "id": "prod_29c2655ad693",
+    "name": "OnePlus Redmi Note 20",
+    "brand": "OnePlus",
+    "category": "smartphones",
+    "price": 104456,
+    "rating": 4.6,
+    "features": {
+      "ram": "8GB",
+      "storage": "512GB"
+    },
+    "tags": [
+      "budget",
+      "compact",
+      "gaming"
+    ],
+    "description": "High quality smartphones from OnePlus.",
+    "popularity_score": 0.38
+  },
+  {
+    "id": "prod_7546c6ce3d44",
+    "name": "Samsung Redmi Note 10",
+    "brand": "Samsung",
+    "category": "smartphones",
+    "price": 119425,
+    "rating": 4.8,
+    "features": {
+      "ram": "16GB",
+      "storage": "128GB"
+    },
+    "tags": [
+      "compact",
+      "battery"
+    ],
+    "description": "High quality smartphones from Samsung.",
+    "popularity_score": 0.86
+  },
+  {
+    "id": "prod_efffbcf10cca",
+    "name": "Google iPhone 12",
+    "brand": "Google",
+    "category": "smartphones",
+    "price": 138761,
+    "rating": 4.5,
+    "features": {
+      "ram": "8GB",
+      "storage": "128GB"
+    },
+    "tags": [
+      "camera",
+      "5G"
+    ],
+    "description": "High quality smartphones from Google.",
+    "popularity_score": 0.28
+  },
+  {
+    "id": "prod_9e52a38fc8aa",
+    "name": "Samsung Phone 12 SE",
+    "brand": "Samsung",
+    "category": "smartphones",
+    "price": 121247,
+    "rating": 4.2,
+    "features": {
+      "ram": "16GB",
+      "storage": "512GB"
+    },
+    "tags": [
+      "premium",
+      "display",
+      "gaming",
+      "budget"
+    ],
+    "description": "High quality smartphones from Samsung.",
+    "popularity_score": 0.15
+  },
+  {
+    "id": "prod_82630a150842",
+    "name": "Nothing Phone 20",
+    "brand": "Nothing",
+    "category": "smartphones",
+    "price": 29673,
+    "rating": 4.8,
+    "features": {
+      "ram": "6GB",
+      "storage": "1024GB"
+    },
+    "tags": [
+      "camera",
+      "premium"
+    ],
+    "description": "High quality smartphones from Nothing.",
+    "popularity_score": 0.89
+  },
+  {
+    "id": "prod_26c5a2ba7eec",
+    "name": "OnePlus Redmi Note 18",
+    "brand": "OnePlus",
+    "category": "smartphones",
+    "price": 25169,
+    "rating": 3.6,
+    "features": {
+      "ram": "16GB",
+      "storage": "256GB"
+    },
+    "tags": [
+      "premium",
+      "camera",
+      "5G"
+    ],
+    "description": "High quality smartphones from OnePlus.",
+    "popularity_score": 0.52
+  },
+  {
+    "id": "prod_53d40c26215a",
+    "name": "Apple Redmi Note 23 SE",
+    "brand": "Apple",
+    "category": "smartphones",
+    "price": 68693,
+    "rating": 4.3,
+    "features": {
+      "ram": "12GB",
+      "storage": "256GB"
+    },
+    "tags": [
+      "battery",
+      "display",
+      "5G",
+      "fast charging"
+    ],
+    "description": "High quality smartphones from Apple.",
+    "popularity_score": 0.33
+  },
+  {
+    "id": "prod_5f47c6d073f1",
+    "name": "Realme Redmi Note 13",
+    "brand": "Realme",
+    "category": "smartphones",
+    "price": 35886,
+    "rating": 4.9,
+    "features": {
+      "ram": "16GB",
+      "storage": "128GB"
+    },
+    "tags": [
+      "5G",
+      "battery"
+    ],
+    "description": "High quality smartphones from Realme.",
+    "popularity_score": 0.3
+  },
+  {
+    "id": "prod_cd5e3033c456",
+    "name": "Motorola Edge 20",
+    "brand": "Motorola",
+    "category": "smartphones",
+    "price": 140644,
+    "rating": 3.8,
+    "features": {
+      "ram": "16GB",
+      "storage": "256GB"
+    },
+    "tags": [
+      "5G",
+      "display",
+      "camera",
+      "budget",
+      "gaming"
+    ],
+    "description": "High quality smartphones from Motorola.",
+    "popularity_score": 0.91
+  },
+  {
+    "id": "prod_e7991ba6e9c7",
+    "name": "Realme Galaxy S11",
+    "brand": "Realme",
+    "category": "smartphones",
+    "price": 136973,
+    "rating": 4.8,
+    "features": {
+      "ram": "16GB",
+      "storage": "256GB"
+    },
+    "tags": [
+      "premium",
+      "5G",
+      "fast charging"
+    ],
+    "description": "High quality smartphones from Realme.",
+    "popularity_score": 0.26
+  },
+  {
+    "id": "prod_a726a8407409",
+    "name": "Vivo Galaxy S13 Max",
+    "brand": "Vivo",
+    "category": "smartphones",
+    "price": 55096,
+    "rating": 4.7,
+    "features": {
+      "ram": "6GB",
+      "storage": "128GB"
+    },
+    "tags": [
+      "budget",
+      "battery",
+      "camera",
+      "premium",
+      "5G"
+    ],
+    "description": "High quality smartphones from Vivo.",
+    "popularity_score": 0.23
+  },
+  {
+    "id": "prod_0b82dc39e815",
+    "name": "Google Redmi Note 16",
+    "brand": "Google",
+    "category": "smartphones",
+    "price": 77586,
+    "rating": 3.5,
+    "features": {
+      "ram": "8GB",
+      "storage": "256GB"
+    },
+    "tags": [
+      "5G",
+      "compact",
+      "fast charging",
+      "camera"
+    ],
+    "description": "High quality smartphones from Google.",
+    "popularity_score": 0.89
+  },
+  {
+    "id": "prod_7bd2c6267673",
+    "name": "Samsung Nord 10 Pro",
+    "brand": "Samsung",
+    "category": "smartphones",
+    "price": 46016,
+    "rating": 4.4,
+    "features": {
+      "ram": "8GB",
+      "storage": "128GB"
+    },
+    "tags": [
+      "camera",
+      "budget",
+      "compact"
+    ],
+    "description": "High quality smartphones from Samsung.",
+    "popularity_score": 0.39
+  },
+  {
+    "id": "prod_e3e4d77d9d1b",
+    "name": "OnePlus Galaxy S20 Plus",
+    "brand": "OnePlus",
+    "category": "smartphones",
+    "price": 32957,
+    "rating": 4.7,
+    "features": {
+      "ram": "16GB",
+      "storage": "256GB"
+    },
+    "tags": [
+      "fast charging",
+      "premium"
+    ],
+    "description": "High quality smartphones from OnePlus.",
+    "popularity_score": 0.91
+  },
+  {
+    "id": "prod_a521cb1d27d7",
+    "name": "OnePlus Galaxy S14",
+    "brand": "OnePlus",
+    "category": "smartphones",
+    "price": 32025,
+    "rating": 4.0,
+    "features": {
+      "ram": "12GB",
+      "storage": "512GB"
+    },
+    "tags": [
+      "camera",
+      "premium",
+      "display"
+    ],
+    "description": "High quality smartphones from OnePlus.",
+    "popularity_score": 0.75
+  },
+  {
+    "id": "prod_392f1c721c03",
+    "name": "Xiaomi Edge 17 Plus",
+    "brand": "Xiaomi",
+    "category": "smartphones",
+    "price": 68003,
+    "rating": 4.6,
+    "features": {
+      "ram": "8GB",
+      "storage": "512GB"
+    },
+    "tags": [
+      "fast charging",
+      "budget",
+      "display"
+    ],
+    "description": "High quality smartphones from Xiaomi.",
+    "popularity_score": 0.69
+  },
+  {
+    "id": "prod_b1a898124703",
+    "name": "Xiaomi Pixel 13 SE",
+    "brand": "Xiaomi",
+    "category": "smartphones",
+    "price": 94028,
+    "rating": 4.6,
+    "features": {
+      "ram": "16GB",
+      "storage": "128GB"
+    },
+    "tags": [
+      "gaming",
+      "fast charging",
+      "budget",
+      "display"
+    ],
+    "description": "High quality smartphones from Xiaomi.",
+    "popularity_score": 0.96
+  },
+  {
+    "id": "prod_c7f0a7cede5c",
+    "name": "Realme Redmi Note 19",
+    "brand": "Realme",
+    "category": "smartphones",
+    "price": 16378,
+    "rating": 4.0,
+    "features": {
+      "ram": "16GB",
+      "storage": "512GB"
+    },
+    "tags": [
+      "battery",
+      "display",
+      "camera"
+    ],
+    "description": "High quality smartphones from Realme.",
+    "popularity_score": 0.63
+  },
+  {
+    "id": "prod_7dab1e497ce5",
+    "name": "Samsung X18 Max",
+    "brand": "Samsung",
+    "category": "smartphones",
+    "price": 90470,
+    "rating": 4.1,
+    "features": {
+      "ram": "16GB",
+      "storage": "512GB"
+    },
+    "tags": [
+      "compact",
+      "display",
+      "fast charging",
+      "camera"
+    ],
+    "description": "High quality smartphones from Samsung.",
+    "popularity_score": 0.5
+  },
+  {
+    "id": "prod_f1bbff6bb65f",
+    "name": "Google Pixel 25",
+    "brand": "Google",
+    "category": "smartphones",
+    "price": 15919,
+    "rating": 3.6,
+    "features": {
+      "ram": "8GB",
+      "storage": "128GB"
+    },
+    "tags": [
+      "compact",
+      "gaming",
+      "5G"
+    ],
+    "description": "High quality smartphones from Google.",
+    "popularity_score": 0.72
+  },
+  {
+    "id": "prod_bc3a00668991",
+    "name": "Oppo Pixel 25",
+    "brand": "Oppo",
+    "category": "smartphones",
+    "price": 39140,
+    "rating": 3.8,
+    "features": {
+      "ram": "8GB",
+      "storage": "128GB"
+    },
+    "tags": [
+      "compact",
+      "budget"
+    ],
+    "description": "High quality smartphones from Oppo.",
+    "popularity_score": 0.96
+  },
+  {
+    "id": "prod_e05df89766d3",
+    "name": "Google X13",
+    "brand": "Google",
+    "category": "smartphones",
+    "price": 39474,
+    "rating": 3.8,
+    "features": {
+      "ram": "12GB",
+      "storage": "1024GB"
+    },
+    "tags": [
+      "gaming",
+      "premium",
+      "fast charging",
+      "display"
+    ],
+    "description": "High quality smartphones from Google.",
+    "popularity_score": 0.52
+  },
+  {
+    "id": "prod_df8288feb20c",
+    "name": "Apple Redmi Note 21",
+    "brand": "Apple",
+    "category": "smartphones",
+    "price": 47527,
+    "rating": 4.7,
+    "features": {
+      "ram": "8GB",
+      "storage": "256GB"
+    },
+    "tags": [
+      "fast charging",
+      "budget",
+      "5G",
+      "gaming"
+    ],
+    "description": "High quality smartphones from Apple.",
+    "popularity_score": 0.66
+  },
+  {
+    "id": "prod_5a3bb8f43bcd",
+    "name": "Oppo Redmi Note 12",
+    "brand": "Oppo",
+    "category": "smartphones",
+    "price": 72668,
+    "rating": 4.3,
+    "features": {
+      "ram": "8GB",
+      "storage": "512GB"
+    },
+    "tags": [
+      "camera",
+      "premium",
+      "battery",
+      "fast charging"
+    ],
+    "description": "High quality smartphones from Oppo.",
+    "popularity_score": 0.92
+  },
+  {
+    "id": "prod_65cf1b91ece6",
+    "name": "Google X12 SE",
+    "brand": "Google",
+    "category": "smartphones",
+    "price": 37480,
+    "rating": 4.9,
+    "features": {
+      "ram": "12GB",
+      "storage": "256GB"
+    },
+    "tags": [
+      "gaming",
+      "display",
+      "5G"
+    ],
+    "description": "High quality smartphones from Google.",
+    "popularity_score": 0.37
+  },
+  {
+    "id": "prod_eb1382f5dd56",
+    "name": "Vivo Find 23 SE",
+    "brand": "Vivo",
+    "category": "smartphones",
+    "price": 105529,
+    "rating": 4.6,
+    "features": {
+      "ram": "16GB",
+      "storage": "1024GB"
+    },
+    "tags": [
+      "display",
+      "battery",
+      "fast charging",
+      "camera",
+      "premium"
+    ],
+    "description": "High quality smartphones from Vivo.",
+    "popularity_score": 0.42
+  },
+  {
+    "id": "prod_65c3c8a76dec",
+    "name": "Samsung Find 13",
+    "brand": "Samsung",
+    "category": "smartphones",
+    "price": 119075,
+    "rating": 3.9,
+    "features": {
+      "ram": "8GB",
+      "storage": "128GB"
+    },
+    "tags": [
+      "premium",
+      "budget",
+      "gaming",
+      "display",
+      "fast charging"
+    ],
+    "description": "High quality smartphones from Samsung.",
+    "popularity_score": 0.37
+  },
+  {
+    "id": "prod_1646d78d0041",
+    "name": "OnePlus Nord 19 Max",
+    "brand": "OnePlus",
+    "category": "smartphones",
+    "price": 123693,
+    "rating": 3.8,
+    "features": {
+      "ram": "16GB",
+      "storage": "256GB"
+    },
+    "tags": [
+      "display",
+      "premium"
+    ],
+    "description": "High quality smartphones from OnePlus.",
+    "popularity_score": 0.47
+  },
+  {
+    "id": "prod_00e948c11d71",
+    "name": "Oppo Nord 10 Max",
+    "brand": "Oppo",
+    "category": "smartphones",
+    "price": 43423,
+    "rating": 4.3,
+    "features": {
+      "ram": "6GB",
+      "storage": "256GB"
+    },
+    "tags": [
+      "display",
+      "premium",
+      "battery"
+    ],
+    "description": "High quality smartphones from Oppo.",
+    "popularity_score": 0.23
+  },
+  {
+    "id": "prod_17752b09d478",
+    "name": "Samsung iPhone 17",
+    "brand": "Samsung",
+    "category": "smartphones",
+    "price": 88602,
+    "rating": 4.5,
+    "features": {
+      "ram": "16GB",
+      "storage": "512GB"
+    },
+    "tags": [
+      "display",
+      "compact",
+      "camera",
+      "fast charging"
+    ],
+    "description": "High quality smartphones from Samsung.",
+    "popularity_score": 0.92
+  },
+  {
+    "id": "prod_5f39a7ab1d03",
+    "name": "Oppo Redmi Note 24",
+    "brand": "Oppo",
+    "category": "smartphones",
+    "price": 126839,
+    "rating": 4.9,
+    "features": {
+      "ram": "12GB",
+      "storage": "128GB"
+    },
+    "tags": [
+      "5G",
+      "battery",
+      "camera"
+    ],
+    "description": "High quality smartphones from Oppo.",
+    "popularity_score": 0.69
+  },
+  {
+    "id": "prod_c2afff76225a",
+    "name": "Vivo Edge 12 Lite",
+    "brand": "Vivo",
+    "category": "smartphones",
+    "price": 54612,
+    "rating": 4.7,
+    "features": {
+      "ram": "8GB",
+      "storage": "512GB"
+    },
+    "tags": [
+      "premium",
+      "battery"
+    ],
+    "description": "High quality smartphones from Vivo.",
+    "popularity_score": 0.71
+  },
+  {
+    "id": "prod_7dbf8389f266",
+    "name": "Vivo X16 SE",
+    "brand": "Vivo",
+    "category": "smartphones",
+    "price": 114404,
+    "rating": 4.6,
+    "features": {
+      "ram": "6GB",
+      "storage": "1024GB"
+    },
+    "tags": [
+      "battery",
+      "fast charging",
+      "gaming",
+      "5G",
+      "budget"
+    ],
+    "description": "High quality smartphones from Vivo.",
+    "popularity_score": 0.49
+  },
+  {
+    "id": "prod_25d58d205618",
+    "name": "Samsung Galaxy S16",
+    "brand": "Samsung",
+    "category": "smartphones",
+    "price": 101233,
+    "rating": 4.6,
+    "features": {
+      "ram": "8GB",
+      "storage": "1024GB"
+    },
+    "tags": [
+      "camera",
+      "display",
+      "premium"
+    ],
+    "description": "High quality smartphones from Samsung.",
+    "popularity_score": 0.93
+  },
+  {
+    "id": "prod_5404db171064",
+    "name": "Realme Pixel 17 Ultra",
+    "brand": "Realme",
+    "category": "smartphones",
+    "price": 125371,
+    "rating": 4.7,
+    "features": {
+      "ram": "8GB",
+      "storage": "1024GB"
+    },
+    "tags": [
+      "fast charging",
+      "5G",
+      "battery"
+    ],
+    "description": "High quality smartphones from Realme.",
+    "popularity_score": 0.48
+  },
+  {
+    "id": "prod_a36c6ce979e3",
+    "name": "Motorola Nord 14 Max",
+    "brand": "Motorola",
+    "category": "smartphones",
+    "price": 112498,
+    "rating": 4.5,
+    "features": {
+      "ram": "16GB",
+      "storage": "256GB"
+    },
+    "tags": [
+      "budget",
+      "compact",
+      "fast charging",
+      "battery"
+    ],
+    "description": "High quality smartphones from Motorola.",
+    "popularity_score": 0.51
+  },
+  {
+    "id": "prod_34292b3f0fe3",
+    "name": "Oppo Find 10",
+    "brand": "Oppo",
+    "category": "smartphones",
+    "price": 92297,
+    "rating": 4.6,
+    "features": {
+      "ram": "16GB",
+      "storage": "128GB"
+    },
+    "tags": [
+      "compact",
+      "display",
+      "camera",
+      "fast charging",
+      "premium"
+    ],
+    "description": "High quality smartphones from Oppo.",
+    "popularity_score": 0.15
+  },
+  {
+    "id": "prod_b4222d337fd9",
+    "name": "Apple Edge 20 Max",
+    "brand": "Apple",
+    "category": "smartphones",
+    "price": 73423,
+    "rating": 4.1,
+    "features": {
+      "ram": "12GB",
+      "storage": "1024GB"
+    },
+    "tags": [
+      "camera",
+      "budget",
+      "fast charging",
+      "gaming"
+    ],
+    "description": "High quality smartphones from Apple.",
+    "popularity_score": 0.8
+  },
+  {
+    "id": "prod_824e01b958cf",
+    "name": "Samsung Galaxy S11 Plus",
+    "brand": "Samsung",
+    "category": "smartphones",
+    "price": 32273,
+    "rating": 4.1,
+    "features": {
+      "ram": "12GB",
+      "storage": "128GB"
+    },
+    "tags": [
+      "camera",
+      "5G",
+      "display"
+    ],
+    "description": "High quality smartphones from Samsung.",
+    "popularity_score": 0.63
+  },
+  {
+    "id": "prod_d2c19e884da9",
+    "name": "OnePlus Find 16 Pro",
+    "brand": "OnePlus",
+    "category": "smartphones",
+    "price": 124035,
+    "rating": 3.8,
+    "features": {
+      "ram": "8GB",
+      "storage": "512GB"
+    },
+    "tags": [
+      "gaming",
+      "compact",
+      "budget"
+    ],
+    "description": "High quality smartphones from OnePlus.",
+    "popularity_score": 0.88
+  },
+  {
+    "id": "prod_d9323c5b06f8",
+    "name": "Nothing Nord 24",
+    "brand": "Nothing",
+    "category": "smartphones",
+    "price": 74256,
+    "rating": 4.9,
+    "features": {
+      "ram": "8GB",
+      "storage": "512GB"
+    },
+    "tags": [
+      "gaming",
+      "display",
+      "5G",
+      "battery",
+      "premium"
+    ],
+    "description": "High quality smartphones from Nothing.",
+    "popularity_score": 0.87
+  },
+  {
+    "id": "prod_716f574dc2d0",
+    "name": "Xiaomi iPhone 15",
+    "brand": "Xiaomi",
+    "category": "smartphones",
+    "price": 89249,
+    "rating": 3.6,
+    "features": {
+      "ram": "8GB",
+      "storage": "1024GB"
+    },
+    "tags": [
+      "5G",
+      "display",
+      "gaming",
+      "fast charging"
+    ],
+    "description": "High quality smartphones from Xiaomi.",
+    "popularity_score": 0.4
+  },
+  {
+    "id": "prod_78abc265ae31",
+    "name": "Vivo Find 25",
+    "brand": "Vivo",
+    "category": "smartphones",
+    "price": 94149,
+    "rating": 4.3,
+    "features": {
+      "ram": "16GB",
+      "storage": "256GB"
+    },
+    "tags": [
+      "fast charging",
+      "camera"
+    ],
+    "description": "High quality smartphones from Vivo.",
+    "popularity_score": 0.63
+  },
+  {
+    "id": "prod_97658236c8b4",
+    "name": "Vivo Galaxy S24",
+    "brand": "Vivo",
+    "category": "smartphones",
+    "price": 78690,
+    "rating": 3.6,
+    "features": {
+      "ram": "8GB",
+      "storage": "1024GB"
+    },
+    "tags": [
+      "gaming",
+      "fast charging",
+      "5G"
+    ],
+    "description": "High quality smartphones from Vivo.",
+    "popularity_score": 0.4
+  },
+  {
+    "id": "prod_538141d636c9",
+    "name": "OnePlus Redmi Note 18 Ultra",
+    "brand": "OnePlus",
+    "category": "smartphones",
+    "price": 36979,
+    "rating": 4.0,
+    "features": {
+      "ram": "8GB",
+      "storage": "512GB"
+    },
+    "tags": [
+      "budget",
+      "battery",
+      "gaming"
+    ],
+    "description": "High quality smartphones from OnePlus.",
+    "popularity_score": 0.93
+  },
+  {
+    "id": "prod_a1e0ec003f83",
+    "name": "Apple Pixel 14 SE",
+    "brand": "Apple",
+    "category": "smartphones",
+    "price": 40372,
+    "rating": 4.5,
+    "features": {
+      "ram": "16GB",
+      "storage": "256GB"
+    },
+    "tags": [
+      "camera",
+      "budget",
+      "fast charging",
+      "display"
+    ],
+    "description": "High quality smartphones from Apple.",
+    "popularity_score": 0.3
+  },
+  {
+    "id": "prod_7f5b9a897e74",
+    "name": "Samsung Edge 13",
+    "brand": "Samsung",
+    "category": "smartphones",
+    "price": 105152,
+    "rating": 4.3,
+    "features": {
+      "ram": "8GB",
+      "storage": "512GB"
+    },
+    "tags": [
+      "compact",
+      "premium"
+    ],
+    "description": "High quality smartphones from Samsung.",
+    "popularity_score": 0.4
+  },
+  {
+    "id": "prod_11a8c906a0d4",
+    "name": "Google Redmi Note 11 Max",
+    "brand": "Google",
+    "category": "smartphones",
+    "price": 24674,
+    "rating": 4.2,
+    "features": {
+      "ram": "12GB",
+      "storage": "1024GB"
+    },
+    "tags": [
+      "compact",
+      "display",
+      "battery"
+    ],
+    "description": "High quality smartphones from Google.",
+    "popularity_score": 0.34
+  },
+  {
+    "id": "prod_e082cc953cc1",
+    "name": "Samsung Galaxy S17",
+    "brand": "Samsung",
+    "category": "smartphones",
+    "price": 23362,
+    "rating": 3.5,
+    "features": {
+      "ram": "8GB",
+      "storage": "512GB"
+    },
+    "tags": [
+      "gaming",
+      "camera"
+    ],
+    "description": "High quality smartphones from Samsung.",
+    "popularity_score": 0.36
+  },
+  {
+    "id": "prod_d4942f48407e",
+    "name": "OnePlus Pixel 11 Pro",
+    "brand": "OnePlus",
+    "category": "smartphones",
+    "price": 59851,
+    "rating": 3.5,
+    "features": {
+      "ram": "8GB",
+      "storage": "512GB"
+    },
+    "tags": [
+      "5G",
+      "gaming",
+      "fast charging"
+    ],
+    "description": "High quality smartphones from OnePlus.",
+    "popularity_score": 1.0
+  },
+  {
+    "id": "prod_ad93b5a5f5f0",
+    "name": "Google Nord 15",
+    "brand": "Google",
+    "category": "smartphones",
+    "price": 127519,
+    "rating": 4.1,
+    "features": {
+      "ram": "6GB",
+      "storage": "128GB"
+    },
+    "tags": [
+      "budget",
+      "display",
+      "5G",
+      "battery"
+    ],
+    "description": "High quality smartphones from Google.",
+    "popularity_score": 0.6
+  },
+  {
+    "id": "prod_ddfa90c32bbd",
+    "name": "Nothing Pixel 12 Pro",
+    "brand": "Nothing",
+    "category": "smartphones",
+    "price": 144547,
+    "rating": 4.8,
+    "features": {
+      "ram": "16GB",
+      "storage": "256GB"
+    },
+    "tags": [
+      "camera",
+      "compact",
+      "display",
+      "budget"
+    ],
+    "description": "High quality smartphones from Nothing.",
+    "popularity_score": 0.89
+  },
+  {
+    "id": "prod_4b9f685f1a2d",
+    "name": "OnePlus Nord 18",
+    "brand": "OnePlus",
+    "category": "smartphones",
+    "price": 57418,
+    "rating": 3.8,
+    "features": {
+      "ram": "6GB",
+      "storage": "128GB"
+    },
+    "tags": [
+      "premium",
+      "gaming",
+      "camera",
+      "compact",
+      "5G"
+    ],
+    "description": "High quality smartphones from OnePlus.",
+    "popularity_score": 0.2
+  },
+  {
+    "id": "prod_e39354991526",
+    "name": "Motorola Nord 13 Lite",
+    "brand": "Motorola",
+    "category": "smartphones",
+    "price": 143510,
+    "rating": 4.4,
+    "features": {
+      "ram": "12GB",
+      "storage": "1024GB"
+    },
+    "tags": [
+      "camera",
+      "gaming"
+    ],
+    "description": "High quality smartphones from Motorola.",
+    "popularity_score": 0.97
+  },
+  {
+    "id": "prod_fe7875005534",
+    "name": "Google Redmi Note 22 Pro",
+    "brand": "Google",
+    "category": "smartphones",
+    "price": 93954,
+    "rating": 3.7,
+    "features": {
+      "ram": "16GB",
+      "storage": "256GB"
+    },
+    "tags": [
+      "premium",
+      "compact",
+      "battery",
+      "budget"
+    ],
+    "description": "High quality smartphones from Google.",
+    "popularity_score": 0.52
+  },
+  {
+    "id": "prod_6779f10e09c5",
+    "name": "OnePlus Redmi Note 13 SE",
+    "brand": "OnePlus",
+    "category": "smartphones",
+    "price": 67783,
+    "rating": 4.6,
+    "features": {
+      "ram": "6GB",
+      "storage": "128GB"
+    },
+    "tags": [
+      "fast charging",
+      "gaming",
+      "5G",
+      "camera",
+      "premium"
+    ],
+    "description": "High quality smartphones from OnePlus.",
+    "popularity_score": 0.9
+  },
+  {
+    "id": "prod_5d19f3bfd178",
+    "name": "Nothing Galaxy S23 Max",
+    "brand": "Nothing",
+    "category": "smartphones",
+    "price": 46504,
+    "rating": 4.2,
+    "features": {
+      "ram": "16GB",
+      "storage": "128GB"
+    },
+    "tags": [
+      "fast charging",
+      "5G"
+    ],
+    "description": "High quality smartphones from Nothing.",
+    "popularity_score": 0.59
+  },
+  {
+    "id": "prod_2578a9e79e87",
+    "name": "Motorola Find 12",
+    "brand": "Motorola",
+    "category": "smartphones",
+    "price": 22141,
+    "rating": 4.6,
+    "features": {
+      "ram": "8GB",
+      "storage": "256GB"
+    },
+    "tags": [
+      "5G",
+      "battery",
+      "budget"
+    ],
+    "description": "High quality smartphones from Motorola.",
+    "popularity_score": 0.58
+  },
+  {
+    "id": "prod_d6288b621cc7",
+    "name": "Vivo Find 10 Pro",
+    "brand": "Vivo",
+    "category": "smartphones",
+    "price": 143256,
+    "rating": 4.9,
+    "features": {
+      "ram": "6GB",
+      "storage": "512GB"
+    },
+    "tags": [
+      "budget",
+      "5G",
+      "compact",
+      "camera",
+      "display"
+    ],
+    "description": "High quality smartphones from Vivo.",
+    "popularity_score": 0.7
+  },
+  {
+    "id": "prod_7616a46b365c",
+    "name": "Realme iPhone 20 SE",
+    "brand": "Realme",
+    "category": "smartphones",
+    "price": 22233,
+    "rating": 3.6,
+    "features": {
+      "ram": "6GB",
+      "storage": "256GB"
+    },
+    "tags": [
+      "fast charging",
+      "5G",
+      "battery",
+      "compact",
+      "camera"
+    ],
+    "description": "High quality smartphones from Realme.",
+    "popularity_score": 0.27
+  },
+  {
+    "id": "prod_7ca87ccb7f5a",
+    "name": "Oppo Edge 17 Max",
+    "brand": "Oppo",
+    "category": "smartphones",
+    "price": 43149,
+    "rating": 3.6,
+    "features": {
+      "ram": "16GB",
+      "storage": "128GB"
+    },
+    "tags": [
+      "display",
+      "fast charging",
+      "5G"
+    ],
+    "description": "High quality smartphones from Oppo.",
+    "popularity_score": 0.67
+  },
+  {
+    "id": "prod_2f4adbc336dc",
+    "name": "Samsung Edge 22",
+    "brand": "Samsung",
+    "category": "smartphones",
+    "price": 17816,
+    "rating": 4.8,
+    "features": {
+      "ram": "16GB",
+      "storage": "128GB"
+    },
+    "tags": [
+      "compact",
+      "budget",
+      "display",
+      "premium",
+      "fast charging"
+    ],
+    "description": "High quality smartphones from Samsung.",
+    "popularity_score": 0.58
+  },
+  {
+    "id": "prod_8bc0f71794ba",
+    "name": "Oppo Phone 13",
+    "brand": "Oppo",
+    "category": "smartphones",
+    "price": 29646,
+    "rating": 3.7,
+    "features": {
+      "ram": "6GB",
+      "storage": "1024GB"
+    },
+    "tags": [
+      "budget",
+      "premium",
+      "camera"
+    ],
+    "description": "High quality smartphones from Oppo.",
+    "popularity_score": 0.5
+  },
+  {
+    "id": "prod_e1639981cdbc",
+    "name": "MSI TUF 16",
+    "brand": "MSI",
+    "category": "gaming_laptop",
+    "price": 235531,
+    "rating": 4.3,
+    "features": {
+      "cpu": "Intel i9",
+      "gpu": "RTX 4050"
+    },
+    "tags": [
+      "budget gaming",
+      "creator",
+      "rgb",
+      "gaming"
+    ],
+    "description": "High quality gaming laptop from MSI.",
+    "popularity_score": 0.69
+  },
+  {
+    "id": "prod_fb469f3ab6b4",
+    "name": "Lenovo Stealth 14",
+    "brand": "Lenovo",
+    "category": "gaming_laptop",
+    "price": 166210,
+    "rating": 4.8,
+    "features": {
+      "cpu": "Intel i7",
+      "gpu": "RTX 4090"
+    },
+    "tags": [
+      "high refresh rate",
+      "budget gaming"
+    ],
+    "description": "High quality gaming laptop from Lenovo.",
+    "popularity_score": 0.52
+  },
+  {
+    "id": "prod_1947cc270d5c",
+    "name": "Acer Stealth 16",
+    "brand": "Acer",
+    "category": "gaming_laptop",
+    "price": 159958,
+    "rating": 3.8,
+    "features": {
+      "cpu": "Intel i9",
+      "gpu": "RTX 4080"
+    },
+    "tags": [
+      "rtx",
+      "budget gaming",
+      "creator",
+      "rgb",
+      "gaming"
+    ],
+    "description": "High quality gaming laptop from Acer.",
+    "popularity_score": 0.93
+  },
+  {
+    "id": "prod_214e89b9f5d9",
+    "name": "Razer Predator 17",
+    "brand": "Razer",
+    "category": "gaming_laptop",
+    "price": 65246,
+    "rating": 4.2,
+    "features": {
+      "cpu": "Ryzen 7",
+      "gpu": "RTX 4070"
+    },
+    "tags": [
+      "high refresh rate",
+      "rgb",
+      "gaming",
+      "performance",
+      "rtx"
+    ],
+    "description": "High quality gaming laptop from Razer.",
+    "popularity_score": 0.47
+  },
+  {
+    "id": "prod_f80519c500d6",
+    "name": "Alienware TUF 14",
+    "brand": "Alienware",
+    "category": "gaming_laptop",
+    "price": 118908,
+    "rating": 4.9,
+    "features": {
+      "cpu": "Intel i7",
+      "gpu": "RTX 4080"
+    },
+    "tags": [
+      "high refresh rate",
+      "budget gaming"
+    ],
+    "description": "High quality gaming laptop from Alienware.",
+    "popularity_score": 0.16
+  },
+  {
+    "id": "prod_07bfcd8eaecb",
+    "name": "HP Legion 15",
+    "brand": "HP",
+    "category": "gaming_laptop",
+    "price": 243750,
+    "rating": 4.3,
+    "features": {
+      "cpu": "Intel i9",
+      "gpu": "RTX 4050"
+    },
+    "tags": [
+      "high refresh rate",
+      "performance",
+      "creator",
+      "rtx",
+      "rgb"
+    ],
+    "description": "High quality gaming laptop from HP.",
+    "popularity_score": 0.58
+  },
+  {
+    "id": "prod_53609772f7b6",
+    "name": "ASUS Legion 16",
+    "brand": "ASUS",
+    "category": "gaming_laptop",
+    "price": 214726,
+    "rating": 4.0,
+    "features": {
+      "cpu": "Intel i9",
+      "gpu": "RTX 4060"
+    },
+    "tags": [
+      "gaming",
+      "creator",
+      "high refresh rate",
+      "rgb",
+      "performance"
+    ],
+    "description": "High quality gaming laptop from ASUS.",
+    "popularity_score": 0.3
+  },
+  {
+    "id": "prod_09122396b34b",
+    "name": "Acer Alienware 15",
+    "brand": "Acer",
+    "category": "gaming_laptop",
+    "price": 292959,
+    "rating": 4.1,
+    "features": {
+      "cpu": "Intel i9",
+      "gpu": "RTX 4050"
+    },
+    "tags": [
+      "performance",
+      "creator",
+      "rgb",
+      "gaming"
+    ],
+    "description": "High quality gaming laptop from Acer.",
+    "popularity_score": 0.85
+  },
+  {
+    "id": "prod_6012ba76e1ea",
+    "name": "HP Omen 16",
+    "brand": "HP",
+    "category": "gaming_laptop",
+    "price": 294070,
+    "rating": 4.1,
+    "features": {
+      "cpu": "Intel i7",
+      "gpu": "RTX 4060"
+    },
+    "tags": [
+      "gaming",
+      "creator",
+      "performance"
+    ],
+    "description": "High quality gaming laptop from HP.",
+    "popularity_score": 0.19
+  },
+  {
+    "id": "prod_f3a38d13833f",
+    "name": "Gigabyte ROG Strix 18",
+    "brand": "Gigabyte",
+    "category": "gaming_laptop",
+    "price": 190543,
+    "rating": 4.8,
+    "features": {
+      "cpu": "Ryzen 7",
+      "gpu": "RTX 4050"
+    },
+    "tags": [
+      "gaming",
+      "budget gaming",
+      "performance",
+      "creator",
+      "high refresh rate"
+    ],
+    "description": "High quality gaming laptop from Gigabyte.",
+    "popularity_score": 0.11
+  },
+  {
+    "id": "prod_195daee7d3ec",
+    "name": "Acer Stealth 14",
+    "brand": "Acer",
+    "category": "gaming_laptop",
+    "price": 105892,
+    "rating": 4.6,
+    "features": {
+      "cpu": "Intel i7",
+      "gpu": "RTX 4050"
+    },
+    "tags": [
+      "high refresh rate",
+      "rtx",
+      "creator"
+    ],
+    "description": "High quality gaming laptop from Acer.",
+    "popularity_score": 0.2
+  },
+  {
+    "id": "prod_a3223ee73718",
+    "name": "HP ROG Strix 16",
+    "brand": "HP",
+    "category": "gaming_laptop",
+    "price": 157374,
+    "rating": 4.5,
+    "features": {
+      "cpu": "Ryzen 9",
+      "gpu": "RTX 4060"
+    },
+    "tags": [
+      "gaming",
+      "creator",
+      "performance"
+    ],
+    "description": "High quality gaming laptop from HP.",
+    "popularity_score": 0.86
+  },
+  {
+    "id": "prod_fb8f7ed05fe3",
+    "name": "Alienware Blade 16",
+    "brand": "Alienware",
+    "category": "gaming_laptop",
+    "price": 274081,
+    "rating": 4.4,
+    "features": {
+      "cpu": "Ryzen 7",
+      "gpu": "RTX 4090"
+    },
+    "tags": [
+      "performance",
+      "high refresh rate"
+    ],
+    "description": "High quality gaming laptop from Alienware.",
+    "popularity_score": 0.97
+  },
+  {
+    "id": "prod_c68b0a76ffa0",
+    "name": "Dell Blade 16",
+    "brand": "Dell",
+    "category": "gaming_laptop",
+    "price": 296244,
+    "rating": 4.5,
+    "features": {
+      "cpu": "Ryzen 9",
+      "gpu": "RTX 4080"
+    },
+    "tags": [
+      "high refresh rate",
+      "creator",
+      "gaming",
+      "budget gaming"
+    ],
+    "description": "High quality gaming laptop from Dell.",
+    "popularity_score": 0.96
+  },
+  {
+    "id": "prod_dfa46d5e6f9a",
+    "name": "MSI Stealth 16",
+    "brand": "MSI",
+    "category": "gaming_laptop",
+    "price": 290367,
+    "rating": 4.3,
+    "features": {
+      "cpu": "Ryzen 9",
+      "gpu": "RTX 4050"
+    },
+    "tags": [
+      "creator",
+      "rgb",
+      "high refresh rate"
+    ],
+    "description": "High quality gaming laptop from MSI.",
+    "popularity_score": 0.11
+  },
+  {
+    "id": "prod_aca7abf40988",
+    "name": "ASUS Omen 18",
+    "brand": "ASUS",
+    "category": "gaming_laptop",
+    "price": 254418,
+    "rating": 3.8,
+    "features": {
+      "cpu": "Ryzen 7",
+      "gpu": "RTX 4090"
+    },
+    "tags": [
+      "budget gaming",
+      "high refresh rate",
+      "rgb",
+      "rtx",
+      "gaming"
+    ],
+    "description": "High quality gaming laptop from ASUS.",
+    "popularity_score": 0.28
+  },
+  {
+    "id": "prod_8b7015fe755a",
+    "name": "MSI Stealth 16",
+    "brand": "MSI",
+    "category": "gaming_laptop",
+    "price": 225770,
+    "rating": 4.2,
+    "features": {
+      "cpu": "Intel i7",
+      "gpu": "RTX 4080"
+    },
+    "tags": [
+      "creator",
+      "rtx",
+      "rgb",
+      "high refresh rate",
+      "budget gaming"
+    ],
+    "description": "High quality gaming laptop from MSI.",
+    "popularity_score": 0.22
+  },
+  {
+    "id": "prod_4cf2a1865c83",
+    "name": "MSI Stealth 15",
+    "brand": "MSI",
+    "category": "gaming_laptop",
+    "price": 282105,
+    "rating": 4.4,
+    "features": {
+      "cpu": "Ryzen 7",
+      "gpu": "RTX 4090"
+    },
+    "tags": [
+      "gaming",
+      "budget gaming",
+      "rgb",
+      "rtx",
+      "high refresh rate"
+    ],
+    "description": "High quality gaming laptop from MSI.",
+    "popularity_score": 0.56
+  },
+  {
+    "id": "prod_acdec5b1fc62",
+    "name": "ASUS Stealth 18",
+    "brand": "ASUS",
+    "category": "gaming_laptop",
+    "price": 122306,
+    "rating": 3.7,
+    "features": {
+      "cpu": "Intel i9",
+      "gpu": "RTX 4080"
+    },
+    "tags": [
+      "creator",
+      "high refresh rate",
+      "gaming",
+      "budget gaming",
+      "rtx"
+    ],
+    "description": "High quality gaming laptop from ASUS.",
+    "popularity_score": 0.16
+  },
+  {
+    "id": "prod_51aca3bee172",
+    "name": "Alienware TUF 15",
+    "brand": "Alienware",
+    "category": "gaming_laptop",
+    "price": 236116,
+    "rating": 4.0,
+    "features": {
+      "cpu": "Ryzen 7",
+      "gpu": "RTX 4070"
+    },
+    "tags": [
+      "rtx",
+      "high refresh rate",
+      "gaming",
+      "creator"
+    ],
+    "description": "High quality gaming laptop from Alienware.",
+    "popularity_score": 0.66
+  },
+  {
+    "id": "prod_a0785d6096e2",
+    "name": "Alienware Blade 16",
+    "brand": "Alienware",
+    "category": "gaming_laptop",
+    "price": 86875,
+    "rating": 4.2,
+    "features": {
+      "cpu": "Intel i9",
+      "gpu": "RTX 4090"
+    },
+    "tags": [
+      "creator",
+      "high refresh rate",
+      "gaming"
+    ],
+    "description": "High quality gaming laptop from Alienware.",
+    "popularity_score": 0.99
+  },
+  {
+    "id": "prod_f455c8e2e42d",
+    "name": "MSI Legion 18",
+    "brand": "MSI",
+    "category": "gaming_laptop",
+    "price": 188099,
+    "rating": 4.6,
+    "features": {
+      "cpu": "Intel i9",
+      "gpu": "RTX 4090"
+    },
+    "tags": [
+      "creator",
+      "performance"
+    ],
+    "description": "High quality gaming laptop from MSI.",
+    "popularity_score": 0.93
+  },
+  {
+    "id": "prod_b470d94b4aad",
+    "name": "HP Legion 15",
+    "brand": "HP",
+    "category": "gaming_laptop",
+    "price": 252606,
+    "rating": 3.7,
+    "features": {
+      "cpu": "Intel i9",
+      "gpu": "RTX 4060"
+    },
+    "tags": [
+      "budget gaming",
+      "high refresh rate"
+    ],
+    "description": "High quality gaming laptop from HP.",
+    "popularity_score": 0.42
+  },
+  {
+    "id": "prod_e31baf320719",
+    "name": "Razer Predator 15",
+    "brand": "Razer",
+    "category": "gaming_laptop",
+    "price": 224028,
+    "rating": 4.7,
+    "features": {
+      "cpu": "Ryzen 7",
+      "gpu": "RTX 4070"
+    },
+    "tags": [
+      "gaming",
+      "rgb"
+    ],
+    "description": "High quality gaming laptop from Razer.",
+    "popularity_score": 0.78
+  },
+  {
+    "id": "prod_abf0306b1067",
+    "name": "ASUS Alienware 16",
+    "brand": "ASUS",
+    "category": "gaming_laptop",
+    "price": 274793,
+    "rating": 4.8,
+    "features": {
+      "cpu": "Ryzen 9",
+      "gpu": "RTX 4090"
+    },
+    "tags": [
+      "budget gaming",
+      "performance",
+      "rtx"
+    ],
+    "description": "High quality gaming laptop from ASUS.",
+    "popularity_score": 0.15
+  },
+  {
+    "id": "prod_0054556c08bd",
+    "name": "Gigabyte Omen 17",
+    "brand": "Gigabyte",
+    "category": "gaming_laptop",
+    "price": 83540,
+    "rating": 4.1,
+    "features": {
+      "cpu": "Intel i7",
+      "gpu": "RTX 4080"
+    },
+    "tags": [
+      "rtx",
+      "creator",
+      "high refresh rate",
+      "performance",
+      "budget gaming"
+    ],
+    "description": "High quality gaming laptop from Gigabyte.",
+    "popularity_score": 0.1
+  },
+  {
+    "id": "prod_6dadd1ad4177",
+    "name": "MSI Blade 14",
+    "brand": "MSI",
+    "category": "gaming_laptop",
+    "price": 229768,
+    "rating": 4.4,
+    "features": {
+      "cpu": "Intel i7",
+      "gpu": "RTX 4090"
+    },
+    "tags": [
+      "gaming",
+      "rtx",
+      "performance"
+    ],
+    "description": "High quality gaming laptop from MSI.",
+    "popularity_score": 0.59
+  },
+  {
+    "id": "prod_299d74ee2a46",
+    "name": "Razer Predator 15",
+    "brand": "Razer",
+    "category": "gaming_laptop",
+    "price": 251915,
+    "rating": 4.0,
+    "features": {
+      "cpu": "Ryzen 7",
+      "gpu": "RTX 4070"
+    },
+    "tags": [
+      "creator",
+      "budget gaming",
+      "high refresh rate",
+      "rtx"
+    ],
+    "description": "High quality gaming laptop from Razer.",
+    "popularity_score": 0.61
+  },
+  {
+    "id": "prod_f5f3629f81c7",
+    "name": "HP Omen 18",
+    "brand": "HP",
+    "category": "gaming_laptop",
+    "price": 221735,
+    "rating": 4.0,
+    "features": {
+      "cpu": "Ryzen 9",
+      "gpu": "RTX 4060"
+    },
+    "tags": [
+      "performance",
+      "high refresh rate"
+    ],
+    "description": "High quality gaming laptop from HP.",
+    "popularity_score": 0.48
+  },
+  {
+    "id": "prod_b10e476527c4",
+    "name": "Alienware Predator 14",
+    "brand": "Alienware",
+    "category": "gaming_laptop",
+    "price": 272004,
+    "rating": 3.5,
+    "features": {
+      "cpu": "Intel i9",
+      "gpu": "RTX 4050"
+    },
+    "tags": [
+      "budget gaming",
+      "high refresh rate",
+      "rgb",
+      "rtx",
+      "gaming"
+    ],
+    "description": "High quality gaming laptop from Alienware.",
+    "popularity_score": 0.63
+  },
+  {
+    "id": "prod_1f527d4d5e32",
+    "name": "MSI Stealth 17",
+    "brand": "MSI",
+    "category": "gaming_laptop",
+    "price": 121446,
+    "rating": 3.9,
+    "features": {
+      "cpu": "Intel i7",
+      "gpu": "RTX 4090"
+    },
+    "tags": [
+      "performance",
+      "rtx",
+      "budget gaming",
+      "high refresh rate"
+    ],
+    "description": "High quality gaming laptop from MSI.",
+    "popularity_score": 0.26
+  },
+  {
+    "id": "prod_de1a422e72d2",
+    "name": "MSI Omen 18",
+    "brand": "MSI",
+    "category": "gaming_laptop",
+    "price": 132322,
+    "rating": 3.6,
+    "features": {
+      "cpu": "Intel i7",
+      "gpu": "RTX 4060"
+    },
+    "tags": [
+      "high refresh rate",
+      "rtx",
+      "gaming",
+      "creator",
+      "rgb"
+    ],
+    "description": "High quality gaming laptop from MSI.",
+    "popularity_score": 0.45
+  },
+  {
+    "id": "prod_963d197c1d6a",
+    "name": "HP Predator 15",
+    "brand": "HP",
+    "category": "gaming_laptop",
+    "price": 102344,
+    "rating": 4.4,
+    "features": {
+      "cpu": "Ryzen 9",
+      "gpu": "RTX 4050"
+    },
+    "tags": [
+      "rgb",
+      "rtx"
+    ],
+    "description": "High quality gaming laptop from HP.",
+    "popularity_score": 0.67
+  },
+  {
+    "id": "prod_a4314956f5ac",
+    "name": "ASUS Legion 18",
+    "brand": "ASUS",
+    "category": "gaming_laptop",
+    "price": 253694,
+    "rating": 4.2,
+    "features": {
+      "cpu": "Intel i9",
+      "gpu": "RTX 4060"
+    },
+    "tags": [
+      "performance",
+      "budget gaming"
+    ],
+    "description": "High quality gaming laptop from ASUS.",
+    "popularity_score": 0.83
+  },
+  {
+    "id": "prod_fe3abc0e2b90",
+    "name": "MSI Predator 17",
+    "brand": "MSI",
+    "category": "gaming_laptop",
+    "price": 204014,
+    "rating": 4.5,
+    "features": {
+      "cpu": "Intel i7",
+      "gpu": "RTX 4060"
+    },
+    "tags": [
+      "creator",
+      "budget gaming",
+      "rgb",
+      "gaming"
+    ],
+    "description": "High quality gaming laptop from MSI.",
+    "popularity_score": 0.38
+  },
+  {
+    "id": "prod_fabf6f120149",
+    "name": "ASUS TUF 16",
+    "brand": "ASUS",
+    "category": "gaming_laptop",
+    "price": 107876,
+    "rating": 3.8,
+    "features": {
+      "cpu": "Intel i7",
+      "gpu": "RTX 4060"
+    },
+    "tags": [
+      "budget gaming",
+      "creator",
+      "high refresh rate",
+      "gaming"
+    ],
+    "description": "High quality gaming laptop from ASUS.",
+    "popularity_score": 0.95
+  },
+  {
+    "id": "prod_ae7948c152a9",
+    "name": "Gigabyte Omen 15",
+    "brand": "Gigabyte",
+    "category": "gaming_laptop",
+    "price": 284540,
+    "rating": 3.7,
+    "features": {
+      "cpu": "Ryzen 9",
+      "gpu": "RTX 4050"
+    },
+    "tags": [
+      "creator",
+      "high refresh rate",
+      "rgb",
+      "budget gaming"
+    ],
+    "description": "High quality gaming laptop from Gigabyte.",
+    "popularity_score": 0.78
+  },
+  {
+    "id": "prod_7852f95406fd",
+    "name": "Gigabyte Alienware 16",
+    "brand": "Gigabyte",
+    "category": "gaming_laptop",
+    "price": 259438,
+    "rating": 4.7,
+    "features": {
+      "cpu": "Intel i7",
+      "gpu": "RTX 4060"
+    },
+    "tags": [
+      "performance",
+      "rtx",
+      "high refresh rate"
+    ],
+    "description": "High quality gaming laptop from Gigabyte.",
+    "popularity_score": 0.34
+  },
+  {
+    "id": "prod_c99775d7462a",
+    "name": "ASUS Omen 15",
+    "brand": "ASUS",
+    "category": "gaming_laptop",
+    "price": 201827,
+    "rating": 4.0,
+    "features": {
+      "cpu": "Ryzen 9",
+      "gpu": "RTX 4070"
+    },
+    "tags": [
+      "creator",
+      "high refresh rate",
+      "budget gaming",
+      "performance"
+    ],
+    "description": "High quality gaming laptop from ASUS.",
+    "popularity_score": 0.97
+  },
+  {
+    "id": "prod_4f6a63db69c0",
+    "name": "Gigabyte Predator 14",
+    "brand": "Gigabyte",
+    "category": "gaming_laptop",
+    "price": 153894,
+    "rating": 4.1,
+    "features": {
+      "cpu": "Ryzen 7",
+      "gpu": "RTX 4080"
+    },
+    "tags": [
+      "budget gaming",
+      "high refresh rate"
+    ],
+    "description": "High quality gaming laptop from Gigabyte.",
+    "popularity_score": 0.98
+  },
+  {
+    "id": "prod_49e963d8b347",
+    "name": "Alienware Omen 14",
+    "brand": "Alienware",
+    "category": "gaming_laptop",
+    "price": 125764,
+    "rating": 3.6,
+    "features": {
+      "cpu": "Intel i7",
+      "gpu": "RTX 4090"
+    },
+    "tags": [
+      "creator",
+      "rgb"
+    ],
+    "description": "High quality gaming laptop from Alienware.",
+    "popularity_score": 0.34
+  },
+  {
+    "id": "prod_058ba73e614d",
+    "name": "Razer Legion 16",
+    "brand": "Razer",
+    "category": "gaming_laptop",
+    "price": 257544,
+    "rating": 3.6,
+    "features": {
+      "cpu": "Ryzen 7",
+      "gpu": "RTX 4080"
+    },
+    "tags": [
+      "budget gaming",
+      "performance",
+      "rtx"
+    ],
+    "description": "High quality gaming laptop from Razer.",
+    "popularity_score": 0.57
+  },
+  {
+    "id": "prod_a614f28f2e13",
+    "name": "Alienware Omen 14",
+    "brand": "Alienware",
+    "category": "gaming_laptop",
+    "price": 65488,
+    "rating": 4.5,
+    "features": {
+      "cpu": "Ryzen 9",
+      "gpu": "RTX 4080"
+    },
+    "tags": [
+      "rgb",
+      "rtx",
+      "budget gaming"
+    ],
+    "description": "High quality gaming laptop from Alienware.",
+    "popularity_score": 0.47
+  },
+  {
+    "id": "prod_da1a6b77e6fc",
+    "name": "Acer Omen 18",
+    "brand": "Acer",
+    "category": "gaming_laptop",
+    "price": 93477,
+    "rating": 4.3,
+    "features": {
+      "cpu": "Intel i9",
+      "gpu": "RTX 4060"
+    },
+    "tags": [
+      "gaming",
+      "high refresh rate"
+    ],
+    "description": "High quality gaming laptop from Acer.",
+    "popularity_score": 0.98
+  },
+  {
+    "id": "prod_25ac63d17708",
+    "name": "Gigabyte TUF 16",
+    "brand": "Gigabyte",
+    "category": "gaming_laptop",
+    "price": 79446,
+    "rating": 4.9,
+    "features": {
+      "cpu": "Intel i7",
+      "gpu": "RTX 4090"
+    },
+    "tags": [
+      "budget gaming",
+      "performance",
+      "rgb",
+      "creator"
+    ],
+    "description": "High quality gaming laptop from Gigabyte.",
+    "popularity_score": 0.96
+  },
+  {
+    "id": "prod_3150ba51e972",
+    "name": "Dell ROG Strix 17",
+    "brand": "Dell",
+    "category": "gaming_laptop",
+    "price": 82461,
+    "rating": 3.6,
+    "features": {
+      "cpu": "Intel i9",
+      "gpu": "RTX 4080"
+    },
+    "tags": [
+      "creator",
+      "rtx"
+    ],
+    "description": "High quality gaming laptop from Dell.",
+    "popularity_score": 0.94
+  },
+  {
+    "id": "prod_d09dbd9c4669",
+    "name": "Acer Blade 16",
+    "brand": "Acer",
+    "category": "gaming_laptop",
+    "price": 212034,
+    "rating": 4.0,
+    "features": {
+      "cpu": "Ryzen 9",
+      "gpu": "RTX 4050"
+    },
+    "tags": [
+      "rgb",
+      "high refresh rate",
+      "creator",
+      "performance",
+      "budget gaming"
+    ],
+    "description": "High quality gaming laptop from Acer.",
+    "popularity_score": 0.59
+  },
+  {
+    "id": "prod_9eb9676ad5dc",
+    "name": "Dell Stealth 15",
+    "brand": "Dell",
+    "category": "gaming_laptop",
+    "price": 266434,
+    "rating": 4.2,
+    "features": {
+      "cpu": "Ryzen 9",
+      "gpu": "RTX 4060"
+    },
+    "tags": [
+      "high refresh rate",
+      "budget gaming",
+      "rgb",
+      "rtx",
+      "performance"
+    ],
+    "description": "High quality gaming laptop from Dell.",
+    "popularity_score": 0.69
+  },
+  {
+    "id": "prod_25dfbce44b2c",
+    "name": "ASUS ROG Strix 15",
+    "brand": "ASUS",
+    "category": "gaming_laptop",
+    "price": 296268,
+    "rating": 4.5,
+    "features": {
+      "cpu": "Intel i9",
+      "gpu": "RTX 4090"
+    },
+    "tags": [
+      "gaming",
+      "performance"
+    ],
+    "description": "High quality gaming laptop from ASUS.",
+    "popularity_score": 0.21
+  },
+  {
+    "id": "prod_9306c02a6934",
+    "name": "Dell Stealth 14",
+    "brand": "Dell",
+    "category": "gaming_laptop",
+    "price": 122837,
+    "rating": 4.1,
+    "features": {
+      "cpu": "Intel i7",
+      "gpu": "RTX 4090"
+    },
+    "tags": [
+      "high refresh rate",
+      "rgb"
+    ],
+    "description": "High quality gaming laptop from Dell.",
+    "popularity_score": 0.11
+  },
+  {
+    "id": "prod_40d03ffcb185",
+    "name": "Dell Stealth 17",
+    "brand": "Dell",
+    "category": "gaming_laptop",
+    "price": 279907,
+    "rating": 4.5,
+    "features": {
+      "cpu": "Intel i9",
+      "gpu": "RTX 4050"
+    },
+    "tags": [
+      "high refresh rate",
+      "budget gaming",
+      "gaming",
+      "performance"
+    ],
+    "description": "High quality gaming laptop from Dell.",
+    "popularity_score": 0.7
+  },
+  {
+    "id": "prod_c039d7ded545",
+    "name": "Alienware Omen 17",
+    "brand": "Alienware",
+    "category": "gaming_laptop",
+    "price": 239134,
+    "rating": 4.3,
+    "features": {
+      "cpu": "Intel i9",
+      "gpu": "RTX 4050"
+    },
+    "tags": [
+      "performance",
+      "high refresh rate",
+      "gaming",
+      "budget gaming"
+    ],
+    "description": "High quality gaming laptop from Alienware.",
+    "popularity_score": 0.44
+  },
+  {
+    "id": "prod_6f9a03fe0823",
+    "name": "MSI Predator 14",
+    "brand": "MSI",
+    "category": "gaming_laptop",
+    "price": 203929,
+    "rating": 3.7,
+    "features": {
+      "cpu": "Ryzen 7",
+      "gpu": "RTX 4050"
+    },
+    "tags": [
+      "performance",
+      "high refresh rate",
+      "rgb",
+      "gaming"
+    ],
+    "description": "High quality gaming laptop from MSI.",
+    "popularity_score": 0.18
+  },
+  {
+    "id": "prod_0e81f79104d1",
+    "name": "Razer Predator 14",
+    "brand": "Razer",
+    "category": "gaming_laptop",
+    "price": 107356,
+    "rating": 3.6,
+    "features": {
+      "cpu": "Intel i7",
+      "gpu": "RTX 4080"
+    },
+    "tags": [
+      "high refresh rate",
+      "gaming",
+      "performance",
+      "rgb"
+    ],
+    "description": "High quality gaming laptop from Razer.",
+    "popularity_score": 0.74
+  },
+  {
+    "id": "prod_e803f644f9ae",
+    "name": "Dell Stealth 14",
+    "brand": "Dell",
+    "category": "gaming_laptop",
+    "price": 256103,
+    "rating": 3.7,
+    "features": {
+      "cpu": "Intel i9",
+      "gpu": "RTX 4080"
+    },
+    "tags": [
+      "gaming",
+      "high refresh rate",
+      "performance",
+      "rgb"
+    ],
+    "description": "High quality gaming laptop from Dell.",
+    "popularity_score": 1.0
+  },
+  {
+    "id": "prod_8f9f02597f10",
+    "name": "Razer Legion 14",
+    "brand": "Razer",
+    "category": "gaming_laptop",
+    "price": 295067,
+    "rating": 4.2,
+    "features": {
+      "cpu": "Intel i7",
+      "gpu": "RTX 4060"
+    },
+    "tags": [
+      "rtx",
+      "high refresh rate",
+      "budget gaming"
+    ],
+    "description": "High quality gaming laptop from Razer.",
+    "popularity_score": 0.26
+  },
+  {
+    "id": "prod_0ab810504e93",
+    "name": "MSI Alienware 16",
+    "brand": "MSI",
+    "category": "gaming_laptop",
+    "price": 218516,
+    "rating": 4.1,
+    "features": {
+      "cpu": "Intel i7",
+      "gpu": "RTX 4050"
+    },
+    "tags": [
+      "gaming",
+      "high refresh rate"
+    ],
+    "description": "High quality gaming laptop from MSI.",
+    "popularity_score": 0.12
+  },
+  {
+    "id": "prod_246a12f100cb",
+    "name": "MSI Legion 18",
+    "brand": "MSI",
+    "category": "gaming_laptop",
+    "price": 287461,
+    "rating": 3.9,
+    "features": {
+      "cpu": "Intel i7",
+      "gpu": "RTX 4090"
+    },
+    "tags": [
+      "gaming",
+      "rgb",
+      "budget gaming"
+    ],
+    "description": "High quality gaming laptop from MSI.",
+    "popularity_score": 0.66
+  },
+  {
+    "id": "prod_5eea0f49ec40",
+    "name": "Dell TUF 15",
+    "brand": "Dell",
+    "category": "gaming_laptop",
+    "price": 142560,
+    "rating": 4.7,
+    "features": {
+      "cpu": "Ryzen 7",
+      "gpu": "RTX 4070"
+    },
+    "tags": [
+      "rtx",
+      "creator",
+      "gaming"
+    ],
+    "description": "High quality gaming laptop from Dell.",
+    "popularity_score": 0.2
+  },
+  {
+    "id": "prod_6f00a191b558",
+    "name": "Acer Predator 17",
+    "brand": "Acer",
+    "category": "gaming_laptop",
+    "price": 295724,
+    "rating": 4.6,
+    "features": {
+      "cpu": "Intel i9",
+      "gpu": "RTX 4070"
+    },
+    "tags": [
+      "rtx",
+      "budget gaming",
+      "rgb",
+      "high refresh rate",
+      "creator"
+    ],
+    "description": "High quality gaming laptop from Acer.",
+    "popularity_score": 0.11
+  },
+  {
+    "id": "prod_bb3fe368cd47",
+    "name": "MSI Predator 17",
+    "brand": "MSI",
+    "category": "gaming_laptop",
+    "price": 293973,
+    "rating": 4.6,
+    "features": {
+      "cpu": "Intel i7",
+      "gpu": "RTX 4080"
+    },
+    "tags": [
+      "rtx",
+      "budget gaming",
+      "creator",
+      "rgb",
+      "gaming"
+    ],
+    "description": "High quality gaming laptop from MSI.",
+    "popularity_score": 0.81
+  },
+  {
+    "id": "prod_b5618004e54c",
+    "name": "Alienware Predator 16",
+    "brand": "Alienware",
+    "category": "gaming_laptop",
+    "price": 237207,
+    "rating": 3.9,
+    "features": {
+      "cpu": "Ryzen 7",
+      "gpu": "RTX 4080"
+    },
+    "tags": [
+      "budget gaming",
+      "rgb",
+      "creator",
+      "high refresh rate",
+      "rtx"
+    ],
+    "description": "High quality gaming laptop from Alienware.",
+    "popularity_score": 0.51
+  },
+  {
+    "id": "prod_2976f6cfcb76",
+    "name": "MSI ROG Strix 16",
+    "brand": "MSI",
+    "category": "gaming_laptop",
+    "price": 280655,
+    "rating": 4.3,
+    "features": {
+      "cpu": "Ryzen 9",
+      "gpu": "RTX 4090"
+    },
+    "tags": [
+      "creator",
+      "high refresh rate",
+      "rgb",
+      "gaming",
+      "rtx"
+    ],
+    "description": "High quality gaming laptop from MSI.",
+    "popularity_score": 0.53
+  },
+  {
+    "id": "prod_11dd9e29c80d",
+    "name": "MSI ROG Strix 18",
+    "brand": "MSI",
+    "category": "gaming_laptop",
+    "price": 278409,
+    "rating": 4.6,
+    "features": {
+      "cpu": "Ryzen 7",
+      "gpu": "RTX 4060"
+    },
+    "tags": [
+      "gaming",
+      "high refresh rate",
+      "creator",
+      "performance"
+    ],
+    "description": "High quality gaming laptop from MSI.",
+    "popularity_score": 0.83
+  },
+  {
+    "id": "prod_635e7e00b62c",
+    "name": "HP Omen 17",
+    "brand": "HP",
+    "category": "gaming_laptop",
+    "price": 198388,
+    "rating": 4.4,
+    "features": {
+      "cpu": "Ryzen 9",
+      "gpu": "RTX 4070"
+    },
+    "tags": [
+      "gaming",
+      "creator",
+      "budget gaming",
+      "high refresh rate"
+    ],
+    "description": "High quality gaming laptop from HP.",
+    "popularity_score": 0.24
+  },
+  {
+    "id": "prod_739aa358af25",
+    "name": "Razer Stealth 18",
+    "brand": "Razer",
+    "category": "gaming_laptop",
+    "price": 193473,
+    "rating": 4.8,
+    "features": {
+      "cpu": "Ryzen 9",
+      "gpu": "RTX 4080"
+    },
+    "tags": [
+      "rgb",
+      "high refresh rate"
+    ],
+    "description": "High quality gaming laptop from Razer.",
+    "popularity_score": 0.23
+  },
+  {
+    "id": "prod_f05406bdc1e0",
+    "name": "Lenovo Stealth 14",
+    "brand": "Lenovo",
+    "category": "gaming_laptop",
+    "price": 135742,
+    "rating": 4.7,
+    "features": {
+      "cpu": "Intel i7",
+      "gpu": "RTX 4080"
+    },
+    "tags": [
+      "rtx",
+      "gaming",
+      "high refresh rate",
+      "rgb",
+      "performance"
+    ],
+    "description": "High quality gaming laptop from Lenovo.",
+    "popularity_score": 0.76
+  },
+  {
+    "id": "prod_7f3d578c04c7",
+    "name": "HP Blade 17",
+    "brand": "HP",
+    "category": "gaming_laptop",
+    "price": 174443,
+    "rating": 4.1,
+    "features": {
+      "cpu": "Intel i9",
+      "gpu": "RTX 4070"
+    },
+    "tags": [
+      "rgb",
+      "gaming"
+    ],
+    "description": "High quality gaming laptop from HP.",
+    "popularity_score": 0.91
+  },
+  {
+    "id": "prod_0de1728ba429",
+    "name": "Dell ROG Strix 14",
+    "brand": "Dell",
+    "category": "gaming_laptop",
+    "price": 279526,
+    "rating": 4.8,
+    "features": {
+      "cpu": "Ryzen 7",
+      "gpu": "RTX 4060"
+    },
+    "tags": [
+      "rtx",
+      "creator",
+      "budget gaming"
+    ],
+    "description": "High quality gaming laptop from Dell.",
+    "popularity_score": 0.66
+  },
+  {
+    "id": "prod_54021386229f",
+    "name": "Razer ROG Strix 14",
+    "brand": "Razer",
+    "category": "gaming_laptop",
+    "price": 123449,
+    "rating": 4.1,
+    "features": {
+      "cpu": "Ryzen 9",
+      "gpu": "RTX 4090"
+    },
+    "tags": [
+      "budget gaming",
+      "rtx",
+      "gaming",
+      "performance"
+    ],
+    "description": "High quality gaming laptop from Razer.",
+    "popularity_score": 0.69
+  },
+  {
+    "id": "prod_d61e67bbd36f",
+    "name": "HP TUF 14",
+    "brand": "HP",
+    "category": "gaming_laptop",
+    "price": 92719,
+    "rating": 4.2,
+    "features": {
+      "cpu": "Intel i9",
+      "gpu": "RTX 4090"
+    },
+    "tags": [
+      "high refresh rate",
+      "rgb",
+      "performance",
+      "rtx",
+      "budget gaming"
+    ],
+    "description": "High quality gaming laptop from HP.",
+    "popularity_score": 0.39
+  },
+  {
+    "id": "prod_23a18da727b0",
+    "name": "MSI Alienware 18",
+    "brand": "MSI",
+    "category": "gaming_laptop",
+    "price": 242273,
+    "rating": 4.8,
+    "features": {
+      "cpu": "Intel i9",
+      "gpu": "RTX 4080"
+    },
+    "tags": [
+      "performance",
+      "rgb",
+      "high refresh rate",
+      "creator",
+      "rtx"
+    ],
+    "description": "High quality gaming laptop from MSI.",
+    "popularity_score": 0.35
+  },
+  {
+    "id": "prod_ca4f731fec8e",
+    "name": "Acer ROG Strix 17",
+    "brand": "Acer",
+    "category": "gaming_laptop",
+    "price": 155982,
+    "rating": 4.4,
+    "features": {
+      "cpu": "Intel i9",
+      "gpu": "RTX 4070"
+    },
+    "tags": [
+      "high refresh rate",
+      "gaming"
+    ],
+    "description": "High quality gaming laptop from Acer.",
+    "popularity_score": 0.39
+  },
+  {
+    "id": "prod_2bb343581389",
+    "name": "Dell Omen 16",
+    "brand": "Dell",
+    "category": "gaming_laptop",
+    "price": 264357,
+    "rating": 3.9,
+    "features": {
+      "cpu": "Ryzen 7",
+      "gpu": "RTX 4060"
+    },
+    "tags": [
+      "creator",
+      "rtx",
+      "gaming",
+      "performance",
+      "rgb"
+    ],
+    "description": "High quality gaming laptop from Dell.",
+    "popularity_score": 0.64
+  },
+  {
+    "id": "prod_e74d2ceb7db7",
+    "name": "Acer Alienware 16",
+    "brand": "Acer",
+    "category": "gaming_laptop",
+    "price": 149755,
+    "rating": 3.7,
+    "features": {
+      "cpu": "Ryzen 7",
+      "gpu": "RTX 4090"
+    },
+    "tags": [
+      "rtx",
+      "budget gaming",
+      "gaming",
+      "performance",
+      "rgb"
+    ],
+    "description": "High quality gaming laptop from Acer.",
+    "popularity_score": 0.84
+  },
+  {
+    "id": "prod_46bed3f7faeb",
+    "name": "Alienware Blade 18",
+    "brand": "Alienware",
+    "category": "gaming_laptop",
+    "price": 61716,
+    "rating": 4.1,
+    "features": {
+      "cpu": "Ryzen 9",
+      "gpu": "RTX 4060"
+    },
+    "tags": [
+      "rgb",
+      "budget gaming"
+    ],
+    "description": "High quality gaming laptop from Alienware.",
+    "popularity_score": 0.93
+  },
+  {
+    "id": "prod_a650f2380709",
+    "name": "ASUS Alienware 18",
+    "brand": "ASUS",
+    "category": "gaming_laptop",
+    "price": 63343,
+    "rating": 4.4,
+    "features": {
+      "cpu": "Intel i9",
+      "gpu": "RTX 4080"
+    },
+    "tags": [
+      "rgb",
+      "budget gaming",
+      "creator",
+      "gaming",
+      "performance"
+    ],
+    "description": "High quality gaming laptop from ASUS.",
+    "popularity_score": 0.47
+  },
+  {
+    "id": "prod_617738acd442",
+    "name": "Razer Alienware 18",
+    "brand": "Razer",
+    "category": "gaming_laptop",
+    "price": 78208,
+    "rating": 4.5,
+    "features": {
+      "cpu": "Intel i7",
+      "gpu": "RTX 4050"
+    },
+    "tags": [
+      "rtx",
+      "creator"
+    ],
+    "description": "High quality gaming laptop from Razer.",
+    "popularity_score": 0.85
+  },
+  {
+    "id": "prod_323bc5131bcb",
+    "name": "Acer Alienware 14",
+    "brand": "Acer",
+    "category": "gaming_laptop",
+    "price": 79450,
+    "rating": 4.2,
+    "features": {
+      "cpu": "Intel i7",
+      "gpu": "RTX 4080"
+    },
+    "tags": [
+      "performance",
+      "budget gaming",
+      "rgb",
+      "creator"
+    ],
+    "description": "High quality gaming laptop from Acer.",
+    "popularity_score": 0.19
+  },
+  {
+    "id": "prod_6956dcaab5f0",
+    "name": "HP Alienware 18",
+    "brand": "HP",
+    "category": "gaming_laptop",
+    "price": 83892,
+    "rating": 4.4,
+    "features": {
+      "cpu": "Intel i9",
+      "gpu": "RTX 4090"
+    },
+    "tags": [
+      "rgb",
+      "budget gaming"
+    ],
+    "description": "High quality gaming laptop from HP.",
+    "popularity_score": 0.99
+  },
+  {
+    "id": "prod_726592c812e3",
+    "name": "Razer Blade 18",
+    "brand": "Razer",
+    "category": "gaming_laptop",
+    "price": 111323,
+    "rating": 3.7,
+    "features": {
+      "cpu": "Ryzen 9",
+      "gpu": "RTX 4080"
+    },
+    "tags": [
+      "high refresh rate",
+      "gaming"
+    ],
+    "description": "High quality gaming laptop from Razer.",
+    "popularity_score": 0.12
+  },
+  {
+    "id": "prod_401e675cd519",
+    "name": "MSI Blade 16",
+    "brand": "MSI",
+    "category": "gaming_laptop",
+    "price": 157620,
+    "rating": 3.7,
+    "features": {
+      "cpu": "Intel i7",
+      "gpu": "RTX 4070"
+    },
+    "tags": [
+      "budget gaming",
+      "high refresh rate",
+      "gaming"
+    ],
+    "description": "High quality gaming laptop from MSI.",
+    "popularity_score": 0.46
+  },
+  {
+    "id": "prod_1fdf452ca4a6",
+    "name": "MSI Legion 15",
+    "brand": "MSI",
+    "category": "gaming_laptop",
+    "price": 171640,
+    "rating": 4.2,
+    "features": {
+      "cpu": "Intel i7",
+      "gpu": "RTX 4060"
+    },
+    "tags": [
+      "rtx",
+      "rgb",
+      "gaming",
+      "performance"
+    ],
+    "description": "High quality gaming laptop from MSI.",
+    "popularity_score": 0.62
+  },
+  {
+    "id": "prod_8ee3de23d130",
+    "name": "MSI Blade 17",
+    "brand": "MSI",
+    "category": "gaming_laptop",
+    "price": 97279,
+    "rating": 4.1,
+    "features": {
+      "cpu": "Intel i9",
+      "gpu": "RTX 4090"
+    },
+    "tags": [
+      "budget gaming",
+      "rgb"
+    ],
+    "description": "High quality gaming laptop from MSI.",
+    "popularity_score": 0.58
+  },
+  {
+    "id": "prod_38db5986ecc3",
+    "name": "Lenovo Predator 18",
+    "brand": "Lenovo",
+    "category": "gaming_laptop",
+    "price": 194730,
+    "rating": 4.8,
+    "features": {
+      "cpu": "Intel i7",
+      "gpu": "RTX 4060"
+    },
+    "tags": [
+      "performance",
+      "budget gaming"
+    ],
+    "description": "High quality gaming laptop from Lenovo.",
+    "popularity_score": 0.91
+  },
+  {
+    "id": "prod_78ded68a97cb",
+    "name": "Dell Predator 16",
+    "brand": "Dell",
+    "category": "gaming_laptop",
+    "price": 251887,
+    "rating": 4.0,
+    "features": {
+      "cpu": "Ryzen 7",
+      "gpu": "RTX 4090"
+    },
+    "tags": [
+      "rgb",
+      "budget gaming",
+      "gaming",
+      "creator",
+      "high refresh rate"
+    ],
+    "description": "High quality gaming laptop from Dell.",
+    "popularity_score": 0.76
+  },
+  {
+    "id": "prod_65093e8302d7",
+    "name": "Alienware Blade 18",
+    "brand": "Alienware",
+    "category": "gaming_laptop",
+    "price": 157693,
+    "rating": 4.2,
+    "features": {
+      "cpu": "Ryzen 9",
+      "gpu": "RTX 4060"
+    },
+    "tags": [
+      "performance",
+      "budget gaming",
+      "rtx"
+    ],
+    "description": "High quality gaming laptop from Alienware.",
+    "popularity_score": 0.75
+  },
+  {
+    "id": "prod_21bf5b8896c6",
+    "name": "ASUS Legion 17",
+    "brand": "ASUS",
+    "category": "gaming_laptop",
+    "price": 109340,
+    "rating": 3.9,
+    "features": {
+      "cpu": "Intel i9",
+      "gpu": "RTX 4070"
+    },
+    "tags": [
+      "rtx",
+      "high refresh rate",
+      "creator",
+      "performance",
+      "budget gaming"
+    ],
+    "description": "High quality gaming laptop from ASUS.",
+    "popularity_score": 0.18
+  },
+  {
+    "id": "prod_347661cbbb06",
+    "name": "Lenovo Legion 14",
+    "brand": "Lenovo",
+    "category": "gaming_laptop",
+    "price": 286114,
+    "rating": 4.8,
+    "features": {
+      "cpu": "Ryzen 7",
+      "gpu": "RTX 4050"
+    },
+    "tags": [
+      "rgb",
+      "gaming"
+    ],
+    "description": "High quality gaming laptop from Lenovo.",
+    "popularity_score": 0.95
+  },
+  {
+    "id": "prod_d941e40179dd",
+    "name": "Gigabyte Legion 16",
+    "brand": "Gigabyte",
+    "category": "gaming_laptop",
+    "price": 86738,
+    "rating": 4.1,
+    "features": {
+      "cpu": "Intel i9",
+      "gpu": "RTX 4060"
+    },
+    "tags": [
+      "rtx",
+      "budget gaming"
+    ],
+    "description": "High quality gaming laptop from Gigabyte.",
+    "popularity_score": 0.96
+  },
+  {
+    "id": "prod_bbc0bc002f7a",
+    "name": "HP Stealth 16",
+    "brand": "HP",
+    "category": "gaming_laptop",
+    "price": 77305,
+    "rating": 4.8,
+    "features": {
+      "cpu": "Ryzen 7",
+      "gpu": "RTX 4070"
+    },
+    "tags": [
+      "gaming",
+      "rtx"
+    ],
+    "description": "High quality gaming laptop from HP.",
+    "popularity_score": 0.7
+  },
+  {
+    "id": "prod_f81251f42ec7",
+    "name": "Lenovo Legion 18",
+    "brand": "Lenovo",
+    "category": "gaming_laptop",
+    "price": 235946,
+    "rating": 3.8,
+    "features": {
+      "cpu": "Intel i9",
+      "gpu": "RTX 4070"
+    },
+    "tags": [
+      "rgb",
+      "rtx",
+      "gaming",
+      "high refresh rate"
+    ],
+    "description": "High quality gaming laptop from Lenovo.",
+    "popularity_score": 0.82
+  },
+  {
+    "id": "prod_d49488828f37",
+    "name": "Lenovo Legion 15",
+    "brand": "Lenovo",
+    "category": "gaming_laptop",
+    "price": 64617,
+    "rating": 3.5,
+    "features": {
+      "cpu": "Ryzen 7",
+      "gpu": "RTX 4090"
+    },
+    "tags": [
+      "high refresh rate",
+      "creator",
+      "rgb",
+      "budget gaming",
+      "performance"
+    ],
+    "description": "High quality gaming laptop from Lenovo.",
+    "popularity_score": 0.65
+  },
+  {
+    "id": "prod_6793f3fca4e9",
+    "name": "MSI Legion 18",
+    "brand": "MSI",
+    "category": "gaming_laptop",
+    "price": 256683,
+    "rating": 3.9,
+    "features": {
+      "cpu": "Intel i7",
+      "gpu": "RTX 4070"
+    },
+    "tags": [
+      "gaming",
+      "high refresh rate",
+      "creator",
+      "budget gaming"
+    ],
+    "description": "High quality gaming laptop from MSI.",
+    "popularity_score": 0.73
+  },
+  {
+    "id": "prod_582caefa290f",
+    "name": "Alienware Alienware 18",
+    "brand": "Alienware",
+    "category": "gaming_laptop",
+    "price": 134903,
+    "rating": 3.8,
+    "features": {
+      "cpu": "Intel i7",
+      "gpu": "RTX 4090"
+    },
+    "tags": [
+      "gaming",
+      "budget gaming",
+      "rtx",
+      "high refresh rate"
+    ],
+    "description": "High quality gaming laptop from Alienware.",
+    "popularity_score": 0.7
+  },
+  {
+    "id": "prod_8e3cf5521d61",
+    "name": "Alienware Blade 17",
+    "brand": "Alienware",
+    "category": "gaming_laptop",
+    "price": 182940,
+    "rating": 3.6,
+    "features": {
+      "cpu": "Ryzen 9",
+      "gpu": "RTX 4080"
+    },
+    "tags": [
+      "rgb",
+      "gaming",
+      "budget gaming",
+      "rtx",
+      "high refresh rate"
+    ],
+    "description": "High quality gaming laptop from Alienware.",
+    "popularity_score": 0.23
+  },
+  {
+    "id": "prod_befd510ef0a2",
+    "name": "Lenovo ROG Strix 16",
+    "brand": "Lenovo",
+    "category": "gaming_laptop",
+    "price": 61662,
+    "rating": 4.7,
+    "features": {
+      "cpu": "Ryzen 7",
+      "gpu": "RTX 4060"
+    },
+    "tags": [
+      "budget gaming",
+      "gaming",
+      "creator"
+    ],
+    "description": "High quality gaming laptop from Lenovo.",
+    "popularity_score": 0.21
+  },
+  {
+    "id": "prod_82a866675735",
+    "name": "Gigabyte ROG Strix 15",
+    "brand": "Gigabyte",
+    "category": "gaming_laptop",
+    "price": 93493,
+    "rating": 4.3,
+    "features": {
+      "cpu": "Ryzen 9",
+      "gpu": "RTX 4080"
+    },
+    "tags": [
+      "performance",
+      "budget gaming",
+      "high refresh rate",
+      "gaming",
+      "rgb"
+    ],
+    "description": "High quality gaming laptop from Gigabyte.",
+    "popularity_score": 0.93
+  },
+  {
+    "id": "prod_168b1eff34fd",
+    "name": "Dell ROG Strix 14",
+    "brand": "Dell",
+    "category": "gaming_laptop",
+    "price": 272005,
+    "rating": 4.0,
+    "features": {
+      "cpu": "Intel i9",
+      "gpu": "RTX 4080"
+    },
+    "tags": [
+      "budget gaming",
+      "gaming"
+    ],
+    "description": "High quality gaming laptop from Dell.",
+    "popularity_score": 0.42
+  },
+  {
+    "id": "prod_907cbb4f623c",
+    "name": "Alienware TUF 18",
+    "brand": "Alienware",
+    "category": "gaming_laptop",
+    "price": 242698,
+    "rating": 4.3,
+    "features": {
+      "cpu": "Intel i9",
+      "gpu": "RTX 4060"
+    },
+    "tags": [
+      "performance",
+      "high refresh rate",
+      "gaming"
+    ],
+    "description": "High quality gaming laptop from Alienware.",
+    "popularity_score": 0.14
+  },
+  {
+    "id": "prod_3ed2d50eefe5",
+    "name": "TCL 85-inch Bravia 4K Smart TV",
+    "brand": "TCL",
+    "category": "smart_tv",
+    "price": 215389,
+    "rating": 4.3,
+    "features": {
+      "resolution": "4K UHD",
+      "refresh_rate": "144Hz"
+    },
+    "tags": [
+      "gaming mode",
+      "4k",
+      "budget"
+    ],
+    "description": "High quality smart tv from TCL.",
+    "popularity_score": 0.87
+  },
+  {
+    "id": "prod_3dcdaaab620c",
+    "name": "Samsung 85-inch UHD 4K Smart TV",
+    "brand": "Samsung",
+    "category": "smart_tv",
+    "price": 41054,
+    "rating": 4.2,
+    "features": {
+      "resolution": "4K UHD",
+      "refresh_rate": "60Hz"
+    },
+    "tags": [
+      "gaming mode",
+      "budget",
+      "4k",
+      "smart",
+      "qled"
+    ],
+    "description": "High quality smart tv from Samsung.",
+    "popularity_score": 0.76
+  },
+  {
+    "id": "prod_a7cec0c9479d",
+    "name": "LG 65-inch Crystal 4K Smart TV",
+    "brand": "LG",
+    "category": "smart_tv",
+    "price": 123021,
+    "rating": 4.7,
+    "features": {
+      "resolution": "4K UHD",
+      "refresh_rate": "120Hz"
+    },
+    "tags": [
+      "hdr",
+      "dolby vision"
+    ],
+    "description": "High quality smart tv from LG.",
+    "popularity_score": 0.36
+  },
+  {
+    "id": "prod_79836e6c1a13",
+    "name": "Samsung 43-inch UHD 4K Smart TV",
+    "brand": "Samsung",
+    "category": "smart_tv",
+    "price": 163391,
+    "rating": 4.1,
+    "features": {
+      "resolution": "4K UHD",
+      "refresh_rate": "60Hz"
+    },
+    "tags": [
+      "4k",
+      "smart",
+      "oled"
+    ],
+    "description": "High quality smart tv from Samsung.",
+    "popularity_score": 0.44
+  },
+  {
+    "id": "prod_d8d449b7be43",
+    "name": "Hisense 75-inch UHD 4K Smart TV",
+    "brand": "Hisense",
+    "category": "smart_tv",
+    "price": 153398,
+    "rating": 3.7,
+    "features": {
+      "resolution": "4K UHD",
+      "refresh_rate": "120Hz"
+    },
+    "tags": [
+      "oled",
+      "qled"
+    ],
+    "description": "High quality smart tv from Hisense.",
+    "popularity_score": 0.83
+  },
+  {
+    "id": "prod_1a59beff7a89",
+    "name": "Sony 75-inch OLED 4K Smart TV",
+    "brand": "Sony",
+    "category": "smart_tv",
+    "price": 206764,
+    "rating": 3.9,
+    "features": {
+      "resolution": "4K UHD",
+      "refresh_rate": "144Hz"
+    },
+    "tags": [
+      "smart",
+      "4k",
+      "budget",
+      "hdr",
+      "oled"
+    ],
+    "description": "High quality smart tv from Sony.",
+    "popularity_score": 0.91
+  },
+  {
+    "id": "prod_030cd50222c0",
+    "name": "Panasonic 75-inch OLED 4K Smart TV",
+    "brand": "Panasonic",
+    "category": "smart_tv",
+    "price": 46020,
+    "rating": 4.6,
+    "features": {
+      "resolution": "4K UHD",
+      "refresh_rate": "120Hz"
+    },
+    "tags": [
+      "hdr",
+      "gaming mode",
+      "budget",
+      "dolby vision",
+      "qled"
+    ],
+    "description": "High quality smart tv from Panasonic.",
+    "popularity_score": 0.7
+  },
+  {
+    "id": "prod_0f0ec4ab69c4",
+    "name": "LG 43-inch Crystal 4K Smart TV",
+    "brand": "LG",
+    "category": "smart_tv",
+    "price": 208078,
+    "rating": 3.9,
+    "features": {
+      "resolution": "4K UHD",
+      "refresh_rate": "60Hz"
+    },
+    "tags": [
+      "smart",
+      "gaming mode"
+    ],
+    "description": "High quality smart tv from LG.",
+    "popularity_score": 0.18
+  },
+  {
+    "id": "prod_b9a252e000c8",
+    "name": "Vizio 75-inch Mini-LED 4K Smart TV",
+    "brand": "Vizio",
+    "category": "smart_tv",
+    "price": 183057,
+    "rating": 3.7,
+    "features": {
+      "resolution": "4K UHD",
+      "refresh_rate": "60Hz"
+    },
+    "tags": [
+      "smart",
+      "gaming mode"
+    ],
+    "description": "High quality smart tv from Vizio.",
+    "popularity_score": 0.19
+  },
+  {
+    "id": "prod_025223826b31",
+    "name": "Sony 75-inch OLED 4K Smart TV",
+    "brand": "Sony",
+    "category": "smart_tv",
+    "price": 190108,
+    "rating": 4.8,
+    "features": {
+      "resolution": "4K UHD",
+      "refresh_rate": "60Hz"
+    },
+    "tags": [
+      "hdr",
+      "budget",
+      "4k"
+    ],
+    "description": "High quality smart tv from Sony.",
+    "popularity_score": 0.6
+  },
+  {
+    "id": "prod_9b7e59fbb9a1",
+    "name": "Panasonic 65-inch Mini-LED 4K Smart TV",
+    "brand": "Panasonic",
+    "category": "smart_tv",
+    "price": 152935,
+    "rating": 3.6,
+    "features": {
+      "resolution": "4K UHD",
+      "refresh_rate": "60Hz"
+    },
+    "tags": [
+      "budget",
+      "hdr",
+      "qled",
+      "4k"
+    ],
+    "description": "High quality smart tv from Panasonic.",
+    "popularity_score": 0.34
+  },
+  {
+    "id": "prod_87de7ac12963",
+    "name": "TCL 50-inch Mini-LED 4K Smart TV",
+    "brand": "TCL",
+    "category": "smart_tv",
+    "price": 164159,
+    "rating": 4.8,
+    "features": {
+      "resolution": "4K UHD",
+      "refresh_rate": "144Hz"
+    },
+    "tags": [
+      "hdr",
+      "gaming mode",
+      "budget"
+    ],
+    "description": "High quality smart tv from TCL.",
+    "popularity_score": 0.31
+  },
+  {
+    "id": "prod_c79be586ff61",
+    "name": "Sony 50-inch QLED 4K Smart TV",
+    "brand": "Sony",
+    "category": "smart_tv",
+    "price": 203026,
+    "rating": 3.9,
+    "features": {
+      "resolution": "4K UHD",
+      "refresh_rate": "120Hz"
+    },
+    "tags": [
+      "4k",
+      "qled"
+    ],
+    "description": "High quality smart tv from Sony.",
+    "popularity_score": 0.9
+  },
+  {
+    "id": "prod_27401912bf25",
+    "name": "Hisense 75-inch QLED 4K Smart TV",
+    "brand": "Hisense",
+    "category": "smart_tv",
+    "price": 148016,
+    "rating": 4.9,
+    "features": {
+      "resolution": "4K UHD",
+      "refresh_rate": "60Hz"
+    },
+    "tags": [
+      "qled",
+      "oled",
+      "4k",
+      "hdr"
+    ],
+    "description": "High quality smart tv from Hisense.",
+    "popularity_score": 0.27
+  },
+  {
+    "id": "prod_c519ea4d96dd",
+    "name": "Hisense 65-inch Mini-LED 4K Smart TV",
+    "brand": "Hisense",
+    "category": "smart_tv",
+    "price": 53186,
+    "rating": 4.1,
+    "features": {
+      "resolution": "4K UHD",
+      "refresh_rate": "144Hz"
+    },
+    "tags": [
+      "dolby vision",
+      "gaming mode"
+    ],
+    "description": "High quality smart tv from Hisense.",
+    "popularity_score": 0.93
+  },
+  {
+    "id": "prod_b987d089b3df",
+    "name": "Toshiba 75-inch UHD 4K Smart TV",
+    "brand": "Toshiba",
+    "category": "smart_tv",
+    "price": 239888,
+    "rating": 4.9,
+    "features": {
+      "resolution": "4K UHD",
+      "refresh_rate": "120Hz"
+    },
+    "tags": [
+      "dolby vision",
+      "smart"
+    ],
+    "description": "High quality smart tv from Toshiba.",
+    "popularity_score": 0.35
+  },
+  {
+    "id": "prod_9eda80ff1b79",
+    "name": "Sony 75-inch QLED 4K Smart TV",
+    "brand": "Sony",
+    "category": "smart_tv",
+    "price": 124835,
+    "rating": 4.8,
+    "features": {
+      "resolution": "4K UHD",
+      "refresh_rate": "60Hz"
+    },
+    "tags": [
+      "gaming mode",
+      "qled",
+      "smart",
+      "oled"
+    ],
+    "description": "High quality smart tv from Sony.",
+    "popularity_score": 0.32
+  },
+  {
+    "id": "prod_e6a5f3607d5c",
+    "name": "Panasonic 65-inch OLED 4K Smart TV",
+    "brand": "Panasonic",
+    "category": "smart_tv",
+    "price": 102738,
+    "rating": 4.4,
+    "features": {
+      "resolution": "4K UHD",
+      "refresh_rate": "144Hz"
+    },
+    "tags": [
+      "budget",
+      "hdr"
+    ],
+    "description": "High quality smart tv from Panasonic.",
+    "popularity_score": 0.81
+  },
+  {
+    "id": "prod_5b3a20f0fb90",
+    "name": "LG 65-inch UHD 4K Smart TV",
+    "brand": "LG",
+    "category": "smart_tv",
+    "price": 93158,
+    "rating": 4.4,
+    "features": {
+      "resolution": "4K UHD",
+      "refresh_rate": "144Hz"
+    },
+    "tags": [
+      "qled",
+      "gaming mode"
+    ],
+    "description": "High quality smart tv from LG.",
+    "popularity_score": 0.63
+  },
+  {
+    "id": "prod_31bd7f3106e4",
+    "name": "Samsung 75-inch Crystal 4K Smart TV",
+    "brand": "Samsung",
+    "category": "smart_tv",
+    "price": 176234,
+    "rating": 4.0,
+    "features": {
+      "resolution": "4K UHD",
+      "refresh_rate": "144Hz"
+    },
+    "tags": [
+      "smart",
+      "gaming mode"
+    ],
+    "description": "High quality smart tv from Samsung.",
+    "popularity_score": 0.32
+  },
+  {
+    "id": "prod_0a13f790a90e",
+    "name": "Samsung 50-inch UHD 4K Smart TV",
+    "brand": "Samsung",
+    "category": "smart_tv",
+    "price": 231761,
+    "rating": 3.6,
+    "features": {
+      "resolution": "4K UHD",
+      "refresh_rate": "120Hz"
+    },
+    "tags": [
+      "4k",
+      "smart",
+      "dolby vision",
+      "hdr",
+      "gaming mode"
+    ],
+    "description": "High quality smart tv from Samsung.",
+    "popularity_score": 0.73
+  },
+  {
+    "id": "prod_6586cc58217d",
+    "name": "Hisense 43-inch UHD 4K Smart TV",
+    "brand": "Hisense",
+    "category": "smart_tv",
+    "price": 203969,
+    "rating": 3.6,
+    "features": {
+      "resolution": "4K UHD",
+      "refresh_rate": "60Hz"
+    },
+    "tags": [
+      "oled",
+      "smart",
+      "hdr",
+      "qled"
+    ],
+    "description": "High quality smart tv from Hisense.",
+    "popularity_score": 0.29
+  },
+  {
+    "id": "prod_15627116ad28",
+    "name": "Vizio 65-inch OLED 4K Smart TV",
+    "brand": "Vizio",
+    "category": "smart_tv",
+    "price": 103971,
+    "rating": 3.8,
+    "features": {
+      "resolution": "4K UHD",
+      "refresh_rate": "120Hz"
+    },
+    "tags": [
+      "oled",
+      "smart",
+      "dolby vision"
+    ],
+    "description": "High quality smart tv from Vizio.",
+    "popularity_score": 0.5
+  },
+  {
+    "id": "prod_690a8b7bbc95",
+    "name": "Xiaomi 50-inch Bravia 4K Smart TV",
+    "brand": "Xiaomi",
+    "category": "smart_tv",
+    "price": 73352,
+    "rating": 4.8,
+    "features": {
+      "resolution": "4K UHD",
+      "refresh_rate": "120Hz"
+    },
+    "tags": [
+      "budget",
+      "hdr",
+      "smart",
+      "oled",
+      "gaming mode"
+    ],
+    "description": "High quality smart tv from Xiaomi.",
+    "popularity_score": 0.82
+  },
+  {
+    "id": "prod_2422d5e8f297",
+    "name": "Toshiba 55-inch OLED 4K Smart TV",
+    "brand": "Toshiba",
+    "category": "smart_tv",
+    "price": 224701,
+    "rating": 3.9,
+    "features": {
+      "resolution": "4K UHD",
+      "refresh_rate": "60Hz"
+    },
+    "tags": [
+      "4k",
+      "dolby vision",
+      "hdr",
+      "gaming mode",
+      "oled"
+    ],
+    "description": "High quality smart tv from Toshiba.",
+    "popularity_score": 0.13
+  },
+  {
+    "id": "prod_5fa7c10ca914",
+    "name": "Toshiba 85-inch Mini-LED 4K Smart TV",
+    "brand": "Toshiba",
+    "category": "smart_tv",
+    "price": 147129,
+    "rating": 4.5,
+    "features": {
+      "resolution": "4K UHD",
+      "refresh_rate": "120Hz"
+    },
+    "tags": [
+      "oled",
+      "4k",
+      "hdr",
+      "budget"
+    ],
+    "description": "High quality smart tv from Toshiba.",
+    "popularity_score": 0.25
+  },
+  {
+    "id": "prod_52eeb900e799",
+    "name": "Hisense 65-inch Crystal 4K Smart TV",
+    "brand": "Hisense",
+    "category": "smart_tv",
+    "price": 89566,
+    "rating": 4.9,
+    "features": {
+      "resolution": "4K UHD",
+      "refresh_rate": "60Hz"
+    },
+    "tags": [
+      "hdr",
+      "budget",
+      "oled",
+      "smart"
+    ],
+    "description": "High quality smart tv from Hisense.",
+    "popularity_score": 0.44
+  },
+  {
+    "id": "prod_a15e766435b7",
+    "name": "TCL 85-inch QLED 4K Smart TV",
+    "brand": "TCL",
+    "category": "smart_tv",
+    "price": 234107,
+    "rating": 3.5,
+    "features": {
+      "resolution": "4K UHD",
+      "refresh_rate": "144Hz"
+    },
+    "tags": [
+      "hdr",
+      "budget",
+      "4k",
+      "smart"
+    ],
+    "description": "High quality smart tv from TCL.",
+    "popularity_score": 0.32
+  },
+  {
+    "id": "prod_ba1bb9299828",
+    "name": "Samsung 43-inch Mini-LED 4K Smart TV",
+    "brand": "Samsung",
+    "category": "smart_tv",
+    "price": 248704,
+    "rating": 4.4,
+    "features": {
+      "resolution": "4K UHD",
+      "refresh_rate": "60Hz"
+    },
+    "tags": [
+      "gaming mode",
+      "4k",
+      "budget"
+    ],
+    "description": "High quality smart tv from Samsung.",
+    "popularity_score": 0.31
+  },
+  {
+    "id": "prod_9239470b7ef3",
+    "name": "Vizio 50-inch Bravia 4K Smart TV",
+    "brand": "Vizio",
+    "category": "smart_tv",
+    "price": 60950,
+    "rating": 3.7,
+    "features": {
+      "resolution": "4K UHD",
+      "refresh_rate": "120Hz"
+    },
+    "tags": [
+      "oled",
+      "dolby vision"
+    ],
+    "description": "High quality smart tv from Vizio.",
+    "popularity_score": 0.28
+  },
+  {
+    "id": "prod_d4fee1397ac4",
+    "name": "Philips 85-inch UHD 4K Smart TV",
+    "brand": "Philips",
+    "category": "smart_tv",
+    "price": 201053,
+    "rating": 4.7,
+    "features": {
+      "resolution": "4K UHD",
+      "refresh_rate": "144Hz"
+    },
+    "tags": [
+      "hdr",
+      "4k",
+      "dolby vision"
+    ],
+    "description": "High quality smart tv from Philips.",
+    "popularity_score": 0.33
+  },
+  {
+    "id": "prod_c5ee7034f552",
+    "name": "Sony 75-inch Mini-LED 4K Smart TV",
+    "brand": "Sony",
+    "category": "smart_tv",
+    "price": 41239,
+    "rating": 3.7,
+    "features": {
+      "resolution": "4K UHD",
+      "refresh_rate": "60Hz"
+    },
+    "tags": [
+      "smart",
+      "4k",
+      "dolby vision",
+      "gaming mode",
+      "hdr"
+    ],
+    "description": "High quality smart tv from Sony.",
+    "popularity_score": 0.49
+  },
+  {
+    "id": "prod_44c9e12b27f2",
+    "name": "Samsung 65-inch UHD 4K Smart TV",
+    "brand": "Samsung",
+    "category": "smart_tv",
+    "price": 108148,
+    "rating": 4.5,
+    "features": {
+      "resolution": "4K UHD",
+      "refresh_rate": "144Hz"
+    },
+    "tags": [
+      "4k",
+      "hdr",
+      "smart",
+      "oled",
+      "dolby vision"
+    ],
+    "description": "High quality smart tv from Samsung.",
+    "popularity_score": 0.88
+  },
+  {
+    "id": "prod_e2f19084f14b",
+    "name": "Xiaomi 43-inch OLED 4K Smart TV",
+    "brand": "Xiaomi",
+    "category": "smart_tv",
+    "price": 53419,
+    "rating": 4.3,
+    "features": {
+      "resolution": "4K UHD",
+      "refresh_rate": "144Hz"
+    },
+    "tags": [
+      "qled",
+      "smart",
+      "4k",
+      "hdr",
+      "budget"
+    ],
+    "description": "High quality smart tv from Xiaomi.",
+    "popularity_score": 0.11
+  },
+  {
+    "id": "prod_359b3343db40",
+    "name": "Samsung 43-inch Bravia 4K Smart TV",
+    "brand": "Samsung",
+    "category": "smart_tv",
+    "price": 181431,
+    "rating": 3.6,
+    "features": {
+      "resolution": "4K UHD",
+      "refresh_rate": "144Hz"
+    },
+    "tags": [
+      "qled",
+      "hdr",
+      "oled",
+      "gaming mode",
+      "smart"
+    ],
+    "description": "High quality smart tv from Samsung.",
+    "popularity_score": 0.16
+  },
+  {
+    "id": "prod_c176a38fe6a2",
+    "name": "Toshiba 55-inch QLED 4K Smart TV",
+    "brand": "Toshiba",
+    "category": "smart_tv",
+    "price": 210973,
+    "rating": 3.7,
+    "features": {
+      "resolution": "4K UHD",
+      "refresh_rate": "60Hz"
+    },
+    "tags": [
+      "oled",
+      "smart"
+    ],
+    "description": "High quality smart tv from Toshiba.",
+    "popularity_score": 0.73
+  },
+  {
+    "id": "prod_e10a4bb8cdf8",
+    "name": "Hisense 65-inch Bravia 4K Smart TV",
+    "brand": "Hisense",
+    "category": "smart_tv",
+    "price": 196768,
+    "rating": 4.9,
+    "features": {
+      "resolution": "4K UHD",
+      "refresh_rate": "60Hz"
+    },
+    "tags": [
+      "qled",
+      "smart",
+      "gaming mode",
+      "dolby vision"
+    ],
+    "description": "High quality smart tv from Hisense.",
+    "popularity_score": 0.26
+  },
+  {
+    "id": "prod_efc6202ee8a3",
+    "name": "Sony 65-inch Mini-LED 4K Smart TV",
+    "brand": "Sony",
+    "category": "smart_tv",
+    "price": 161466,
+    "rating": 4.6,
+    "features": {
+      "resolution": "4K UHD",
+      "refresh_rate": "120Hz"
+    },
+    "tags": [
+      "gaming mode",
+      "oled",
+      "hdr",
+      "smart"
+    ],
+    "description": "High quality smart tv from Sony.",
+    "popularity_score": 0.55
+  },
+  {
+    "id": "prod_04380c1f0fef",
+    "name": "Samsung 55-inch QLED 4K Smart TV",
+    "brand": "Samsung",
+    "category": "smart_tv",
+    "price": 237099,
+    "rating": 4.6,
+    "features": {
+      "resolution": "4K UHD",
+      "refresh_rate": "60Hz"
+    },
+    "tags": [
+      "smart",
+      "gaming mode"
+    ],
+    "description": "High quality smart tv from Samsung.",
+    "popularity_score": 0.42
+  },
+  {
+    "id": "prod_b91631c5eb0f",
+    "name": "Philips 50-inch OLED 4K Smart TV",
+    "brand": "Philips",
+    "category": "smart_tv",
+    "price": 65346,
+    "rating": 3.7,
+    "features": {
+      "resolution": "4K UHD",
+      "refresh_rate": "60Hz"
+    },
+    "tags": [
+      "4k",
+      "qled",
+      "hdr",
+      "budget",
+      "oled"
+    ],
+    "description": "High quality smart tv from Philips.",
+    "popularity_score": 0.38
+  },
+  {
+    "id": "prod_566f40113d0d",
+    "name": "Xiaomi 75-inch Mini-LED 4K Smart TV",
+    "brand": "Xiaomi",
+    "category": "smart_tv",
+    "price": 146293,
+    "rating": 4.8,
+    "features": {
+      "resolution": "4K UHD",
+      "refresh_rate": "60Hz"
+    },
+    "tags": [
+      "hdr",
+      "dolby vision",
+      "smart",
+      "gaming mode"
+    ],
+    "description": "High quality smart tv from Xiaomi.",
+    "popularity_score": 0.97
+  },
+  {
+    "id": "prod_fde317a2f27d",
+    "name": "Vizio 43-inch QLED 4K Smart TV",
+    "brand": "Vizio",
+    "category": "smart_tv",
+    "price": 118215,
+    "rating": 3.6,
+    "features": {
+      "resolution": "4K UHD",
+      "refresh_rate": "60Hz"
+    },
+    "tags": [
+      "qled",
+      "budget",
+      "hdr"
+    ],
+    "description": "High quality smart tv from Vizio.",
+    "popularity_score": 0.71
+  },
+  {
+    "id": "prod_45eb31015037",
+    "name": "Hisense 50-inch OLED 4K Smart TV",
+    "brand": "Hisense",
+    "category": "smart_tv",
+    "price": 146871,
+    "rating": 3.8,
+    "features": {
+      "resolution": "4K UHD",
+      "refresh_rate": "60Hz"
+    },
+    "tags": [
+      "budget",
+      "hdr",
+      "4k",
+      "oled"
+    ],
+    "description": "High quality smart tv from Hisense.",
+    "popularity_score": 0.7
+  },
+  {
+    "id": "prod_e76f24e8536a",
+    "name": "LG 85-inch QLED 4K Smart TV",
+    "brand": "LG",
+    "category": "smart_tv",
+    "price": 179844,
+    "rating": 4.6,
+    "features": {
+      "resolution": "4K UHD",
+      "refresh_rate": "60Hz"
+    },
+    "tags": [
+      "hdr",
+      "4k",
+      "gaming mode",
+      "qled",
+      "smart"
+    ],
+    "description": "High quality smart tv from LG.",
+    "popularity_score": 0.12
+  },
+  {
+    "id": "prod_0e10a29c4a03",
+    "name": "Xiaomi 85-inch Mini-LED 4K Smart TV",
+    "brand": "Xiaomi",
+    "category": "smart_tv",
+    "price": 235300,
+    "rating": 3.8,
+    "features": {
+      "resolution": "4K UHD",
+      "refresh_rate": "144Hz"
+    },
+    "tags": [
+      "qled",
+      "oled",
+      "hdr"
+    ],
+    "description": "High quality smart tv from Xiaomi.",
+    "popularity_score": 0.6
+  },
+  {
+    "id": "prod_58db6b7f0c7d",
+    "name": "Panasonic 50-inch Bravia 4K Smart TV",
+    "brand": "Panasonic",
+    "category": "smart_tv",
+    "price": 40131,
+    "rating": 3.9,
+    "features": {
+      "resolution": "4K UHD",
+      "refresh_rate": "60Hz"
+    },
+    "tags": [
+      "4k",
+      "qled",
+      "budget",
+      "oled",
+      "gaming mode"
+    ],
+    "description": "High quality smart tv from Panasonic.",
+    "popularity_score": 0.33
+  },
+  {
+    "id": "prod_e80ccaf98a6d",
+    "name": "Samsung 43-inch Mini-LED 4K Smart TV",
+    "brand": "Samsung",
+    "category": "smart_tv",
+    "price": 213094,
+    "rating": 3.6,
+    "features": {
+      "resolution": "4K UHD",
+      "refresh_rate": "60Hz"
+    },
+    "tags": [
+      "dolby vision",
+      "oled",
+      "hdr",
+      "qled"
+    ],
+    "description": "High quality smart tv from Samsung.",
+    "popularity_score": 0.73
+  },
+  {
+    "id": "prod_28fa06a93161",
+    "name": "Toshiba 50-inch QLED 4K Smart TV",
+    "brand": "Toshiba",
+    "category": "smart_tv",
+    "price": 154456,
+    "rating": 4.1,
+    "features": {
+      "resolution": "4K UHD",
+      "refresh_rate": "120Hz"
+    },
+    "tags": [
+      "4k",
+      "hdr"
+    ],
+    "description": "High quality smart tv from Toshiba.",
+    "popularity_score": 0.68
+  },
+  {
+    "id": "prod_704b3447fd7c",
+    "name": "Samsung 55-inch UHD 4K Smart TV",
+    "brand": "Samsung",
+    "category": "smart_tv",
+    "price": 120144,
+    "rating": 4.5,
+    "features": {
+      "resolution": "4K UHD",
+      "refresh_rate": "120Hz"
+    },
+    "tags": [
+      "oled",
+      "gaming mode"
+    ],
+    "description": "High quality smart tv from Samsung.",
+    "popularity_score": 0.79
+  },
+  {
+    "id": "prod_6983e389f3ca",
+    "name": "Samsung 43-inch Crystal 4K Smart TV",
+    "brand": "Samsung",
+    "category": "smart_tv",
+    "price": 132665,
+    "rating": 3.9,
+    "features": {
+      "resolution": "4K UHD",
+      "refresh_rate": "120Hz"
+    },
+    "tags": [
+      "gaming mode",
+      "smart",
+      "dolby vision"
+    ],
+    "description": "High quality smart tv from Samsung.",
+    "popularity_score": 0.74
+  },
+  {
+    "id": "prod_f6f63781f129",
+    "name": "Vizio 65-inch OLED 4K Smart TV",
+    "brand": "Vizio",
+    "category": "smart_tv",
+    "price": 93539,
+    "rating": 4.1,
+    "features": {
+      "resolution": "4K UHD",
+      "refresh_rate": "60Hz"
+    },
+    "tags": [
+      "qled",
+      "4k",
+      "budget",
+      "dolby vision",
+      "oled"
+    ],
+    "description": "High quality smart tv from Vizio.",
+    "popularity_score": 0.21
+  },
+  {
+    "id": "prod_f710e7ed72dd",
+    "name": "Samsung 75-inch UHD 4K Smart TV",
+    "brand": "Samsung",
+    "category": "smart_tv",
+    "price": 197984,
+    "rating": 4.0,
+    "features": {
+      "resolution": "4K UHD",
+      "refresh_rate": "144Hz"
+    },
+    "tags": [
+      "4k",
+      "smart",
+      "gaming mode",
+      "budget",
+      "hdr"
+    ],
+    "description": "High quality smart tv from Samsung.",
+    "popularity_score": 0.91
+  },
+  {
+    "id": "prod_9de88eb4635e",
+    "name": "Panasonic 55-inch Bravia 4K Smart TV",
+    "brand": "Panasonic",
+    "category": "smart_tv",
+    "price": 119516,
+    "rating": 4.2,
+    "features": {
+      "resolution": "4K UHD",
+      "refresh_rate": "60Hz"
+    },
+    "tags": [
+      "budget",
+      "oled",
+      "qled"
+    ],
+    "description": "High quality smart tv from Panasonic.",
+    "popularity_score": 0.52
+  },
+  {
+    "id": "prod_08d92abe7298",
+    "name": "Samsung 85-inch Bravia 4K Smart TV",
+    "brand": "Samsung",
+    "category": "smart_tv",
+    "price": 34026,
+    "rating": 3.7,
+    "features": {
+      "resolution": "4K UHD",
+      "refresh_rate": "144Hz"
+    },
+    "tags": [
+      "hdr",
+      "oled",
+      "qled"
+    ],
+    "description": "High quality smart tv from Samsung.",
+    "popularity_score": 0.4
+  },
+  {
+    "id": "prod_7aacbea7022c",
+    "name": "Sony 55-inch Bravia 4K Smart TV",
+    "brand": "Sony",
+    "category": "smart_tv",
+    "price": 84295,
+    "rating": 4.3,
+    "features": {
+      "resolution": "4K UHD",
+      "refresh_rate": "120Hz"
+    },
+    "tags": [
+      "dolby vision",
+      "gaming mode"
+    ],
+    "description": "High quality smart tv from Sony.",
+    "popularity_score": 0.51
+  },
+  {
+    "id": "prod_5a673801296e",
+    "name": "Hisense 50-inch Bravia 4K Smart TV",
+    "brand": "Hisense",
+    "category": "smart_tv",
+    "price": 41807,
+    "rating": 3.8,
+    "features": {
+      "resolution": "4K UHD",
+      "refresh_rate": "120Hz"
+    },
+    "tags": [
+      "gaming mode",
+      "oled",
+      "qled",
+      "smart"
+    ],
+    "description": "High quality smart tv from Hisense.",
+    "popularity_score": 0.39
+  },
+  {
+    "id": "prod_def010caa470",
+    "name": "LG 85-inch OLED 4K Smart TV",
+    "brand": "LG",
+    "category": "smart_tv",
+    "price": 127341,
+    "rating": 4.2,
+    "features": {
+      "resolution": "4K UHD",
+      "refresh_rate": "120Hz"
+    },
+    "tags": [
+      "oled",
+      "dolby vision",
+      "hdr"
+    ],
+    "description": "High quality smart tv from LG.",
+    "popularity_score": 0.77
+  },
+  {
+    "id": "prod_83f2433c96c0",
+    "name": "LG 43-inch Bravia 4K Smart TV",
+    "brand": "LG",
+    "category": "smart_tv",
+    "price": 209114,
+    "rating": 4.7,
+    "features": {
+      "resolution": "4K UHD",
+      "refresh_rate": "144Hz"
+    },
+    "tags": [
+      "budget",
+      "hdr",
+      "gaming mode",
+      "dolby vision"
+    ],
+    "description": "High quality smart tv from LG.",
+    "popularity_score": 0.32
+  },
+  {
+    "id": "prod_514839dfb9de",
+    "name": "TCL 75-inch UHD 4K Smart TV",
+    "brand": "TCL",
+    "category": "smart_tv",
+    "price": 172628,
+    "rating": 4.2,
+    "features": {
+      "resolution": "4K UHD",
+      "refresh_rate": "120Hz"
+    },
+    "tags": [
+      "oled",
+      "qled",
+      "hdr",
+      "smart",
+      "gaming mode"
+    ],
+    "description": "High quality smart tv from TCL.",
+    "popularity_score": 0.91
+  },
+  {
+    "id": "prod_bf9c026476ab",
+    "name": "Xiaomi 75-inch OLED 4K Smart TV",
+    "brand": "Xiaomi",
+    "category": "smart_tv",
+    "price": 104428,
+    "rating": 4.2,
+    "features": {
+      "resolution": "4K UHD",
+      "refresh_rate": "60Hz"
+    },
+    "tags": [
+      "smart",
+      "oled"
+    ],
+    "description": "High quality smart tv from Xiaomi.",
+    "popularity_score": 0.89
+  },
+  {
+    "id": "prod_887df7b4d7a5",
+    "name": "Toshiba 55-inch Crystal 4K Smart TV",
+    "brand": "Toshiba",
+    "category": "smart_tv",
+    "price": 80935,
+    "rating": 3.7,
+    "features": {
+      "resolution": "4K UHD",
+      "refresh_rate": "144Hz"
+    },
+    "tags": [
+      "qled",
+      "4k",
+      "gaming mode"
+    ],
+    "description": "High quality smart tv from Toshiba.",
+    "popularity_score": 0.94
+  },
+  {
+    "id": "prod_bddf02e7a847",
+    "name": "Vizio 65-inch Mini-LED 4K Smart TV",
+    "brand": "Vizio",
+    "category": "smart_tv",
+    "price": 222428,
+    "rating": 4.2,
+    "features": {
+      "resolution": "4K UHD",
+      "refresh_rate": "144Hz"
+    },
+    "tags": [
+      "hdr",
+      "oled",
+      "qled",
+      "4k",
+      "gaming mode"
+    ],
+    "description": "High quality smart tv from Vizio.",
+    "popularity_score": 0.53
+  },
+  {
+    "id": "prod_8c2af2fbc71a",
+    "name": "Panasonic 50-inch UHD 4K Smart TV",
+    "brand": "Panasonic",
+    "category": "smart_tv",
+    "price": 136610,
+    "rating": 4.4,
+    "features": {
+      "resolution": "4K UHD",
+      "refresh_rate": "120Hz"
+    },
+    "tags": [
+      "dolby vision",
+      "oled",
+      "gaming mode",
+      "hdr"
+    ],
+    "description": "High quality smart tv from Panasonic.",
+    "popularity_score": 0.25
+  },
+  {
+    "id": "prod_789876938a32",
+    "name": "Samsung 50-inch Bravia 4K Smart TV",
+    "brand": "Samsung",
+    "category": "smart_tv",
+    "price": 100347,
+    "rating": 4.4,
+    "features": {
+      "resolution": "4K UHD",
+      "refresh_rate": "144Hz"
+    },
+    "tags": [
+      "hdr",
+      "4k",
+      "budget"
+    ],
+    "description": "High quality smart tv from Samsung.",
+    "popularity_score": 0.43
+  },
+  {
+    "id": "prod_8f63269a68ea",
+    "name": "LG 75-inch Mini-LED 4K Smart TV",
+    "brand": "LG",
+    "category": "smart_tv",
+    "price": 134648,
+    "rating": 4.4,
+    "features": {
+      "resolution": "4K UHD",
+      "refresh_rate": "120Hz"
+    },
+    "tags": [
+      "smart",
+      "oled",
+      "gaming mode",
+      "qled",
+      "4k"
+    ],
+    "description": "High quality smart tv from LG.",
+    "popularity_score": 0.7
+  },
+  {
+    "id": "prod_34a58416c7c0",
+    "name": "LG 65-inch Crystal 4K Smart TV",
+    "brand": "LG",
+    "category": "smart_tv",
+    "price": 79826,
+    "rating": 4.9,
+    "features": {
+      "resolution": "4K UHD",
+      "refresh_rate": "144Hz"
+    },
+    "tags": [
+      "4k",
+      "hdr"
+    ],
+    "description": "High quality smart tv from LG.",
+    "popularity_score": 0.74
+  },
+  {
+    "id": "prod_1bba1bc45326",
+    "name": "TCL 75-inch UHD 4K Smart TV",
+    "brand": "TCL",
+    "category": "smart_tv",
+    "price": 103660,
+    "rating": 4.2,
+    "features": {
+      "resolution": "4K UHD",
+      "refresh_rate": "144Hz"
+    },
+    "tags": [
+      "hdr",
+      "qled",
+      "budget",
+      "dolby vision"
+    ],
+    "description": "High quality smart tv from TCL.",
+    "popularity_score": 0.26
+  },
+  {
+    "id": "prod_f5f9e3f9d63b",
+    "name": "Philips 85-inch QLED 4K Smart TV",
+    "brand": "Philips",
+    "category": "smart_tv",
+    "price": 176015,
+    "rating": 3.6,
+    "features": {
+      "resolution": "4K UHD",
+      "refresh_rate": "144Hz"
+    },
+    "tags": [
+      "smart",
+      "dolby vision",
+      "oled"
+    ],
+    "description": "High quality smart tv from Philips.",
+    "popularity_score": 0.54
+  },
+  {
+    "id": "prod_249e7d96b5ee",
+    "name": "Hisense 43-inch UHD 4K Smart TV",
+    "brand": "Hisense",
+    "category": "smart_tv",
+    "price": 177965,
+    "rating": 4.2,
+    "features": {
+      "resolution": "4K UHD",
+      "refresh_rate": "144Hz"
+    },
+    "tags": [
+      "gaming mode",
+      "smart",
+      "4k"
+    ],
+    "description": "High quality smart tv from Hisense.",
+    "popularity_score": 0.24
+  },
+  {
+    "id": "prod_caac6ca8f948",
+    "name": "LG 65-inch OLED 4K Smart TV",
+    "brand": "LG",
+    "category": "smart_tv",
+    "price": 92997,
+    "rating": 4.4,
+    "features": {
+      "resolution": "4K UHD",
+      "refresh_rate": "144Hz"
+    },
+    "tags": [
+      "oled",
+      "smart",
+      "4k",
+      "qled"
+    ],
+    "description": "High quality smart tv from LG.",
+    "popularity_score": 0.91
+  },
+  {
+    "id": "prod_654c81114ce9",
+    "name": "Xiaomi 55-inch Bravia 4K Smart TV",
+    "brand": "Xiaomi",
+    "category": "smart_tv",
+    "price": 111017,
+    "rating": 4.7,
+    "features": {
+      "resolution": "4K UHD",
+      "refresh_rate": "60Hz"
+    },
+    "tags": [
+      "dolby vision",
+      "oled",
+      "budget"
+    ],
+    "description": "High quality smart tv from Xiaomi.",
+    "popularity_score": 0.99
+  },
+  {
+    "id": "prod_8f105b252d57",
+    "name": "Toshiba 85-inch UHD 4K Smart TV",
+    "brand": "Toshiba",
+    "category": "smart_tv",
+    "price": 160463,
+    "rating": 3.9,
+    "features": {
+      "resolution": "4K UHD",
+      "refresh_rate": "60Hz"
+    },
+    "tags": [
+      "oled",
+      "dolby vision",
+      "gaming mode",
+      "budget",
+      "smart"
+    ],
+    "description": "High quality smart tv from Toshiba.",
+    "popularity_score": 0.33
+  },
+  {
+    "id": "prod_54d7408570dd",
+    "name": "Xiaomi 85-inch Crystal 4K Smart TV",
+    "brand": "Xiaomi",
+    "category": "smart_tv",
+    "price": 107739,
+    "rating": 4.6,
+    "features": {
+      "resolution": "4K UHD",
+      "refresh_rate": "144Hz"
+    },
+    "tags": [
+      "smart",
+      "dolby vision",
+      "4k",
+      "qled"
+    ],
+    "description": "High quality smart tv from Xiaomi.",
+    "popularity_score": 0.6
+  },
+  {
+    "id": "prod_4b631d48e003",
+    "name": "Xiaomi 85-inch QLED 4K Smart TV",
+    "brand": "Xiaomi",
+    "category": "smart_tv",
+    "price": 32186,
+    "rating": 4.6,
+    "features": {
+      "resolution": "4K UHD",
+      "refresh_rate": "144Hz"
+    },
+    "tags": [
+      "hdr",
+      "budget"
+    ],
+    "description": "High quality smart tv from Xiaomi.",
+    "popularity_score": 0.46
+  },
+  {
+    "id": "prod_ada5e4e53bc2",
+    "name": "TCL 55-inch OLED 4K Smart TV",
+    "brand": "TCL",
+    "category": "smart_tv",
+    "price": 101495,
+    "rating": 3.9,
+    "features": {
+      "resolution": "4K UHD",
+      "refresh_rate": "60Hz"
+    },
+    "tags": [
+      "4k",
+      "smart",
+      "dolby vision",
+      "oled",
+      "hdr"
+    ],
+    "description": "High quality smart tv from TCL.",
+    "popularity_score": 0.42
+  },
+  {
+    "id": "prod_f06941694d70",
+    "name": "Philips 50-inch Crystal 4K Smart TV",
+    "brand": "Philips",
+    "category": "smart_tv",
+    "price": 195046,
+    "rating": 4.9,
+    "features": {
+      "resolution": "4K UHD",
+      "refresh_rate": "60Hz"
+    },
+    "tags": [
+      "qled",
+      "hdr",
+      "4k",
+      "oled"
+    ],
+    "description": "High quality smart tv from Philips.",
+    "popularity_score": 0.36
+  },
+  {
+    "id": "prod_de31b3c3c3ef",
+    "name": "Vizio 75-inch UHD 4K Smart TV",
+    "brand": "Vizio",
+    "category": "smart_tv",
+    "price": 104293,
+    "rating": 4.5,
+    "features": {
+      "resolution": "4K UHD",
+      "refresh_rate": "144Hz"
+    },
+    "tags": [
+      "budget",
+      "oled",
+      "4k"
+    ],
+    "description": "High quality smart tv from Vizio.",
+    "popularity_score": 0.7
+  },
+  {
+    "id": "prod_10377de9f630",
+    "name": "Hisense 75-inch Mini-LED 4K Smart TV",
+    "brand": "Hisense",
+    "category": "smart_tv",
+    "price": 191394,
+    "rating": 3.7,
+    "features": {
+      "resolution": "4K UHD",
+      "refresh_rate": "120Hz"
+    },
+    "tags": [
+      "oled",
+      "gaming mode"
+    ],
+    "description": "High quality smart tv from Hisense.",
+    "popularity_score": 0.74
+  },
+  {
+    "id": "prod_f7e94db7a402",
+    "name": "Samsung 55-inch Mini-LED 4K Smart TV",
+    "brand": "Samsung",
+    "category": "smart_tv",
+    "price": 136126,
+    "rating": 3.6,
+    "features": {
+      "resolution": "4K UHD",
+      "refresh_rate": "120Hz"
+    },
+    "tags": [
+      "4k",
+      "qled",
+      "smart",
+      "dolby vision"
+    ],
+    "description": "High quality smart tv from Samsung.",
+    "popularity_score": 0.95
+  },
+  {
+    "id": "prod_4bd5f2bf2b87",
+    "name": "Sony 85-inch UHD 4K Smart TV",
+    "brand": "Sony",
+    "category": "smart_tv",
+    "price": 193552,
+    "rating": 4.1,
+    "features": {
+      "resolution": "4K UHD",
+      "refresh_rate": "120Hz"
+    },
+    "tags": [
+      "budget",
+      "qled",
+      "gaming mode",
+      "dolby vision"
+    ],
+    "description": "High quality smart tv from Sony.",
+    "popularity_score": 0.63
+  },
+  {
+    "id": "prod_1dd6e2b11a96",
+    "name": "TCL 50-inch Bravia 4K Smart TV",
+    "brand": "TCL",
+    "category": "smart_tv",
+    "price": 201758,
+    "rating": 3.9,
+    "features": {
+      "resolution": "4K UHD",
+      "refresh_rate": "60Hz"
+    },
+    "tags": [
+      "gaming mode",
+      "smart",
+      "oled",
+      "hdr",
+      "dolby vision"
+    ],
+    "description": "High quality smart tv from TCL.",
+    "popularity_score": 0.54
+  },
+  {
+    "id": "prod_f965af6b6ac9",
+    "name": "LG 75-inch OLED 4K Smart TV",
+    "brand": "LG",
+    "category": "smart_tv",
+    "price": 73271,
+    "rating": 4.6,
+    "features": {
+      "resolution": "4K UHD",
+      "refresh_rate": "144Hz"
+    },
+    "tags": [
+      "oled",
+      "hdr"
+    ],
+    "description": "High quality smart tv from LG.",
+    "popularity_score": 0.38
+  },
+  {
+    "id": "prod_69778e5e0a42",
+    "name": "Hisense 85-inch QLED 4K Smart TV",
+    "brand": "Hisense",
+    "category": "smart_tv",
+    "price": 191815,
+    "rating": 3.7,
+    "features": {
+      "resolution": "4K UHD",
+      "refresh_rate": "60Hz"
+    },
+    "tags": [
+      "oled",
+      "hdr",
+      "4k",
+      "budget",
+      "dolby vision"
+    ],
+    "description": "High quality smart tv from Hisense.",
+    "popularity_score": 0.84
+  },
+  {
+    "id": "prod_28b91db55a2f",
+    "name": "Vizio 43-inch Crystal 4K Smart TV",
+    "brand": "Vizio",
+    "category": "smart_tv",
+    "price": 217617,
+    "rating": 3.7,
+    "features": {
+      "resolution": "4K UHD",
+      "refresh_rate": "144Hz"
+    },
+    "tags": [
+      "dolby vision",
+      "oled",
+      "budget"
+    ],
+    "description": "High quality smart tv from Vizio.",
+    "popularity_score": 0.36
+  },
+  {
+    "id": "prod_9049aa423e25",
+    "name": "Hisense 65-inch Mini-LED 4K Smart TV",
+    "brand": "Hisense",
+    "category": "smart_tv",
+    "price": 84220,
+    "rating": 4.5,
+    "features": {
+      "resolution": "4K UHD",
+      "refresh_rate": "60Hz"
+    },
+    "tags": [
+      "4k",
+      "gaming mode",
+      "qled",
+      "oled",
+      "smart"
+    ],
+    "description": "High quality smart tv from Hisense.",
+    "popularity_score": 0.76
+  },
+  {
+    "id": "prod_96242c38f6d5",
+    "name": "Vizio 75-inch Bravia 4K Smart TV",
+    "brand": "Vizio",
+    "category": "smart_tv",
+    "price": 47380,
+    "rating": 4.0,
+    "features": {
+      "resolution": "4K UHD",
+      "refresh_rate": "60Hz"
+    },
+    "tags": [
+      "oled",
+      "budget",
+      "4k",
+      "gaming mode"
+    ],
+    "description": "High quality smart tv from Vizio.",
+    "popularity_score": 0.93
+  },
+  {
+    "id": "prod_b2d7fca3c9ac",
+    "name": "Panasonic 43-inch QLED 4K Smart TV",
+    "brand": "Panasonic",
+    "category": "smart_tv",
+    "price": 96494,
+    "rating": 4.7,
+    "features": {
+      "resolution": "4K UHD",
+      "refresh_rate": "120Hz"
+    },
+    "tags": [
+      "smart",
+      "oled",
+      "budget",
+      "gaming mode"
+    ],
+    "description": "High quality smart tv from Panasonic.",
+    "popularity_score": 0.72
+  },
+  {
+    "id": "prod_8fbde23c36cd",
+    "name": "Samsung 65-inch QLED 4K Smart TV",
+    "brand": "Samsung",
+    "category": "smart_tv",
+    "price": 116933,
+    "rating": 3.9,
+    "features": {
+      "resolution": "4K UHD",
+      "refresh_rate": "144Hz"
+    },
+    "tags": [
+      "dolby vision",
+      "oled"
+    ],
+    "description": "High quality smart tv from Samsung.",
+    "popularity_score": 0.77
+  },
+  {
+    "id": "prod_19efbb7e19a7",
+    "name": "Xiaomi 75-inch OLED 4K Smart TV",
+    "brand": "Xiaomi",
+    "category": "smart_tv",
+    "price": 183855,
+    "rating": 3.9,
+    "features": {
+      "resolution": "4K UHD",
+      "refresh_rate": "120Hz"
+    },
+    "tags": [
+      "dolby vision",
+      "qled",
+      "smart",
+      "oled",
+      "hdr"
+    ],
+    "description": "High quality smart tv from Xiaomi.",
+    "popularity_score": 0.75
+  },
+  {
+    "id": "prod_acb6b02260e7",
+    "name": "TCL 75-inch UHD 4K Smart TV",
+    "brand": "TCL",
+    "category": "smart_tv",
+    "price": 42523,
+    "rating": 3.9,
+    "features": {
+      "resolution": "4K UHD",
+      "refresh_rate": "120Hz"
+    },
+    "tags": [
+      "4k",
+      "hdr"
+    ],
+    "description": "High quality smart tv from TCL.",
+    "popularity_score": 0.48
+  },
+  {
+    "id": "prod_01dd6bb7546c",
+    "name": "Vizio 75-inch Mini-LED 4K Smart TV",
+    "brand": "Vizio",
+    "category": "smart_tv",
+    "price": 186432,
+    "rating": 4.2,
+    "features": {
+      "resolution": "4K UHD",
+      "refresh_rate": "120Hz"
+    },
+    "tags": [
+      "4k",
+      "oled"
+    ],
+    "description": "High quality smart tv from Vizio.",
+    "popularity_score": 0.78
+  },
+  {
+    "id": "prod_4d8f203a0eec",
+    "name": "Xiaomi 43-inch QLED 4K Smart TV",
+    "brand": "Xiaomi",
+    "category": "smart_tv",
+    "price": 242595,
+    "rating": 4.5,
+    "features": {
+      "resolution": "4K UHD",
+      "refresh_rate": "60Hz"
+    },
+    "tags": [
+      "oled",
+      "gaming mode",
+      "budget",
+      "smart"
+    ],
+    "description": "High quality smart tv from Xiaomi.",
+    "popularity_score": 0.24
+  },
+  {
+    "id": "prod_559639eb9a48",
+    "name": "Xiaomi 65-inch QLED 4K Smart TV",
+    "brand": "Xiaomi",
+    "category": "smart_tv",
+    "price": 43264,
+    "rating": 4.1,
+    "features": {
+      "resolution": "4K UHD",
+      "refresh_rate": "60Hz"
+    },
+    "tags": [
+      "budget",
+      "hdr",
+      "dolby vision",
+      "4k"
+    ],
+    "description": "High quality smart tv from Xiaomi.",
+    "popularity_score": 0.82
+  },
+  {
+    "id": "prod_5aea6d1688ba",
+    "name": "Xiaomi 65-inch QLED 4K Smart TV",
+    "brand": "Xiaomi",
+    "category": "smart_tv",
+    "price": 98921,
+    "rating": 4.9,
+    "features": {
+      "resolution": "4K UHD",
+      "refresh_rate": "120Hz"
+    },
+    "tags": [
+      "4k",
+      "smart",
+      "budget",
+      "gaming mode",
+      "dolby vision"
+    ],
+    "description": "High quality smart tv from Xiaomi.",
+    "popularity_score": 0.49
+  },
+  {
+    "id": "prod_70908247e2f1",
+    "name": "Philips 50-inch Bravia 4K Smart TV",
+    "brand": "Philips",
+    "category": "smart_tv",
+    "price": 227496,
+    "rating": 4.1,
+    "features": {
+      "resolution": "4K UHD",
+      "refresh_rate": "144Hz"
+    },
+    "tags": [
+      "qled",
+      "4k",
+      "oled",
+      "hdr"
+    ],
+    "description": "High quality smart tv from Philips.",
+    "popularity_score": 0.28
+  },
+  {
+    "id": "prod_b29d189f830a",
+    "name": "Toshiba 65-inch Mini-LED 4K Smart TV",
+    "brand": "Toshiba",
+    "category": "smart_tv",
+    "price": 42673,
+    "rating": 4.7,
+    "features": {
+      "resolution": "4K UHD",
+      "refresh_rate": "144Hz"
+    },
+    "tags": [
+      "hdr",
+      "4k",
+      "smart"
+    ],
+    "description": "High quality smart tv from Toshiba.",
+    "popularity_score": 0.13
+  },
+  {
+    "id": "prod_38f78acfa39d",
+    "name": "Sony 43-inch Crystal 4K Smart TV",
+    "brand": "Sony",
+    "category": "smart_tv",
+    "price": 211396,
+    "rating": 4.6,
+    "features": {
+      "resolution": "4K UHD",
+      "refresh_rate": "60Hz"
+    },
+    "tags": [
+      "budget",
+      "dolby vision",
+      "oled",
+      "4k",
+      "hdr"
+    ],
+    "description": "High quality smart tv from Sony.",
+    "popularity_score": 0.53
+  },
+  {
+    "id": "prod_9f79b56b6641",
+    "name": "Philips 75-inch UHD 4K Smart TV",
+    "brand": "Philips",
+    "category": "smart_tv",
+    "price": 145437,
+    "rating": 4.4,
+    "features": {
+      "resolution": "4K UHD",
+      "refresh_rate": "120Hz"
+    },
+    "tags": [
+      "4k",
+      "budget",
+      "oled"
+    ],
+    "description": "High quality smart tv from Philips.",
+    "popularity_score": 0.74
+  },
+  {
+    "id": "prod_1062f3c97a9d",
+    "name": "Sony 50-inch Mini-LED 4K Smart TV",
+    "brand": "Sony",
+    "category": "smart_tv",
+    "price": 87828,
+    "rating": 3.6,
+    "features": {
+      "resolution": "4K UHD",
+      "refresh_rate": "144Hz"
+    },
+    "tags": [
+      "smart",
+      "qled",
+      "budget",
+      "oled"
+    ],
+    "description": "High quality smart tv from Sony.",
+    "popularity_score": 0.65
+  },
+  {
+    "id": "prod_88da45307a53",
+    "name": "Vizio 75-inch Bravia 4K Smart TV",
+    "brand": "Vizio",
+    "category": "smart_tv",
+    "price": 202346,
+    "rating": 4.0,
+    "features": {
+      "resolution": "4K UHD",
+      "refresh_rate": "60Hz"
+    },
+    "tags": [
+      "oled",
+      "gaming mode",
+      "budget",
+      "smart",
+      "hdr"
+    ],
+    "description": "High quality smart tv from Vizio.",
+    "popularity_score": 0.98
+  },
+  {
+    "id": "prod_8541a5c0bbf4",
+    "name": "Beats AirPods Max 783",
+    "brand": "Beats",
+    "category": "headphones",
+    "price": 26298,
+    "rating": 3.9,
+    "features": {
+      "type": "Over-Ear",
+      "anc": "Yes",
+      "battery": "60 hours"
+    },
+    "tags": [
+      "studio",
+      "over-ear",
+      "travel",
+      "bass"
+    ],
+    "description": "High quality headphones from Beats.",
+    "popularity_score": 0.33
+  },
+  {
+    "id": "prod_325ac226fbdb",
+    "name": "Sennheiser ATH 8569",
+    "brand": "Sennheiser",
+    "category": "headphones",
+    "price": 37140,
+    "rating": 3.9,
+    "features": {
+      "type": "Over-Ear",
+      "anc": "Yes",
+      "battery": "22 hours"
+    },
+    "tags": [
+      "bass",
+      "wireless"
+    ],
+    "description": "High quality headphones from Sennheiser.",
+    "popularity_score": 0.18
+  },
+  {
+    "id": "prod_00c59a86f8de",
+    "name": "Sennheiser Tune 4300",
+    "brand": "Sennheiser",
+    "category": "headphones",
+    "price": 24865,
+    "rating": 3.5,
+    "features": {
+      "type": "Over-Ear",
+      "anc": "Yes",
+      "battery": "25 hours"
+    },
+    "tags": [
+      "wireless",
+      "budget"
+    ],
+    "description": "High quality headphones from Sennheiser.",
+    "popularity_score": 0.29
+  },
+  {
+    "id": "prod_0891a9836573",
+    "name": "Bose Momentum 4148",
+    "brand": "Bose",
+    "category": "headphones",
+    "price": 11592,
+    "rating": 3.9,
+    "features": {
+      "type": "Over-Ear",
+      "anc": "Yes",
+      "battery": "55 hours"
+    },
+    "tags": [
+      "travel",
+      "studio"
+    ],
+    "description": "High quality headphones from Bose.",
+    "popularity_score": 0.78
+  },
+  {
+    "id": "prod_a40bd9515ac3",
+    "name": "Apple AirPods Max 6648",
+    "brand": "Apple",
+    "category": "headphones",
+    "price": 15100,
+    "rating": 4.3,
+    "features": {
+      "type": "Over-Ear",
+      "anc": "Yes",
+      "battery": "20 hours"
+    },
+    "tags": [
+      "over-ear",
+      "wireless",
+      "studio"
+    ],
+    "description": "High quality headphones from Apple.",
+    "popularity_score": 0.21
+  },
+  {
+    "id": "prod_c3365ccb2e20",
+    "name": "Skullcandy Momentum 4891",
+    "brand": "Skullcandy",
+    "category": "headphones",
+    "price": 43151,
+    "rating": 3.6,
+    "features": {
+      "type": "Over-Ear",
+      "anc": "Yes",
+      "battery": "27 hours"
+    },
+    "tags": [
+      "studio",
+      "travel",
+      "budget"
+    ],
+    "description": "High quality headphones from Skullcandy.",
+    "popularity_score": 0.21
+  },
+  {
+    "id": "prod_f157f47f180e",
+    "name": "Sennheiser AirPods Max 2860",
+    "brand": "Sennheiser",
+    "category": "headphones",
+    "price": 25860,
+    "rating": 3.6,
+    "features": {
+      "type": "Over-Ear",
+      "anc": "Yes",
+      "battery": "48 hours"
+    },
+    "tags": [
+      "anc",
+      "over-ear",
+      "studio"
+    ],
+    "description": "High quality headphones from Sennheiser.",
+    "popularity_score": 0.26
+  },
+  {
+    "id": "prod_82ffdd500f74",
+    "name": "Beats ATH 1102",
+    "brand": "Beats",
+    "category": "headphones",
+    "price": 11810,
+    "rating": 4.7,
+    "features": {
+      "type": "Over-Ear",
+      "anc": "Yes",
+      "battery": "37 hours"
+    },
+    "tags": [
+      "over-ear",
+      "wireless",
+      "travel",
+      "bass",
+      "studio"
+    ],
+    "description": "High quality headphones from Beats.",
+    "popularity_score": 0.97
+  },
+  {
+    "id": "prod_550c23310517",
+    "name": "Skullcandy ATH 693",
+    "brand": "Skullcandy",
+    "category": "headphones",
+    "price": 6556,
+    "rating": 3.7,
+    "features": {
+      "type": "Over-Ear",
+      "anc": "Yes",
+      "battery": "24 hours"
+    },
+    "tags": [
+      "anc",
+      "budget",
+      "audiophile",
+      "bass"
+    ],
+    "description": "High quality headphones from Skullcandy.",
+    "popularity_score": 0.54
+  },
+  {
+    "id": "prod_6536a185bcc3",
+    "name": "JBL ATH 3912",
+    "brand": "JBL",
+    "category": "headphones",
+    "price": 18055,
+    "rating": 3.8,
+    "features": {
+      "type": "Over-Ear",
+      "anc": "Yes",
+      "battery": "45 hours"
+    },
+    "tags": [
+      "budget",
+      "bass",
+      "audiophile"
+    ],
+    "description": "High quality headphones from JBL.",
+    "popularity_score": 0.35
+  },
+  {
+    "id": "prod_64f949a76d8c",
+    "name": "Beats AirPods Max 388",
+    "brand": "Beats",
+    "category": "headphones",
+    "price": 35776,
+    "rating": 4.2,
+    "features": {
+      "type": "Over-Ear",
+      "anc": "Yes",
+      "battery": "21 hours"
+    },
+    "tags": [
+      "wireless",
+      "anc"
+    ],
+    "description": "High quality headphones from Beats.",
+    "popularity_score": 0.25
+  },
+  {
+    "id": "prod_4d9b9d2422b2",
+    "name": "Sennheiser Momentum 4534",
+    "brand": "Sennheiser",
+    "category": "headphones",
+    "price": 35691,
+    "rating": 4.7,
+    "features": {
+      "type": "Over-Ear",
+      "anc": "Yes",
+      "battery": "46 hours"
+    },
+    "tags": [
+      "travel",
+      "anc",
+      "bass",
+      "audiophile"
+    ],
+    "description": "High quality headphones from Sennheiser.",
+    "popularity_score": 0.7
+  },
+  {
+    "id": "prod_220c885a9ce8",
+    "name": "Apple QuietComfort 1293",
+    "brand": "Apple",
+    "category": "headphones",
+    "price": 19684,
+    "rating": 4.6,
+    "features": {
+      "type": "Over-Ear",
+      "anc": "Yes",
+      "battery": "20 hours"
+    },
+    "tags": [
+      "wireless",
+      "anc",
+      "studio",
+      "over-ear",
+      "travel"
+    ],
+    "description": "High quality headphones from Apple.",
+    "popularity_score": 0.45
+  },
+  {
+    "id": "prod_84a0884d55f3",
+    "name": "Audio-Technica AirPods Max 1180",
+    "brand": "Audio-Technica",
+    "category": "headphones",
+    "price": 42021,
+    "rating": 3.8,
+    "features": {
+      "type": "Over-Ear",
+      "anc": "Yes",
+      "battery": "42 hours"
+    },
+    "tags": [
+      "anc",
+      "audiophile",
+      "wireless"
+    ],
+    "description": "High quality headphones from Audio-Technica.",
+    "popularity_score": 0.73
+  },
+  {
+    "id": "prod_73fa59c53cdf",
+    "name": "Beats QuietComfort 3120",
+    "brand": "Beats",
+    "category": "headphones",
+    "price": 8554,
+    "rating": 4.8,
+    "features": {
+      "type": "Over-Ear",
+      "anc": "Yes",
+      "battery": "21 hours"
+    },
+    "tags": [
+      "over-ear",
+      "audiophile"
+    ],
+    "description": "High quality headphones from Beats.",
+    "popularity_score": 0.97
+  },
+  {
+    "id": "prod_919b2266ce54",
+    "name": "Sony QuietComfort 5470",
+    "brand": "Sony",
+    "category": "headphones",
+    "price": 23524,
+    "rating": 4.3,
+    "features": {
+      "type": "Over-Ear",
+      "anc": "Yes",
+      "battery": "39 hours"
+    },
+    "tags": [
+      "budget",
+      "audiophile",
+      "wireless",
+      "studio"
+    ],
+    "description": "High quality headphones from Sony.",
+    "popularity_score": 0.32
+  },
+  {
+    "id": "prod_f0ebf380cfa6",
+    "name": "Audio-Technica Momentum 7078",
+    "brand": "Audio-Technica",
+    "category": "headphones",
+    "price": 11508,
+    "rating": 3.8,
+    "features": {
+      "type": "Over-Ear",
+      "anc": "Yes",
+      "battery": "26 hours"
+    },
+    "tags": [
+      "over-ear",
+      "travel"
+    ],
+    "description": "High quality headphones from Audio-Technica.",
+    "popularity_score": 0.34
+  },
+  {
+    "id": "prod_9d0bc51e7241",
+    "name": "Skullcandy Tune 896",
+    "brand": "Skullcandy",
+    "category": "headphones",
+    "price": 34844,
+    "rating": 3.9,
+    "features": {
+      "type": "Over-Ear",
+      "anc": "Yes",
+      "battery": "55 hours"
+    },
+    "tags": [
+      "audiophile",
+      "wireless",
+      "anc",
+      "studio",
+      "bass"
+    ],
+    "description": "High quality headphones from Skullcandy.",
+    "popularity_score": 0.46
+  },
+  {
+    "id": "prod_f5d1c272c235",
+    "name": "JBL Tune 8764",
+    "brand": "JBL",
+    "category": "headphones",
+    "price": 16056,
+    "rating": 4.3,
+    "features": {
+      "type": "Over-Ear",
+      "anc": "Yes",
+      "battery": "56 hours"
+    },
+    "tags": [
+      "audiophile",
+      "travel",
+      "wireless",
+      "studio",
+      "budget"
+    ],
+    "description": "High quality headphones from JBL.",
+    "popularity_score": 0.63
+  },
+  {
+    "id": "prod_f940cda25b25",
+    "name": "Sony QuietComfort 4736",
+    "brand": "Sony",
+    "category": "headphones",
+    "price": 37155,
+    "rating": 4.8,
+    "features": {
+      "type": "Over-Ear",
+      "anc": "Yes",
+      "battery": "57 hours"
+    },
+    "tags": [
+      "over-ear",
+      "budget",
+      "wireless",
+      "anc"
+    ],
+    "description": "High quality headphones from Sony.",
+    "popularity_score": 0.34
+  },
+  {
+    "id": "prod_5398139d3a38",
+    "name": "Beats ATH 6024",
+    "brand": "Beats",
+    "category": "headphones",
+    "price": 5928,
+    "rating": 3.9,
+    "features": {
+      "type": "Over-Ear",
+      "anc": "Yes",
+      "battery": "27 hours"
+    },
+    "tags": [
+      "travel",
+      "over-ear",
+      "bass",
+      "audiophile",
+      "budget"
+    ],
+    "description": "High quality headphones from Beats.",
+    "popularity_score": 0.93
+  },
+  {
+    "id": "prod_6cd6159152ca",
+    "name": "Beats ATH 474",
+    "brand": "Beats",
+    "category": "headphones",
+    "price": 22322,
+    "rating": 3.6,
+    "features": {
+      "type": "Over-Ear",
+      "anc": "Yes",
+      "battery": "31 hours"
+    },
+    "tags": [
+      "audiophile",
+      "bass",
+      "anc",
+      "budget",
+      "over-ear"
+    ],
+    "description": "High quality headphones from Beats.",
+    "popularity_score": 0.59
+  },
+  {
+    "id": "prod_01cd4e114740",
+    "name": "Sennheiser WH 4911",
+    "brand": "Sennheiser",
+    "category": "headphones",
+    "price": 19537,
+    "rating": 4.4,
+    "features": {
+      "type": "Over-Ear",
+      "anc": "Yes",
+      "battery": "52 hours"
+    },
+    "tags": [
+      "studio",
+      "audiophile",
+      "travel",
+      "budget",
+      "wireless"
+    ],
+    "description": "High quality headphones from Sennheiser.",
+    "popularity_score": 0.35
+  },
+  {
+    "id": "prod_28504eeaa31a",
+    "name": "Skullcandy QuietComfort 8304",
+    "brand": "Skullcandy",
+    "category": "headphones",
+    "price": 8760,
+    "rating": 4.7,
+    "features": {
+      "type": "Over-Ear",
+      "anc": "Yes",
+      "battery": "40 hours"
+    },
+    "tags": [
+      "bass",
+      "audiophile"
+    ],
+    "description": "High quality headphones from Skullcandy.",
+    "popularity_score": 0.32
+  },
+  {
+    "id": "prod_c0a589b7735c",
+    "name": "Sennheiser Tune 6831",
+    "brand": "Sennheiser",
+    "category": "headphones",
+    "price": 35288,
+    "rating": 4.7,
+    "features": {
+      "type": "Over-Ear",
+      "anc": "Yes",
+      "battery": "59 hours"
+    },
+    "tags": [
+      "bass",
+      "wireless",
+      "anc",
+      "budget",
+      "audiophile"
+    ],
+    "description": "High quality headphones from Sennheiser.",
+    "popularity_score": 0.34
+  },
+  {
+    "id": "prod_06ff18851082",
+    "name": "Audio-Technica QuietComfort 4855",
+    "brand": "Audio-Technica",
+    "category": "headphones",
+    "price": 29306,
+    "rating": 4.9,
+    "features": {
+      "type": "Over-Ear",
+      "anc": "Yes",
+      "battery": "45 hours"
+    },
+    "tags": [
+      "studio",
+      "audiophile",
+      "budget"
+    ],
+    "description": "High quality headphones from Audio-Technica.",
+    "popularity_score": 0.19
+  },
+  {
+    "id": "prod_f2f4054599c3",
+    "name": "Beats Tune 1492",
+    "brand": "Beats",
+    "category": "headphones",
+    "price": 12690,
+    "rating": 4.8,
+    "features": {
+      "type": "Over-Ear",
+      "anc": "Yes",
+      "battery": "27 hours"
+    },
+    "tags": [
+      "travel",
+      "bass"
+    ],
+    "description": "High quality headphones from Beats.",
+    "popularity_score": 0.44
+  },
+  {
+    "id": "prod_46baff7e1af7",
+    "name": "Jabra Tune 6137",
+    "brand": "Jabra",
+    "category": "headphones",
+    "price": 41857,
+    "rating": 4.5,
+    "features": {
+      "type": "Over-Ear",
+      "anc": "Yes",
+      "battery": "40 hours"
+    },
+    "tags": [
+      "over-ear",
+      "audiophile"
+    ],
+    "description": "High quality headphones from Jabra.",
+    "popularity_score": 0.94
+  },
+  {
+    "id": "prod_767c00de197c",
+    "name": "JBL Momentum 8732",
+    "brand": "JBL",
+    "category": "headphones",
+    "price": 35413,
+    "rating": 4.0,
+    "features": {
+      "type": "Over-Ear",
+      "anc": "Yes",
+      "battery": "60 hours"
+    },
+    "tags": [
+      "anc",
+      "audiophile",
+      "studio",
+      "wireless",
+      "bass"
+    ],
+    "description": "High quality headphones from JBL.",
+    "popularity_score": 0.7
+  },
+  {
+    "id": "prod_d760ff71ac9c",
+    "name": "Audio-Technica AirPods Max 932",
+    "brand": "Audio-Technica",
+    "category": "headphones",
+    "price": 11977,
+    "rating": 4.4,
+    "features": {
+      "type": "Over-Ear",
+      "anc": "Yes",
+      "battery": "53 hours"
+    },
+    "tags": [
+      "budget",
+      "travel",
+      "studio",
+      "anc",
+      "wireless"
+    ],
+    "description": "High quality headphones from Audio-Technica.",
+    "popularity_score": 0.62
+  },
+  {
+    "id": "prod_f1c69759e400",
+    "name": "Sony QuietComfort 7551",
+    "brand": "Sony",
+    "category": "headphones",
+    "price": 40201,
+    "rating": 3.9,
+    "features": {
+      "type": "Over-Ear",
+      "anc": "Yes",
+      "battery": "47 hours"
+    },
+    "tags": [
+      "over-ear",
+      "budget",
+      "wireless",
+      "audiophile",
+      "travel"
+    ],
+    "description": "High quality headphones from Sony.",
+    "popularity_score": 0.71
+  },
+  {
+    "id": "prod_b4e76404b42d",
+    "name": "Audio-Technica AirPods Max 4588",
+    "brand": "Audio-Technica",
+    "category": "headphones",
+    "price": 22524,
+    "rating": 4.2,
+    "features": {
+      "type": "Over-Ear",
+      "anc": "Yes",
+      "battery": "49 hours"
+    },
+    "tags": [
+      "over-ear",
+      "travel",
+      "studio",
+      "budget"
+    ],
+    "description": "High quality headphones from Audio-Technica.",
+    "popularity_score": 0.28
+  },
+  {
+    "id": "prod_1408c438f31d",
+    "name": "Sennheiser QuietComfort 3630",
+    "brand": "Sennheiser",
+    "category": "headphones",
+    "price": 42785,
+    "rating": 4.6,
+    "features": {
+      "type": "Over-Ear",
+      "anc": "Yes",
+      "battery": "54 hours"
+    },
+    "tags": [
+      "bass",
+      "budget"
+    ],
+    "description": "High quality headphones from Sennheiser.",
+    "popularity_score": 0.64
+  },
+  {
+    "id": "prod_9fa3d2e8d9f3",
+    "name": "Bose ATH 7015",
+    "brand": "Bose",
+    "category": "headphones",
+    "price": 40908,
+    "rating": 4.1,
+    "features": {
+      "type": "Over-Ear",
+      "anc": "Yes",
+      "battery": "58 hours"
+    },
+    "tags": [
+      "bass",
+      "travel",
+      "audiophile",
+      "over-ear",
+      "budget"
+    ],
+    "description": "High quality headphones from Bose.",
+    "popularity_score": 0.33
+  },
+  {
+    "id": "prod_babe1b52f33b",
+    "name": "Sennheiser QuietComfort 8058",
+    "brand": "Sennheiser",
+    "category": "headphones",
+    "price": 33978,
+    "rating": 3.8,
+    "features": {
+      "type": "Over-Ear",
+      "anc": "Yes",
+      "battery": "40 hours"
+    },
+    "tags": [
+      "anc",
+      "travel",
+      "wireless"
+    ],
+    "description": "High quality headphones from Sennheiser.",
+    "popularity_score": 0.16
+  },
+  {
+    "id": "prod_3028c8258335",
+    "name": "Beats Tune 722",
+    "brand": "Beats",
+    "category": "headphones",
+    "price": 43304,
+    "rating": 4.4,
+    "features": {
+      "type": "Over-Ear",
+      "anc": "Yes",
+      "battery": "60 hours"
+    },
+    "tags": [
+      "studio",
+      "over-ear",
+      "anc"
+    ],
+    "description": "High quality headphones from Beats.",
+    "popularity_score": 0.14
+  },
+  {
+    "id": "prod_ce6b53d68ec4",
+    "name": "JBL Tune 2792",
+    "brand": "JBL",
+    "category": "headphones",
+    "price": 25394,
+    "rating": 4.8,
+    "features": {
+      "type": "Over-Ear",
+      "anc": "Yes",
+      "battery": "20 hours"
+    },
+    "tags": [
+      "over-ear",
+      "studio",
+      "budget"
+    ],
+    "description": "High quality headphones from JBL.",
+    "popularity_score": 0.8
+  },
+  {
+    "id": "prod_9a107196b925",
+    "name": "Audio-Technica Momentum 6842",
+    "brand": "Audio-Technica",
+    "category": "headphones",
+    "price": 31113,
+    "rating": 3.8,
+    "features": {
+      "type": "Over-Ear",
+      "anc": "Yes",
+      "battery": "30 hours"
+    },
+    "tags": [
+      "travel",
+      "audiophile"
+    ],
+    "description": "High quality headphones from Audio-Technica.",
+    "popularity_score": 0.99
+  },
+  {
+    "id": "prod_e32b263c92e4",
+    "name": "Bose Momentum 4836",
+    "brand": "Bose",
+    "category": "headphones",
+    "price": 20249,
+    "rating": 4.5,
+    "features": {
+      "type": "Over-Ear",
+      "anc": "Yes",
+      "battery": "25 hours"
+    },
+    "tags": [
+      "budget",
+      "bass",
+      "audiophile",
+      "studio"
+    ],
+    "description": "High quality headphones from Bose.",
+    "popularity_score": 0.88
+  },
+  {
+    "id": "prod_045b07271a8f",
+    "name": "Bose ATH 5983",
+    "brand": "Bose",
+    "category": "headphones",
+    "price": 5708,
+    "rating": 4.6,
+    "features": {
+      "type": "Over-Ear",
+      "anc": "Yes",
+      "battery": "42 hours"
+    },
+    "tags": [
+      "anc",
+      "travel",
+      "bass",
+      "over-ear"
+    ],
+    "description": "High quality headphones from Bose.",
+    "popularity_score": 0.18
+  },
+  {
+    "id": "prod_2b8b8786c560",
+    "name": "Bose QuietComfort 1355",
+    "brand": "Bose",
+    "category": "headphones",
+    "price": 42012,
+    "rating": 3.9,
+    "features": {
+      "type": "Over-Ear",
+      "anc": "Yes",
+      "battery": "36 hours"
+    },
+    "tags": [
+      "wireless",
+      "audiophile",
+      "studio",
+      "over-ear"
+    ],
+    "description": "High quality headphones from Bose.",
+    "popularity_score": 0.3
+  },
+  {
+    "id": "prod_fd65f348dd42",
+    "name": "Skullcandy Tune 1982",
+    "brand": "Skullcandy",
+    "category": "headphones",
+    "price": 11775,
+    "rating": 4.5,
+    "features": {
+      "type": "Over-Ear",
+      "anc": "Yes",
+      "battery": "58 hours"
+    },
+    "tags": [
+      "studio",
+      "wireless",
+      "audiophile",
+      "anc",
+      "budget"
+    ],
+    "description": "High quality headphones from Skullcandy.",
+    "popularity_score": 0.23
+  },
+  {
+    "id": "prod_0abed9ce82af",
+    "name": "Beats AirPods Max 2141",
+    "brand": "Beats",
+    "category": "headphones",
+    "price": 8766,
+    "rating": 4.1,
+    "features": {
+      "type": "Over-Ear",
+      "anc": "Yes",
+      "battery": "35 hours"
+    },
+    "tags": [
+      "studio",
+      "budget",
+      "over-ear"
+    ],
+    "description": "High quality headphones from Beats.",
+    "popularity_score": 0.48
+  },
+  {
+    "id": "prod_f4f10a6c97ad",
+    "name": "Jabra WH 5544",
+    "brand": "Jabra",
+    "category": "headphones",
+    "price": 10291,
+    "rating": 3.6,
+    "features": {
+      "type": "Over-Ear",
+      "anc": "Yes",
+      "battery": "46 hours"
+    },
+    "tags": [
+      "travel",
+      "anc",
+      "wireless",
+      "bass",
+      "studio"
+    ],
+    "description": "High quality headphones from Jabra.",
+    "popularity_score": 0.46
+  },
+  {
+    "id": "prod_12d4f30c14f4",
+    "name": "JBL AirPods Max 5860",
+    "brand": "JBL",
+    "category": "headphones",
+    "price": 19008,
+    "rating": 4.5,
+    "features": {
+      "type": "Over-Ear",
+      "anc": "Yes",
+      "battery": "37 hours"
+    },
+    "tags": [
+      "anc",
+      "bass",
+      "studio"
+    ],
+    "description": "High quality headphones from JBL.",
+    "popularity_score": 0.34
+  },
+  {
+    "id": "prod_f56cc98d33f8",
+    "name": "Sony ATH 5577",
+    "brand": "Sony",
+    "category": "headphones",
+    "price": 28018,
+    "rating": 3.9,
+    "features": {
+      "type": "Over-Ear",
+      "anc": "Yes",
+      "battery": "42 hours"
+    },
+    "tags": [
+      "budget",
+      "anc",
+      "wireless"
+    ],
+    "description": "High quality headphones from Sony.",
+    "popularity_score": 0.3
+  },
+  {
+    "id": "prod_800ee5010ca9",
+    "name": "JBL QuietComfort 4295",
+    "brand": "JBL",
+    "category": "headphones",
+    "price": 34516,
+    "rating": 4.7,
+    "features": {
+      "type": "Over-Ear",
+      "anc": "Yes",
+      "battery": "44 hours"
+    },
+    "tags": [
+      "budget",
+      "studio",
+      "over-ear",
+      "travel",
+      "audiophile"
+    ],
+    "description": "High quality headphones from JBL.",
+    "popularity_score": 0.59
+  },
+  {
+    "id": "prod_e857ce39d4e3",
+    "name": "Beats AirPods Max 8161",
+    "brand": "Beats",
+    "category": "headphones",
+    "price": 6061,
+    "rating": 4.1,
+    "features": {
+      "type": "Over-Ear",
+      "anc": "Yes",
+      "battery": "39 hours"
+    },
+    "tags": [
+      "wireless",
+      "anc",
+      "over-ear",
+      "studio"
+    ],
+    "description": "High quality headphones from Beats.",
+    "popularity_score": 0.26
+  },
+  {
+    "id": "prod_2e05a2aed03d",
+    "name": "Sony WH 2819",
+    "brand": "Sony",
+    "category": "headphones",
+    "price": 6898,
+    "rating": 4.7,
+    "features": {
+      "type": "Over-Ear",
+      "anc": "Yes",
+      "battery": "38 hours"
+    },
+    "tags": [
+      "audiophile",
+      "anc",
+      "travel"
+    ],
+    "description": "High quality headphones from Sony.",
+    "popularity_score": 0.25
+  },
+  {
+    "id": "prod_f8aa833919bd",
+    "name": "Beats ATH 6081",
+    "brand": "Beats",
+    "category": "headphones",
+    "price": 7520,
+    "rating": 4.1,
+    "features": {
+      "type": "Over-Ear",
+      "anc": "Yes",
+      "battery": "23 hours"
+    },
+    "tags": [
+      "audiophile",
+      "travel",
+      "studio",
+      "wireless"
+    ],
+    "description": "High quality headphones from Beats.",
+    "popularity_score": 0.52
+  },
+  {
+    "id": "prod_b0e43bac0023",
+    "name": "Sony AirPods 5 Plus",
+    "brand": "Sony",
+    "category": "earbuds",
+    "price": 24186,
+    "rating": 3.8,
+    "features": {
+      "type": "In-Ear",
+      "anc": "Yes",
+      "water_resistance": "IPX4"
+    },
+    "tags": [
+      "compact",
+      "anc",
+      "in-ear",
+      "workout",
+      "sports"
+    ],
+    "description": "High quality earbuds from Sony.",
+    "popularity_score": 0.78
+  },
+  {
+    "id": "prod_8df982ac9056",
+    "name": "Nothing Ear 4 Plus",
+    "brand": "Nothing",
+    "category": "earbuds",
+    "price": 16927,
+    "rating": 4.5,
+    "features": {
+      "type": "In-Ear",
+      "anc": "Yes",
+      "water_resistance": "IPX4"
+    },
+    "tags": [
+      "anc",
+      "tws",
+      "compact",
+      "bass",
+      "workout"
+    ],
+    "description": "High quality earbuds from Nothing.",
+    "popularity_score": 0.33
+  },
+  {
+    "id": "prod_783033493029",
+    "name": "Google QuietComfort Earbuds 2 Max",
+    "brand": "Google",
+    "category": "earbuds",
+    "price": 13856,
+    "rating": 4.2,
+    "features": {
+      "type": "In-Ear",
+      "anc": "Yes",
+      "water_resistance": "IPX4"
+    },
+    "tags": [
+      "calls",
+      "anc",
+      "in-ear",
+      "compact",
+      "tws"
+    ],
+    "description": "High quality earbuds from Google.",
+    "popularity_score": 0.55
+  },
+  {
+    "id": "prod_d6f0b07a5cb4",
+    "name": "Sennheiser Galaxy Buds 7 Plus",
+    "brand": "Sennheiser",
+    "category": "earbuds",
+    "price": 5781,
+    "rating": 4.0,
+    "features": {
+      "type": "In-Ear",
+      "anc": "Yes",
+      "water_resistance": "IPX4"
+    },
+    "tags": [
+      "bass",
+      "in-ear",
+      "workout"
+    ],
+    "description": "High quality earbuds from Sennheiser.",
+    "popularity_score": 0.77
+  },
+  {
+    "id": "prod_9cb8754daa3d",
+    "name": "Nothing Galaxy Buds 2 Plus",
+    "brand": "Nothing",
+    "category": "earbuds",
+    "price": 23999,
+    "rating": 3.8,
+    "features": {
+      "type": "In-Ear",
+      "anc": "Yes",
+      "water_resistance": "IPX4"
+    },
+    "tags": [
+      "anc",
+      "calls",
+      "workout",
+      "sports"
+    ],
+    "description": "High quality earbuds from Nothing.",
+    "popularity_score": 0.39
+  },
+  {
+    "id": "prod_dd06a06eaea3",
+    "name": "Sony Elite 6 Plus",
+    "brand": "Sony",
+    "category": "earbuds",
+    "price": 6121,
+    "rating": 4.3,
+    "features": {
+      "type": "In-Ear",
+      "anc": "Yes",
+      "water_resistance": "IPX4"
+    },
+    "tags": [
+      "compact",
+      "workout",
+      "sports",
+      "calls"
+    ],
+    "description": "High quality earbuds from Sony.",
+    "popularity_score": 0.85
+  },
+  {
+    "id": "prod_cddb6b5ced4b",
+    "name": "Google Ear 8 Max",
+    "brand": "Google",
+    "category": "earbuds",
+    "price": 17459,
+    "rating": 4.8,
+    "features": {
+      "type": "In-Ear",
+      "anc": "Yes",
+      "water_resistance": "IPX4"
+    },
+    "tags": [
+      "tws",
+      "sports",
+      "anc"
+    ],
+    "description": "High quality earbuds from Google.",
+    "popularity_score": 0.69
+  },
+  {
+    "id": "prod_6b74914dfb4f",
+    "name": "Samsung Ear 2 Plus",
+    "brand": "Samsung",
+    "category": "earbuds",
+    "price": 14960,
+    "rating": 4.3,
+    "features": {
+      "type": "In-Ear",
+      "anc": "Yes",
+      "water_resistance": "IPX4"
+    },
+    "tags": [
+      "bass",
+      "anc",
+      "calls",
+      "in-ear"
+    ],
+    "description": "High quality earbuds from Samsung.",
+    "popularity_score": 0.84
+  },
+  {
+    "id": "prod_76d4f34824ef",
+    "name": "Sony Galaxy Buds 6 Max",
+    "brand": "Sony",
+    "category": "earbuds",
+    "price": 7116,
+    "rating": 4.7,
+    "features": {
+      "type": "In-Ear",
+      "anc": "Yes",
+      "water_resistance": "IPX4"
+    },
+    "tags": [
+      "workout",
+      "bass",
+      "calls",
+      "tws"
+    ],
+    "description": "High quality earbuds from Sony.",
+    "popularity_score": 0.33
+  },
+  {
+    "id": "prod_30725fed0f67",
+    "name": "OnePlus Elite 1 Plus",
+    "brand": "OnePlus",
+    "category": "earbuds",
+    "price": 6565,
+    "rating": 3.8,
+    "features": {
+      "type": "In-Ear",
+      "anc": "Yes",
+      "water_resistance": "IPX4"
+    },
+    "tags": [
+      "anc",
+      "compact",
+      "tws",
+      "in-ear",
+      "bass"
+    ],
+    "description": "High quality earbuds from OnePlus.",
+    "popularity_score": 0.76
+  },
+  {
+    "id": "prod_0a059035a05d",
+    "name": "OnePlus Galaxy Buds 5 Max",
+    "brand": "OnePlus",
+    "category": "earbuds",
+    "price": 18427,
+    "rating": 4.5,
+    "features": {
+      "type": "In-Ear",
+      "anc": "Yes",
+      "water_resistance": "IPX4"
+    },
+    "tags": [
+      "calls",
+      "in-ear",
+      "anc",
+      "tws",
+      "compact"
+    ],
+    "description": "High quality earbuds from OnePlus.",
+    "popularity_score": 0.13
+  },
+  {
+    "id": "prod_25ab30c2fb4c",
+    "name": "Google Elite 5 Ultra",
+    "brand": "Google",
+    "category": "earbuds",
+    "price": 7088,
+    "rating": 4.7,
+    "features": {
+      "type": "In-Ear",
+      "anc": "Yes",
+      "water_resistance": "IPX4"
+    },
+    "tags": [
+      "compact",
+      "tws",
+      "workout",
+      "anc"
+    ],
+    "description": "High quality earbuds from Google.",
+    "popularity_score": 0.62
+  },
+  {
+    "id": "prod_586ffde3a879",
+    "name": "Sony Ear 8 Ultra",
+    "brand": "Sony",
+    "category": "earbuds",
+    "price": 7287,
+    "rating": 4.3,
+    "features": {
+      "type": "In-Ear",
+      "anc": "Yes",
+      "water_resistance": "IPX4"
+    },
+    "tags": [
+      "sports",
+      "tws"
+    ],
+    "description": "High quality earbuds from Sony.",
+    "popularity_score": 0.57
+  },
+  {
+    "id": "prod_ba0d4dec15bd",
+    "name": "Apple WF 5 Pro",
+    "brand": "Apple",
+    "category": "earbuds",
+    "price": 24473,
+    "rating": 4.9,
+    "features": {
+      "type": "In-Ear",
+      "anc": "Yes",
+      "water_resistance": "IPX4"
+    },
+    "tags": [
+      "sports",
+      "anc",
+      "in-ear"
+    ],
+    "description": "High quality earbuds from Apple.",
+    "popularity_score": 0.2
+  },
+  {
+    "id": "prod_1bd5474576cd",
+    "name": "Samsung QuietComfort Earbuds 8 Pro",
+    "brand": "Samsung",
+    "category": "earbuds",
+    "price": 9278,
+    "rating": 3.7,
+    "features": {
+      "type": "In-Ear",
+      "anc": "Yes",
+      "water_resistance": "IPX4"
+    },
+    "tags": [
+      "sports",
+      "calls",
+      "workout",
+      "bass",
+      "compact"
+    ],
+    "description": "High quality earbuds from Samsung.",
+    "popularity_score": 0.44
+  },
+  {
+    "id": "prod_7d62a6b377cf",
+    "name": "Apple Elite 2 Max",
+    "brand": "Apple",
+    "category": "earbuds",
+    "price": 6549,
+    "rating": 4.0,
+    "features": {
+      "type": "In-Ear",
+      "anc": "Yes",
+      "water_resistance": "IPX4"
+    },
+    "tags": [
+      "workout",
+      "anc"
+    ],
+    "description": "High quality earbuds from Apple.",
+    "popularity_score": 0.55
+  },
+  {
+    "id": "prod_371daad888e9",
+    "name": "Google WF 8 Plus",
+    "brand": "Google",
+    "category": "earbuds",
+    "price": 19290,
+    "rating": 4.3,
+    "features": {
+      "type": "In-Ear",
+      "anc": "Yes",
+      "water_resistance": "IPX4"
+    },
+    "tags": [
+      "tws",
+      "in-ear",
+      "calls",
+      "anc"
+    ],
+    "description": "High quality earbuds from Google.",
+    "popularity_score": 0.96
+  },
+  {
+    "id": "prod_f9c180705cbc",
+    "name": "Bose WF 5 Ultra",
+    "brand": "Bose",
+    "category": "earbuds",
+    "price": 18682,
+    "rating": 3.6,
+    "features": {
+      "type": "In-Ear",
+      "anc": "Yes",
+      "water_resistance": "IPX4"
+    },
+    "tags": [
+      "calls",
+      "in-ear",
+      "bass"
+    ],
+    "description": "High quality earbuds from Bose.",
+    "popularity_score": 0.57
+  },
+  {
+    "id": "prod_56e492e4d2ec",
+    "name": "Jabra Galaxy Buds 6 Ultra",
+    "brand": "Jabra",
+    "category": "earbuds",
+    "price": 12745,
+    "rating": 3.5,
+    "features": {
+      "type": "In-Ear",
+      "anc": "Yes",
+      "water_resistance": "IPX4"
+    },
+    "tags": [
+      "anc",
+      "sports",
+      "workout",
+      "calls"
+    ],
+    "description": "High quality earbuds from Jabra.",
+    "popularity_score": 0.59
+  },
+  {
+    "id": "prod_1bec6f761442",
+    "name": "Google WF 5 Pro",
+    "brand": "Google",
+    "category": "earbuds",
+    "price": 13746,
+    "rating": 3.6,
+    "features": {
+      "type": "In-Ear",
+      "anc": "Yes",
+      "water_resistance": "IPX4"
+    },
+    "tags": [
+      "in-ear",
+      "anc",
+      "sports"
+    ],
+    "description": "High quality earbuds from Google.",
+    "popularity_score": 0.51
+  },
+  {
+    "id": "prod_44f7c8b0bb12",
+    "name": "Jabra QuietComfort Earbuds 8 Max",
+    "brand": "Jabra",
+    "category": "earbuds",
+    "price": 9448,
+    "rating": 3.6,
+    "features": {
+      "type": "In-Ear",
+      "anc": "Yes",
+      "water_resistance": "IPX4"
+    },
+    "tags": [
+      "sports",
+      "in-ear",
+      "bass",
+      "workout"
+    ],
+    "description": "High quality earbuds from Jabra.",
+    "popularity_score": 0.83
+  },
+  {
+    "id": "prod_761add60e368",
+    "name": "Sony AirPods 3 Plus",
+    "brand": "Sony",
+    "category": "earbuds",
+    "price": 7053,
+    "rating": 4.0,
+    "features": {
+      "type": "In-Ear",
+      "anc": "Yes",
+      "water_resistance": "IPX4"
+    },
+    "tags": [
+      "compact",
+      "in-ear"
+    ],
+    "description": "High quality earbuds from Sony.",
+    "popularity_score": 0.69
+  },
+  {
+    "id": "prod_7bed8cdbdba7",
+    "name": "Sennheiser Elite 1 Pro",
+    "brand": "Sennheiser",
+    "category": "earbuds",
+    "price": 6341,
+    "rating": 3.8,
+    "features": {
+      "type": "In-Ear",
+      "anc": "Yes",
+      "water_resistance": "IPX4"
+    },
+    "tags": [
+      "in-ear",
+      "workout",
+      "sports",
+      "tws"
+    ],
+    "description": "High quality earbuds from Sennheiser.",
+    "popularity_score": 0.4
+  },
+  {
+    "id": "prod_170db5832347",
+    "name": "Jabra AirPods 3 Ultra",
+    "brand": "Jabra",
+    "category": "earbuds",
+    "price": 21895,
+    "rating": 3.7,
+    "features": {
+      "type": "In-Ear",
+      "anc": "Yes",
+      "water_resistance": "IPX4"
+    },
+    "tags": [
+      "sports",
+      "workout"
+    ],
+    "description": "High quality earbuds from Jabra.",
+    "popularity_score": 0.38
+  },
+  {
+    "id": "prod_358e96a071ed",
+    "name": "Nothing Ear 5 Max",
+    "brand": "Nothing",
+    "category": "earbuds",
+    "price": 11423,
+    "rating": 4.8,
+    "features": {
+      "type": "In-Ear",
+      "anc": "Yes",
+      "water_resistance": "IPX4"
+    },
+    "tags": [
+      "sports",
+      "anc",
+      "bass",
+      "tws",
+      "compact"
+    ],
+    "description": "High quality earbuds from Nothing.",
+    "popularity_score": 0.5
+  },
+  {
+    "id": "prod_ff5a062e3894",
+    "name": "Sony Ear 1 Ultra",
+    "brand": "Sony",
+    "category": "earbuds",
+    "price": 19864,
+    "rating": 4.7,
+    "features": {
+      "type": "In-Ear",
+      "anc": "Yes",
+      "water_resistance": "IPX4"
+    },
+    "tags": [
+      "calls",
+      "bass",
+      "workout",
+      "compact",
+      "tws"
+    ],
+    "description": "High quality earbuds from Sony.",
+    "popularity_score": 0.98
+  },
+  {
+    "id": "prod_3d1e051cb956",
+    "name": "Samsung Ear 3 Pro",
+    "brand": "Samsung",
+    "category": "earbuds",
+    "price": 14546,
+    "rating": 3.6,
+    "features": {
+      "type": "In-Ear",
+      "anc": "Yes",
+      "water_resistance": "IPX4"
+    },
+    "tags": [
+      "bass",
+      "calls",
+      "anc",
+      "in-ear"
+    ],
+    "description": "High quality earbuds from Samsung.",
+    "popularity_score": 0.89
+  },
+  {
+    "id": "prod_c7003f4a4023",
+    "name": "Bose Ear 7 Pro",
+    "brand": "Bose",
+    "category": "earbuds",
+    "price": 17614,
+    "rating": 4.9,
+    "features": {
+      "type": "In-Ear",
+      "anc": "Yes",
+      "water_resistance": "IPX4"
+    },
+    "tags": [
+      "calls",
+      "anc",
+      "bass",
+      "compact"
+    ],
+    "description": "High quality earbuds from Bose.",
+    "popularity_score": 0.35
+  },
+  {
+    "id": "prod_7dc73caddb1a",
+    "name": "Nothing AirPods 6 Max",
+    "brand": "Nothing",
+    "category": "earbuds",
+    "price": 15065,
+    "rating": 3.6,
+    "features": {
+      "type": "In-Ear",
+      "anc": "Yes",
+      "water_resistance": "IPX4"
+    },
+    "tags": [
+      "anc",
+      "workout"
+    ],
+    "description": "High quality earbuds from Nothing.",
+    "popularity_score": 0.47
+  },
+  {
+    "id": "prod_8e40dfe681fe",
+    "name": "Samsung WF 7 Pro",
+    "brand": "Samsung",
+    "category": "earbuds",
+    "price": 18764,
+    "rating": 4.0,
+    "features": {
+      "type": "In-Ear",
+      "anc": "Yes",
+      "water_resistance": "IPX4"
+    },
+    "tags": [
+      "tws",
+      "workout",
+      "in-ear"
+    ],
+    "description": "High quality earbuds from Samsung.",
+    "popularity_score": 0.75
+  },
+  {
+    "id": "prod_2e5031657aef",
+    "name": "Samsung Galaxy Buds 7 Ultra",
+    "brand": "Samsung",
+    "category": "earbuds",
+    "price": 11718,
+    "rating": 3.7,
+    "features": {
+      "type": "In-Ear",
+      "anc": "Yes",
+      "water_resistance": "IPX4"
+    },
+    "tags": [
+      "tws",
+      "calls",
+      "anc",
+      "compact",
+      "sports"
+    ],
+    "description": "High quality earbuds from Samsung.",
+    "popularity_score": 0.94
+  },
+  {
+    "id": "prod_336e81a25ac5",
+    "name": "Samsung WF 2 Ultra",
+    "brand": "Samsung",
+    "category": "earbuds",
+    "price": 12267,
+    "rating": 4.3,
+    "features": {
+      "type": "In-Ear",
+      "anc": "Yes",
+      "water_resistance": "IPX4"
+    },
+    "tags": [
+      "in-ear",
+      "bass"
+    ],
+    "description": "High quality earbuds from Samsung.",
+    "popularity_score": 0.23
+  },
+  {
+    "id": "prod_3047aab81e5e",
+    "name": "Bose AirPods 1 Max",
+    "brand": "Bose",
+    "category": "earbuds",
+    "price": 18257,
+    "rating": 4.6,
+    "features": {
+      "type": "In-Ear",
+      "anc": "Yes",
+      "water_resistance": "IPX4"
+    },
+    "tags": [
+      "bass",
+      "tws",
+      "anc"
+    ],
+    "description": "High quality earbuds from Bose.",
+    "popularity_score": 0.53
+  },
+  {
+    "id": "prod_f73ec18563d4",
+    "name": "OnePlus Elite 3 Pro",
+    "brand": "OnePlus",
+    "category": "earbuds",
+    "price": 15321,
+    "rating": 3.9,
+    "features": {
+      "type": "In-Ear",
+      "anc": "Yes",
+      "water_resistance": "IPX4"
+    },
+    "tags": [
+      "calls",
+      "bass",
+      "compact"
+    ],
+    "description": "High quality earbuds from OnePlus.",
+    "popularity_score": 0.85
+  },
+  {
+    "id": "prod_7eebe53c67d1",
+    "name": "OnePlus Ear 3 Ultra",
+    "brand": "OnePlus",
+    "category": "earbuds",
+    "price": 23538,
+    "rating": 3.6,
+    "features": {
+      "type": "In-Ear",
+      "anc": "Yes",
+      "water_resistance": "IPX4"
+    },
+    "tags": [
+      "calls",
+      "anc",
+      "workout",
+      "bass",
+      "compact"
+    ],
+    "description": "High quality earbuds from OnePlus.",
+    "popularity_score": 0.72
+  },
+  {
+    "id": "prod_39e26d1aefdd",
+    "name": "Sony Galaxy Buds 2 Ultra",
+    "brand": "Sony",
+    "category": "earbuds",
+    "price": 20515,
+    "rating": 4.3,
+    "features": {
+      "type": "In-Ear",
+      "anc": "Yes",
+      "water_resistance": "IPX4"
+    },
+    "tags": [
+      "workout",
+      "tws",
+      "calls",
+      "compact",
+      "bass"
+    ],
+    "description": "High quality earbuds from Sony.",
+    "popularity_score": 0.49
+  },
+  {
+    "id": "prod_43b4eea0083a",
+    "name": "Google Ear 8 Ultra",
+    "brand": "Google",
+    "category": "earbuds",
+    "price": 8014,
+    "rating": 4.1,
+    "features": {
+      "type": "In-Ear",
+      "anc": "Yes",
+      "water_resistance": "IPX4"
+    },
+    "tags": [
+      "anc",
+      "tws",
+      "compact",
+      "calls"
+    ],
+    "description": "High quality earbuds from Google.",
+    "popularity_score": 0.9
+  },
+  {
+    "id": "prod_7a2a3afbb946",
+    "name": "Sennheiser QuietComfort Earbuds 6 Ultra",
+    "brand": "Sennheiser",
+    "category": "earbuds",
+    "price": 18630,
+    "rating": 4.0,
+    "features": {
+      "type": "In-Ear",
+      "anc": "Yes",
+      "water_resistance": "IPX4"
+    },
+    "tags": [
+      "compact",
+      "tws",
+      "sports",
+      "anc",
+      "workout"
+    ],
+    "description": "High quality earbuds from Sennheiser.",
+    "popularity_score": 0.23
+  },
+  {
+    "id": "prod_ab112c0f713d",
+    "name": "OnePlus QuietComfort Earbuds 7 Plus",
+    "brand": "OnePlus",
+    "category": "earbuds",
+    "price": 21503,
+    "rating": 4.9,
+    "features": {
+      "type": "In-Ear",
+      "anc": "Yes",
+      "water_resistance": "IPX4"
+    },
+    "tags": [
+      "in-ear",
+      "sports",
+      "compact",
+      "tws",
+      "bass"
+    ],
+    "description": "High quality earbuds from OnePlus.",
+    "popularity_score": 0.99
+  },
+  {
+    "id": "prod_c978cdfc9522",
+    "name": "Bose AirPods 1 Pro",
+    "brand": "Bose",
+    "category": "earbuds",
+    "price": 6917,
+    "rating": 4.8,
+    "features": {
+      "type": "In-Ear",
+      "anc": "Yes",
+      "water_resistance": "IPX4"
+    },
+    "tags": [
+      "compact",
+      "bass",
+      "sports"
+    ],
+    "description": "High quality earbuds from Bose.",
+    "popularity_score": 0.83
+  },
+  {
+    "id": "prod_160678d523b8",
+    "name": "Sennheiser Elite 3 Max",
+    "brand": "Sennheiser",
+    "category": "earbuds",
+    "price": 5123,
+    "rating": 4.4,
+    "features": {
+      "type": "In-Ear",
+      "anc": "Yes",
+      "water_resistance": "IPX4"
+    },
+    "tags": [
+      "workout",
+      "anc"
+    ],
+    "description": "High quality earbuds from Sennheiser.",
+    "popularity_score": 0.26
+  },
+  {
+    "id": "prod_aa1bc1a85ccb",
+    "name": "Nothing QuietComfort Earbuds 2 Ultra",
+    "brand": "Nothing",
+    "category": "earbuds",
+    "price": 18035,
+    "rating": 4.5,
+    "features": {
+      "type": "In-Ear",
+      "anc": "Yes",
+      "water_resistance": "IPX4"
+    },
+    "tags": [
+      "in-ear",
+      "tws",
+      "anc",
+      "bass"
+    ],
+    "description": "High quality earbuds from Nothing.",
+    "popularity_score": 0.94
+  },
+  {
+    "id": "prod_735026831b82",
+    "name": "Jabra WF 7 Ultra",
+    "brand": "Jabra",
+    "category": "earbuds",
+    "price": 13971,
+    "rating": 4.2,
+    "features": {
+      "type": "In-Ear",
+      "anc": "Yes",
+      "water_resistance": "IPX4"
+    },
+    "tags": [
+      "bass",
+      "in-ear",
+      "calls",
+      "sports",
+      "tws"
+    ],
+    "description": "High quality earbuds from Jabra.",
+    "popularity_score": 0.47
+  },
+  {
+    "id": "prod_1bf71f12d0a8",
+    "name": "Sennheiser WF 5 Plus",
+    "brand": "Sennheiser",
+    "category": "earbuds",
+    "price": 10710,
+    "rating": 4.3,
+    "features": {
+      "type": "In-Ear",
+      "anc": "Yes",
+      "water_resistance": "IPX4"
+    },
+    "tags": [
+      "compact",
+      "sports",
+      "workout",
+      "bass"
+    ],
+    "description": "High quality earbuds from Sennheiser.",
+    "popularity_score": 0.94
+  },
+  {
+    "id": "prod_8c811db3fff7",
+    "name": "Apple AirPods 7 Plus",
+    "brand": "Apple",
+    "category": "earbuds",
+    "price": 13753,
+    "rating": 3.8,
+    "features": {
+      "type": "In-Ear",
+      "anc": "Yes",
+      "water_resistance": "IPX4"
+    },
+    "tags": [
+      "in-ear",
+      "sports",
+      "workout",
+      "tws"
+    ],
+    "description": "High quality earbuds from Apple.",
+    "popularity_score": 0.35
+  },
+  {
+    "id": "prod_f078af933259",
+    "name": "OnePlus QuietComfort Earbuds 3 Ultra",
+    "brand": "OnePlus",
+    "category": "earbuds",
+    "price": 15700,
+    "rating": 4.8,
+    "features": {
+      "type": "In-Ear",
+      "anc": "Yes",
+      "water_resistance": "IPX4"
+    },
+    "tags": [
+      "calls",
+      "bass",
+      "compact",
+      "sports",
+      "tws"
+    ],
+    "description": "High quality earbuds from OnePlus.",
+    "popularity_score": 0.65
+  },
+  {
+    "id": "prod_50ec297e5875",
+    "name": "Samsung WF 6 Ultra",
+    "brand": "Samsung",
+    "category": "earbuds",
+    "price": 15185,
+    "rating": 4.6,
+    "features": {
+      "type": "In-Ear",
+      "anc": "Yes",
+      "water_resistance": "IPX4"
+    },
+    "tags": [
+      "in-ear",
+      "compact",
+      "sports",
+      "anc"
+    ],
+    "description": "High quality earbuds from Samsung.",
+    "popularity_score": 0.56
+  },
+  {
+    "id": "prod_cae0d7389376",
+    "name": "Jabra AirPods 3 Pro",
+    "brand": "Jabra",
+    "category": "earbuds",
+    "price": 8125,
+    "rating": 4.6,
+    "features": {
+      "type": "In-Ear",
+      "anc": "Yes",
+      "water_resistance": "IPX4"
+    },
+    "tags": [
+      "anc",
+      "workout"
+    ],
+    "description": "High quality earbuds from Jabra.",
+    "popularity_score": 0.76
+  },
+  {
+    "id": "prod_f479e8d73fea",
+    "name": "Google Elite 4 Max",
+    "brand": "Google",
+    "category": "earbuds",
+    "price": 8747,
+    "rating": 3.8,
+    "features": {
+      "type": "In-Ear",
+      "anc": "Yes",
+      "water_resistance": "IPX4"
+    },
+    "tags": [
+      "tws",
+      "calls"
+    ],
+    "description": "High quality earbuds from Google.",
+    "popularity_score": 0.93
+  },
+  {
+    "id": "prod_cb9447610670",
+    "name": "Sennheiser Ear 2 Pro",
+    "brand": "Sennheiser",
+    "category": "earbuds",
+    "price": 11955,
+    "rating": 4.8,
+    "features": {
+      "type": "In-Ear",
+      "anc": "Yes",
+      "water_resistance": "IPX4"
+    },
+    "tags": [
+      "workout",
+      "tws"
+    ],
+    "description": "High quality earbuds from Sennheiser.",
+    "popularity_score": 0.25
+  },
+  {
+    "id": "prod_phone_op12",
+    "name": "OnePlus 12 5G",
+    "brand": "OnePlus",
+    "category": "smartphones",
+    "price": 64999,
+    "rating": 4.6,
+    "reviews": 1100,
+    "image_url": "https://m.media-amazon.com/images/I/717Qo4MH97L._SX679_.jpg",
+    "tags": [
+      "gaming",
+      "camera",
+      "battery"
+    ],
+    "specs": {
+      "chipset": "Snapdragon 8 Gen 3",
+      "ram": "12GB",
+      "storage": "256GB",
+      "display": "6.82 inch 120Hz ProXDR",
+      "rear_camera": "50MP + 64MP + 48MP",
+      "battery": "5400 mAh",
+      "charging": "100W SUPERVOOC"
+    }
+  },
+  {
+    "id": "prod_phone_px8p",
+    "name": "Google Pixel 8 Pro",
+    "brand": "Google",
+    "category": "smartphones",
+    "price": 89999,
+    "rating": 4.5,
+    "reviews": 950,
+    "image_url": "https://m.media-amazon.com/images/I/61NlA7h9bXL._SX679_.jpg",
+    "tags": [
+      "camera",
+      "ai",
+      "display"
+    ],
+    "specs": {
+      "chipset": "Tensor G3",
+      "ram": "12GB",
+      "storage": "128GB",
+      "display": "6.7 inch 120Hz Super Actua",
+      "rear_camera": "50MP + 48MP + 48MP",
+      "battery": "5050 mAh",
+      "charging": "30W"
+    }
+  },
+  {
+    "id": "prod_phone_ne2",
+    "name": "Nothing Phone (2)",
+    "brand": "Nothing",
+    "category": "smartphones",
+    "price": 44999,
+    "rating": 4.3,
+    "reviews": 820,
+    "image_url": "https://m.media-amazon.com/images/I/718y6P9vj8L._SX679_.jpg",
+    "tags": [
+      "gaming",
+      "design",
+      "battery"
+    ],
+    "specs": {
+      "chipset": "Snapdragon 8+ Gen 1",
+      "ram": "12GB",
+      "storage": "256GB",
+      "display": "6.7 inch 120Hz OLED",
+      "rear_camera": "50MP + 50MP",
+      "battery": "4700 mAh",
+      "charging": "45W"
+    }
+  },
+  {
+    "id": "prod_phone_s23fe",
+    "name": "Samsung Galaxy S23 FE",
+    "brand": "Samsung",
+    "category": "smartphones",
+    "price": 54999,
+    "rating": 4.4,
+    "reviews": 1500,
+    "image_url": "https://m.media-amazon.com/images/I/71Xm06oR1mL._SX679_.jpg",
+    "tags": [
+      "camera",
+      "value",
+      "display"
+    ],
+    "specs": {
+      "chipset": "Exynos 2200",
+      "ram": "8GB",
+      "storage": "128GB",
+      "display": "6.4 inch 120Hz AMOLED",
+      "rear_camera": "50MP + 12MP + 8MP",
+      "battery": "4500 mAh",
+      "charging": "25W"
+    }
+  }
+]

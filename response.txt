@@ -1,0 +1,46 @@
+Finding the perfect programming laptop under ₹80,000 requires a balance of processing power (CPU), memory (RAM), and a great keyboard/display for long coding sessions. 
+
+Here are the top three choices currently dominating the Indian market for developers.
+
+### 1. Apple MacBook Air (M1 Chip) - The Efficiency King
+For many developers, macOS is the preferred environment due to its Unix-based core. The M1 chip, even a couple of years post-launch, remains a beast for coding, offering incredible battery life (up to 15-18 hours) and a silent, fanless design. It handles VS Code, Docker, and multiple browser tabs with ease.
+
+| Feature | Specification |
+| :--- | :--- |
+| **Processor** | Apple M1 Chip (8-core CPU) |
+| **RAM** | 8GB Unified Memory |
+| **Storage** | 256GB SSD |
+| **Display** | 13.3-inch Retina Display |
+
+[PRODUCT_CARD: {"name": "Apple MacBook Air M1", "price": 69990, "badge": "Battery King", "badge_type": "battery", "scores": [{"label": "Display", "value": 9}, {"label": "Performance", "value": 8}, {"label": "Battery", "value": 10}], "verdict": "The best entry point into the Apple ecosystem for developers who prioritize battery and portability.", "url": "https://www.amazon.in/Apple-MacBook-Chip-13-3-inch-256GB/dp/B08N5W4NNB"}]
+
+---
+
+### 2. ASUS Vivobook S 15 OLED - The Performance Powerhouse
+If you prefer Windows or Linux, the ASUS Vivobook S 15 is a high-performance choice. It features an Intel Evo-certified H-series processor, which is significantly more powerful than the standard 'U' series chips found in thin-and-lights. The 2.8K OLED screen is also a massive bonus for eye comfort during long nights of debugging.
+
+| Feature | Specification |
+| :--- | :--- |
+| **Processor** | Intel Core i5-13500H (13th Gen) |
+| **RAM** | 16GB LPDDR5 |
+| **Storage** | 512GB NVMe SSD |
+| **Display** | 15.6-inch 2.8K 120Hz OLED |
+
+[PRODUCT_CARD: {"name": "ASUS Vivobook S 15 OLED", "price": 74990, "badge": "Performance King", "badge_type": "performance", "scores": [{"label": "Display", "value": 10}, {"label": "Performance", "value": 9}, {"label": "Battery", "value": 7}], "verdict": "A powerhouse Windows laptop with a stunning OLED display and a high-wattage CPU for heavy compilation.", "url": "https://www.amazon.in/ASUS-Vivobook-S15-OLED-2023/dp/B0C3R8Q91F"}]
+
+---
+
+### 3. Lenovo IdeaPad Slim 5 - The Reliable All-Rounder
+The Lenovo IdeaPad Slim 5 is known for its robust build quality and excellent keyboard—one of the best in this price range. It uses the latest Ryzen 7 processors which are highly efficient and great for multi-threaded tasks like running virtual machines or compiling large codebases.
+
+| Feature | Specification |
+| :--- | :--- |
+| **Processor** | AMD Ryzen 7 7730U |
+| **RAM** | 16GB DDR4 |
+| **Storage** | 1TB SSD |
+| **Display** | 14-inch WUXGA IPS (300 nits) |
+
+[PRODUCT_CARD: {"name": "Lenovo IdeaPad Slim 5", "price": 66990, "badge": "Best Value", "badge_type": "", "scores": [{"label": "Display", "value": 7}, {"label": "Performance", "value": 8}, {"label": "Battery", "value": 8}], "verdict": "A rock-solid professional choice with double the storage and great thermal management.", "url": "https://www.amazon.in/Lenovo-IdeaPad-Slim-35-56cm-82XD001XIN/dp/B0C2VBG9L1"}]
+
+**My Recommendation:**
+If you need **longevity and a Unix environment**, go for the **MacBook Air M1**. However, if you need **more RAM (16GB)** for Docker/VMs and a **better screen**, the **ASUS Vivobook S 15 OLED** is the clear winner under 80k.
